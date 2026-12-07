@@ -1,6 +1,6 @@
 const REPOS = {
-  pkgs:  { label: 'ferret-pkgs',  wordmark: 'Packages Repository' },
-  kmods: { label: 'ferret-kmods', wordmark: 'Kmods Repository' },
+  pkgs:  { label: 'ferret-pkgs',  wordmark: 'Packages repository' },
+  kmods: { label: 'ferret-kmods', wordmark: 'Kernel module repository' },
 };
 
 let activeRepo = 'pkgs';
@@ -24,9 +24,10 @@ function switchRepo(repo) {
 // ── Load & parse repodata ────────────────────────────────
 async function loadRepo(repo) {
   const list = $('pkg-list');
+  $('stat-total').closest('.stats').hidden = false;
   if (cache[repo]) { updateStats(repo, cache[repo]); renderPackages(); return; }
 
-  list.innerHTML = stateBox(`loading ${repo}…`, 'fetching repodata', `<div class="spinner"></div>`, true);
+  list.innerHTML = stateBox(`Loading ${REPOS[repo].label}…`, 'Fetching repodata');
 
   try {
     const base = `${repo}/x86_64/repodata/`;
@@ -40,22 +41,36 @@ async function loadRepo(repo) {
       ?.querySelector('location')?.getAttribute('href');
     if (!primaryHref) throw new Error('primary not found in repomd.xml');
 
-    // Step 2: fetch & decompress primary.xml.gz
-    const res = await fetch(base + primaryHref.split('/').pop());
+    // Step 2: fetch & decompress primary.xml(.gz|.zst)
+    const file = primaryHref.split('/').pop();
+    const res = await fetch(base + file);
     if (!res.ok) throw new Error('HTTP ' + res.status);
-    const xml = await decompressGz(await res.arrayBuffer());
+    const xml = await decompress(await res.arrayBuffer(), file);
 
     cache[repo] = parseXml(xml);
     updateStats(repo, cache[repo]);
     renderPackages();
   } catch (err) {
-    list.innerHTML = stateBox('failed to load packages', `could not fetch repodata — ${esc(err.message)}`, errorIcon);
+    $('stat-total').closest('.stats').hidden = true;
+    const recovery = err.unsupported
+      ? 'Open this page in a current version of Chrome or Firefox, or browse'
+      : 'Check your connection and reload, or browse';
+    list.innerHTML = stateBox('Couldn\'t load the package list', `${esc(err.message)}. ${recovery} <a href="https://github.com/ferret-linux/packages">the packages repo on GitHub</a>.`);
   }
 }
 
-// ── Decompress gzip ──────────────────────────────────────
-async function decompressGz(buf) {
-  const ds = new DecompressionStream('gzip');
+// ── Decompress repodata ─────────────────────────────────
+async function decompress(buf, file) {
+  if (file.endsWith('.xml')) return new TextDecoder().decode(buf);
+  const format = file.endsWith('.zst') ? 'zstd' : 'gzip';
+  let ds;
+  try { ds = new DecompressionStream(format); }
+  catch {
+    if (format !== 'zstd') throw Object.assign(new Error(`This browser can't read ${format}-compressed repodata`), { unsupported: true });
+    // no native zstd (Firefox, older Chromium): fall back to the vendored pure-JS decoder
+    await loadScript('vendor/fzstd.js');
+    return new TextDecoder().decode(fzstd.decompress(new Uint8Array(buf)));
+  }
   const writer = ds.writable.getWriter();
   writer.write(new Uint8Array(buf));
   writer.close();
@@ -119,34 +134,29 @@ function renderPackages() {
   if (sorters[sort]) out.sort(sorters[sort]);
 
   if (!out.length) {
-    list.innerHTML = stateBox('no packages found', `no results for "<strong>${esc(query)}</strong>"`, searchIcon);
+    list.innerHTML = stateBox('No packages match', `Nothing in ${REPOS[activeRepo].label} matches “${esc(query)}”. Try a shorter name.`);
     return;
   }
 
-  list.innerHTML = out.map((p, i) => `
-    <div class="download-card" style="animation-delay:${Math.min(i * 18, 300)}ms">
-      <div class="download-card__main">
-        <div class="download-card__header">
-          <span class="download-card__name">${esc(p.name)}</span>
-          <span class="download-card__arch ${p.arch === 'noarch' ? 'arch-noarch' : p.arch.includes('86') ? 'arch-x86' : ''}">${esc(p.arch)}</span>
-          <span class="download-card__item">${clockIcon} ${esc(p.version)}</span>
-          ${p.size ? `<span class="download-card__item">${dlIcon} ${fmtSize(p.size)}</span>` : ''}
-        </div>
-        ${p.summary ? `<div class="download-card__summary">${esc(p.summary)}</div>` : ''}
-      </div>
-      ${p.dlUrl ? `<a class="download-card__btn btn btn--primary" href="${p.dlUrl}" target="_blank" rel="noopener">${dlIcon} .rpm</a>` : ''}
-    </div>`).join('');
+  list.innerHTML = `<table class="pkgs"><thead><tr><th scope="col">Package</th><th scope="col">Version</th><th scope="col" class="hide-sm">Arch</th><th scope="col" class="hide-sm">Size</th><th scope="col" class="act"><span class="vh">Download</span></th></tr></thead><tbody>` + out.map(p => `
+    <tr>
+      <td class="n"><code>${esc(p.name)}</code>${p.summary ? `<small>${esc(p.summary)}</small>` : ''}</td>
+      <td class="num">${esc(p.version)}</td>
+      <td class="num hide-sm">${esc(p.arch)}</td>
+      <td class="num hide-sm">${fmtSize(p.size)}</td>
+      <td class="act">${p.dlUrl ? `<a class="mini" href="${esc(p.dlUrl)}" download><i class="i i-down" aria-hidden="true"></i>.rpm</a>` : ''}</td>
+    </tr>`).join('') + '</tbody></table>';
 }
 
 // ── Helpers ──────────────────────────────────────────────
+const loadScript = src => new Promise((ok, fail) => {
+  const s = Object.assign(document.createElement('script'), { src, onload: ok });
+  s.onerror = () => fail(new Error(`Couldn't load ${src}`));
+  document.head.append(s);
+});
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const stateBox = (title, msg) => `<p class="state-row"><b>${title}</b>${msg}</p>`;
 const fmtSize = b => !b ? '' : b > 1048576 ? (b / 1048576).toFixed(1) + ' MB' : b > 1024 ? (b / 1024).toFixed(0) + ' KB' : b + ' B';
-const stateBox = (title, msg, icon, noPad) => `<div class="state-box"${noPad ? ' style="padding-top:var(--space-8);padding-bottom:var(--space-8);"' : ''}>${icon}<span>${title}</span><p>${msg}</p></div>`;
-
-const errorIcon  = `<svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M12 8v4M12 16h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`;
-const searchIcon = `<svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`;
-const clockIcon  = `<svg width="11" height="11" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.5v2.5l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>`;
-const dlIcon     = `<svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M6 2v6M3.5 5.5L6 8l2.5-2.5M2 10h8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
 // ── Boot ─────────────────────────────────────────────────
 const initialRepo = new URLSearchParams(window.location.search).get('repo');

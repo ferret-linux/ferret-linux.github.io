@@ -2,63 +2,65 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ferret Linux — Repositories</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Packages: Ferret Linux</title>
+<meta name="description" content="Browse the ferret-pkgs and ferret-kmods RPM repositories: live package listings from the Ferret repodata.">
 <link rel="icon" href="../assets/ferret-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="packages.css">
+<link rel="preload" href="../assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../ferret.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- NAVBAR -->
-<nav class="navbar">
-  <div class="container navbar__inner">
-    <div class="navbar__brand">
-      <span class="navbar__wordmark"><span id="navbar-repo-name">Packages Repository</span></span>
-    </div>
-    <div class="navbar__tag">DWG NO. 005 · REV <span>A</span></div>
-  </div>
-</nav>
-
-<!-- HEADER -->
-<section class="section">
-  <div class="container">
-    <div class="section__label">Fig. 06 — Repositories</div>
-    <h2 class="section__title">Browse the repos.</h2>
-    <p class="section__subtitle">Live package and kernel module listings, pulled directly from the Ferret repodata. Search, sort, and grab the .rpm you need.</p>
-
-    <div class="controls">
-      <input type="text" id="search-input" placeholder="Search packages...">
-      <select id="repo-select">
-        <option value="pkgs">Packages</option>
-        <option value="kmods">Kernel modules</option>
-      </select>
-      <select id="sort-select">
-        <option value="name">Sort by Name</option>
-        <option value="size">Sort by Size</option>
-        <option value="version">Sort by Version</option>
-      </select>
-    </div>
-
-    <div class="repo-stats">
-      <span id="stat-repo">ferret-pkgs</span>
-      <span class="sep">•</span>
-      <span id="stat-total">0</span> packages
-      <span class="sep">•</span>
-      Last updated: <span id="stat-updated">—</span>
-    </div>
-
-    <div class="pkg-list" id="pkg-list">
-      <div class="state-box">
-        <div class="spinner"></div>
-        <span>Initializing...</span>
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="home-btn" href="../"><i class="i i-home" aria-hidden="true"></i>Home</a>
+    <nav class="nav__links" aria-label="Main">
+      <button type="button" class="nav__menu" popovertarget="flavours-menu">Flavours<i class="i i-chev" aria-hidden="true"></i></button>
+      <div id="flavours-menu" class="flavours" popover>
+        <a data-world="koral" href="../distros/koral-os/koral.html"><b>Koral OS</b></a>
+        <a data-world="rubin" href="../distros/rubin-os/rubin.html"><b>Rubin OS</b></a>
+        <a data-world="norix" href="../distros/norix-os/norix.html"><b>Norix OS</b></a>
+        <a data-world="mink" href="../distros/mink-os/mink.html"><b>Mink OS</b></a>
       </div>
-    </div>
+      <a href="../tools/">Tools</a>
+      <a href="packages.html" aria-current="page">Packages</a>
+      <a href="https://github.com/ferret-linux/packages" aria-label="Packages on GitHub"><i class="i i-github" aria-hidden="true"></i></a>
+    </nav>
   </div>
-</section>
+</header>
 
+<main id="main" class="wrap page-top">
+  <div class="sec__head" style="margin-bottom:var(--s6)">
+    <h1 class="h2" id="navbar-repo-name">Packages repository</h1>
+    <p class="lede">Live listings read straight from the Ferret repodata. Search, sort, and download the .rpm you need.</p>
+  </div>
+
+  <div class="controls">
+    <label class="field"><span class="label">Search</span><input type="search" id="search-input" placeholder="Name or summary" autocomplete="off"></label>
+    <label class="field"><span class="label">Repository</span>
+      <select id="repo-select"><option value="pkgs">ferret-pkgs</option><option value="kmods">ferret-kmods</option></select></label>
+    <label class="field"><span class="label">Sort</span>
+      <select id="sort-select"><option value="name">Name</option><option value="size">Size</option><option value="version">Version</option></select></label>
+  </div>
+
+  <p class="stats" aria-live="polite"><span><b id="stat-repo">ferret-pkgs</b></span><span><b id="stat-total">0</b> packages</span><span>Newest build <b id="stat-updated">—</b></span></p>
+
+  <div id="pkg-list"><p class="state-row"><b>Loading…</b>Fetching repodata</p></div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="brand" href="../"><img src="../assets/ferret-icon.png" alt="" width="30" height="30">Ferret Linux</a>
+      <p>Signed Fedora bootc images, rebuilt five times a day.</p>
+    </div>
+    <div><h2>Repos</h2><ul><li><a href="ferret-pkgs.repo">ferret-pkgs.repo</a></li><li><a href="ferret-kmods.repo">ferret-kmods.repo</a></li><li><a href="RPM-GPG-KEY-ferret">RPM GPG key</a></li></ul></div>
+    <div><h2>Flavours</h2><ul><li><a href="../distros/koral-os/koral.html">Koral OS</a></li><li><a href="../distros/rubin-os/rubin.html">Rubin OS</a></li><li><a href="../distros/norix-os/norix.html">Norix OS</a></li><li><a href="../distros/mink-os/mink.html">Mink OS</a></li></ul></div>
+    <div><h2>Tools</h2><ul><li><a href="../tools/otter/otter.html">Otter</a></li><li><a href="../tools/zfetch/zfetch.html">zfetch</a></li><li><a href="../tools/zrun/zrun.html">zrun</a></li></ul></div>
+  </div>
+</footer>
 <script src="packages.js"></script>
 </body>
 </html>

@@ -2,204 +2,124 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mink-OS — Ferret Linux</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Mink OS: the headless Ferret core</title>
+<meta name="description" content="Mink-OS is the headless base every Ferret flavour is built on: no display server, no desktop, with drivers, codecs, ZFS and kernel modules already fitted. Run it on servers and CI, or build your own image on top.">
 <link rel="icon" href="../../assets/mink-os.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="mink.css">
+<link rel="preload" href="../../assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/ibm-plex-mono-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../ferret.css">
 </head>
-<body>
+<body data-world="mink">
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- NAVBAR -->
-<nav class="navbar">
-  <div class="container navbar__inner">
-    <div class="navbar__brand">
-      <span class="navbar__wordmark">Mink <span>OS</span></span>
-    </div>
-    
-    <div class="navbar__nav">
-      <a href="#spec" class="navbar__link">Spec</a>
-      <a href="#preview" class="navbar__link">Preview</a>
-      <a href="#download" class="navbar__link">Download</a>
-      <a href="../../index.html" class="navbar__link">← Back</a>
-    </div>
-    <div class="navbar__tag">DWG NO. 002 · REV <span>A</span></div>
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="home-btn" href="../../"><i class="i i-home" aria-hidden="true"></i>Home</a>
+    <nav class="nav__links" aria-label="Main">
+      <button type="button" class="nav__menu" popovertarget="flavours-menu">Flavours<i class="i i-chev" aria-hidden="true"></i></button>
+      <div id="flavours-menu" class="flavours" popover>
+        <a data-world="koral" href="../../distros/koral-os/koral.html"><b>Koral OS</b></a>
+        <a data-world="rubin" href="../../distros/rubin-os/rubin.html"><b>Rubin OS</b></a>
+        <a data-world="norix" href="../../distros/norix-os/norix.html"><b>Norix OS</b></a>
+        <a data-world="mink" href="../../distros/mink-os/mink.html"><b>Mink OS</b></a>
+      </div>
+      <a href="../../tools/">Tools</a>
+      <a href="../../repo/packages.html">Packages</a>
+      <a href="https://github.com/ferret-linux/mink-os" aria-label="mink-os on GitHub"><i class="i i-github" aria-hidden="true"></i></a>
+    </nav>
   </div>
-</nav>
+</header>
 
-<!-- HERO -->
-<section class="hero" id="hero">
-  <div class="coord-readout" id="coordReadout">X <span id="coordX">000</span> · Y <span id="coordY">000</span></div>
-  <div class="container hero__inner">
-    <div class="hero__content">
-      <div class="hero__label">Fig. 01 — Overview</div>
-      <h1 class="hero__title">Bare ground.<br>No noise.<br><span class="hero__title-accent">Just system.</span></h1>
-      <p class="hero__subtitle">Mink-OS is a TTY-only, headless-first immutable Linux. No desktop. No bloat. Non-free codecs built in, out-of-tree kmods included, ZFS and v4l2loopback ready. A clean base for custom images and headless environments.</p>
-      <div class="hero__actions">
-        <a href="#download" class="btn btn--primary">Download →</a>
-        <a href="https://github.com/ferret-linux" class="btn btn--outline">View on GitHub</a>
+<main id="main">
+<section class="hero" aria-labelledby="hero-h">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="wrap hero__in">
+    <div class="hero__ident"><img src="../../assets/marks/mink-os.png" alt="" width="768" height="200"><h1 id="hero-h" class="display">Mink OS</h1></div>
+    <p class="tagline">The core. Nothing on top.</p>
+
+    <form class="board" data-picker data-system="mink-os" aria-label="Choose your Mink image">
+      <span class="board__prefix" aria-hidden="true">ghcr.io/ferret-linux/</span>
+      <div class="flap" data-flap></div>
+      <p class="vh" aria-live="polite" data-board-text></p>
+      <div class="picker">
+        <fieldset class="seg"><legend>Variant</legend><div class="seg__opts"><label><input type="radio" name="variant" value="" checked><span>general</span></label><label><input type="radio" name="variant" value="mx"><span>mx</span></label><label><input type="radio" name="variant" value="gx"><span>gx</span></label><label><input type="radio" name="variant" value="vx"><span>vx</span></label><label><input type="radio" name="variant" value="dx"><span>dx</span></label></div></fieldset>
+        <fieldset class="seg"><legend>GPU</legend><div class="seg__opts"><label><input type="radio" name="gpu" value="" checked><span>standard</span></label><label><input type="radio" name="gpu" value="-nvidia"><span>nvidia</span></label></div></fieldset>
       </div>
+    </form>
+
+    <div class="cmd">
+      <code id="cmd" data-cmd>sudo bootc switch ghcr.io/ferret-linux/mink-os:latest</code>
+      <button type="button" class="copy" data-copy="#cmd"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button>
     </div>
+    <p class="small">mx is stripped, gx is for gaming, vx for development and VMs, dx for development. Run it on any Fedora atomic or bootc system, then reboot.</p>
+  </div>
+</section>
 
-    <div class="hero__terminal">
-      <div class="terminal__bar">
-        <span class="terminal__bar-dot terminal__bar-dot--r"></span>
-        <span class="terminal__bar-dot terminal__bar-dot--y"></span>
-        <span class="terminal__bar-dot terminal__bar-dot--g"></span>
-        <span class="terminal__bar-title">mink-os — tty1</span>
-      </div>
-      <div class="terminal__body">
-        <div class="terminal__line"><span class="terminal__prompt">mink@localhost</span><span class="terminal__sep">:</span><span class="terminal__path">~</span><span class="terminal__sep">$</span> <span class="terminal__cmd">uname -a</span></div>
-        <div class="terminal__line terminal__out">Linux mink-os 6.12.0-ferret #1 SMP x86_64 GNU/Linux</div>
-        <div class="terminal__line terminal__spacer"></div>
-        <div class="terminal__line"><span class="terminal__prompt">mink@localhost</span><span class="terminal__sep">:</span><span class="terminal__path">~</span><span class="terminal__sep">$</span> <span class="terminal__cmd">rpm -q mink-os</span></div>
-        <div class="terminal__line terminal__out">mink-os-1.0.0-1.ferret.x86_64</div>
-        <div class="terminal__line terminal__spacer"></div>
-        <div class="terminal__line"><span class="terminal__prompt">mink@localhost</span><span class="terminal__sep">:</span><span class="terminal__path">~</span><span class="terminal__sep">$</span> <span class="terminal__cmd" id="typewriter-cmd"></span><span class="terminal__cursor" id="typewriter-cursor">█</span></div>
-        <div class="terminal__line terminal__out" id="typewriter-out"></div>
-      </div>
+<section class="sec wrap" aria-labelledby="show-h">
+  <div class="split">
+    <div>
+      <h2 id="show-h" class="h2">No desktop. Just the core.</h2>
+      <p class="lede" style="margin-top:var(--s4)">Mink-OS is the headless base every Ferret flavour is built on: no display server, no desktop, with drivers, codecs, ZFS and kernel modules already fitted. Run it on servers and CI, or build your own image on top.</p>
+      <ul class="points">
+        <li><b>Multimedia</b><span>Codecs, PipeWire and non-free plugins, installed and configured</span></li>
+        <li><b>Graphics</b><span>Non-free Mesa and related drivers</span></li>
+        <li><b>ZFS</b><span>OpenZFS support built in</span></li>
+        <li><b>Controllers</b><span>xpadneo and xone for Xbox pads</span></li>
+        <li><b>DisplayLink</b><span>Docks and USB displays work out of the box</span></li>
+        <li><b>Kernel modules</b><span>Ferret kmods repo layered in, v4l2loopback included</span></li>
+        <li class="out"><b>Desktop / WM</b><span>None: TTY only, no display server</span></li>
+        <li class="out"><b>Preinstalled apps</b><span>None: add only what you need</span></li>
+        <li><b>Good for</b><span>Custom image builds, headless servers, CI, base layers</span></li>
+      </ul>
+      <p class="core">Every other Ferret flavour is built on this layer, so all of it is in <a href="../koral-os/koral.html">Koral</a>, <a href="../rubin-os/rubin.html">Rubin</a> and <a href="../norix-os/norix.html">Norix</a> too. NVIDIA and CUDA come with every <code>-nvidia</code> image.</p>
+    </div>
+    <div class="portal__media"><div class="term" aria-hidden="true">
+        <span class="term__bar">mink@ferret: ~</span>
+        <span><span class="p">mink@ferret</span> ~ $ rpm-ostree status</span>
+        <span>● ostree-image-signed:docker://ghcr.io/ferret-linux/mink-os:latest</span>
+        <span><span class="p">mink@ferret</span> ~ $ zpool status -x</span>
+        <span class="ok">all pools are healthy</span>
+        <span><span class="p">mink@ferret</span> ~ $ <span class="cur"></span></span>
+      </div></div>
+  </div>
+</section>
+
+<section id="verify" class="sec wrap" aria-labelledby="verify-h">
+  <div class="split">
+    <div class="sec__head" style="margin:0">
+      <h2 id="verify-h" class="h2">Check the signature.</h2>
+      <p class="lede">Every image is signed with cosign. The public key, <code>cosign.pub</code>, lives in the <a href="https://github.com/ferret-linux/mink-os">mink-os repository</a>. Images rebuild from <code>fedora-bootc:latest</code> five times a day and are verified after every push.</p>
+    </div>
+    <div class="code">
+      <div class="code__bar"><span>verify mink-os</span><button type="button" class="mini" data-copy="#verify-cmd"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
+      <pre><code id="verify-cmd">cosign verify --key cosign.pub ghcr.io/ferret-linux/mink-os:latest</code></pre>
     </div>
   </div>
 </section>
 
-<!-- SPEC -->
-<section class="section" id="spec">
-  <div class="container">
-    <div class="section__label">Fig. 02 — Technical Specification</div>
-    <h2 class="section__title">What's in the box.</h2>
-    <p class="section__subtitle">Every decision made intentionally. Nothing preinstalled that you didn't ask for.</p>
-
-    <div class="spec-table">
-      <div class="spec-row">
-        <div class="spec-key">BASE</div>
-        <div class="spec-val">Fedora + bootc — atomic, image-based, OCI-native</div>
-        <div class="spec-tag spec-tag--on">INCLUDED</div>
-      </div>
-      <div class="spec-row">
-        <div class="spec-key">DESKTOP / WM</div>
-        <div class="spec-val">None — TTY only, no display server, no window manager</div>
-        <div class="spec-tag spec-tag--off">NOT PRESENT</div>
-      </div>
-      <div class="spec-row">
-        <div class="spec-key">PREINSTALLED APPS</div>
-        <div class="spec-val">None — clean slate, add only what you need</div>
-        <div class="spec-tag spec-tag--off">NOT PRESENT</div>
-      </div>
-      <div class="spec-row">
-        <div class="spec-key">NON-FREE CODECS</div>
-        <div class="spec-val">Built in — H.264, H.265, AAC, and friends, no manual setup</div>
-        <div class="spec-tag spec-tag--on">INCLUDED</div>
-      </div>
-      <div class="spec-row">
-        <div class="spec-key">OUT-OF-TREE KMODS</div>
-        <div class="spec-val">Ferret kmod repo layered in — broad hardware support out of the box</div>
-        <div class="spec-tag spec-tag--on">INCLUDED</div>
-      </div>
-      <div class="spec-row">
-        <div class="spec-key">V4L2LOOPBACK</div>
-        <div class="spec-val">Built in — virtual video device support, no manual DKMS needed</div>
-        <div class="spec-tag spec-tag--on">INCLUDED</div>
-      </div>
-      <div class="spec-row">
-        <div class="spec-key">ZFS</div>
-        <div class="spec-val">OpenZFS support baked in — ready to use, no post-install steps</div>
-        <div class="spec-tag spec-tag--on">INCLUDED</div>
-      </div>
-      <div class="spec-row">
-        <div class="spec-key">NVIDIA VARIANT</div>
-        <div class="spec-val">Separate image with proprietary NVIDIA drivers pre-layered</div>
-        <div class="spec-tag spec-tag--nvidia">SEPARATE IMAGE</div>
-      </div>
-      <div class="spec-row">
-        <div class="spec-key">USE CASES</div>
-        <div class="spec-val">Custom image builds · headless servers · CI environments · base layers</div>
-        <div class="spec-tag spec-tag--on">IDEAL FIT</div>
-      </div>
-    </div>
+<section class="sec wrap" aria-labelledby="others-h">
+  <div class="sec__head"><h2 id="others-h" class="h2">The other distros.</h2></div>
+  <div class="others">
+    <a class="other" data-world="koral" href="../koral-os/koral.html"><img src="../../assets/koral-os.png" alt="" width="44" height="44"><div><b>Koral OS</b><span>Stock KDE Plasma</span></div></a>
+    <a class="other" data-world="rubin" href="../rubin-os/rubin.html"><img src="../../assets/rubin-os.png" alt="" width="44" height="44"><div><b>Rubin OS</b><span>GNOME in ruby</span></div></a>
+    <a class="other" data-world="norix" href="../norix-os/norix.html"><img src="../../assets/norix-os.png" alt="" width="44" height="44"><div><b>Norix OS</b><span>niri · MangoWC · Noctalia</span></div></a>
   </div>
 </section>
+</main>
 
-<!-- PREVIEW -->
-<section class="section" id="preview">
-  <div class="container">
-    <div class="section__label">Fig. 03 — Desktop Preview</div>
-    <h2 class="section__title">See it in action.</h2>
-    <div class="preview-block">
-      <img src="../../assets/mink-os-preview.png" alt="Mink-OS desktop preview" class="preview-img">
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="brand" href="../../"><img src="../../assets/ferret-icon.png" alt="" width="30" height="30">Ferret Linux</a>
+      <p>Signed Fedora bootc images, rebuilt five times a day.</p>
     </div>
+    <div><h2>Flavours</h2><ul><li><a href="../koral-os/koral.html">Koral OS</a></li><li><a href="../rubin-os/rubin.html">Rubin OS</a></li><li><a href="../norix-os/norix.html">Norix OS</a></li><li><a href="../mink-os/mink.html">Mink OS</a></li></ul></div>
+    <div><h2>Tools</h2><ul><li><a href="../../tools/otter/otter.html">Otter</a></li><li><a href="../../tools/zfetch/zfetch.html">zfetch</a></li><li><a href="../../tools/zrun/zrun.html">zrun</a></li></ul></div>
+    <div><h2>Source</h2><ul><li><a href="https://github.com/ferret-linux/mink-os">mink-os on GitHub</a></li><li><a href="../../repo/packages.html">Package browser</a></li><li><a href="../../repo/RPM-GPG-KEY-ferret">RPM GPG key</a></li></ul></div>
   </div>
-</section>
-
-<!-- DOWNLOAD -->
-<section class="section" id="download">
-  <div class="container">
-    <div class="section__label">Fig. 04 — Download</div>
-    <h2 class="section__title">Pick your image.</h2>
-    <p class="section__subtitle">Two variants. Same minimal core. Choose based on your hardware.</p>
-
-    <div class="download-grid">
-
-      <!-- Standard -->
-      <div class="download-card">
-        <div class="download-card__header">
-          <span class="download-card__num">01</span>
-          <div>
-            <h3 class="download-card__title">Mink-OS Standard</h3>
-            <p class="download-card__sub">Mesa · open drivers · universal</p>
-          </div>
-          <span class="download-card__badge">STABLE</span>
-        </div>
-        <div class="download-card__meta">
-          <div class="download-meta-row"><span class="download-meta-key">VERSION</span><span class="download-meta-val">1.0.0</span></div>
-          <div class="download-meta-row"><span class="download-meta-key">ARCH</span><span class="download-meta-val">x86_64</span></div>
-          <div class="download-meta-row"><span class="download-meta-key">SIZE</span><span class="download-meta-val">~1.2 GB</span></div>
-          <div class="download-meta-row"><span class="download-meta-key">FORMAT</span><span class="download-meta-val">.iso</span></div>
-        </div>
-        <div class="download-card__sha">
-          <div class="sha-label">SHA256</div>
-          <div class="sha-value">— placeholder — checksum will appear here on release —</div>
-        </div>
-        <a href="#" class="btn btn--primary btn--block">Download Standard →</a>
-      </div>
-
-      <!-- NVIDIA -->
-      <div class="download-card download-card--nvidia">
-        <div class="download-card__header">
-          <span class="download-card__num">02</span>
-          <div>
-            <h3 class="download-card__title">Mink-OS NVIDIA</h3>
-            <p class="download-card__sub">Proprietary NVIDIA drivers pre-layered</p>
-          </div>
-          <span class="download-card__badge download-card__badge--nvidia">NVIDIA</span>
-        </div>
-        <div class="download-card__meta">
-          <div class="download-meta-row"><span class="download-meta-key">VERSION</span><span class="download-meta-val">1.0.0</span></div>
-          <div class="download-meta-row"><span class="download-meta-key">ARCH</span><span class="download-meta-val">x86_64</span></div>
-          <div class="download-meta-row"><span class="download-meta-key">SIZE</span><span class="download-meta-val">~1.6 GB</span></div>
-          <div class="download-meta-row"><span class="download-meta-key">FORMAT</span><span class="download-meta-val">.iso</span></div>
-        </div>
-        <div class="download-card__sha">
-          <div class="sha-label">SHA256</div>
-          <div class="sha-value">— placeholder — checksum will appear here on release —</div>
-        </div>
-        <a href="#" class="btn btn--nvidia btn--block">Download NVIDIA →</a>
-      </div>
-
-    </div>
-
-    <div class="verify-block">
-      <div class="verify-block__label">Fig. 03a — Verify your download</div>
-      <div class="terminal__body terminal__body--flat">
-        <div class="terminal__line"><span class="terminal__prompt">you@host</span><span class="terminal__sep">:</span><span class="terminal__path">~/Downloads</span><span class="terminal__sep">$</span> <span class="terminal__cmd">sha256sum mink-os-1.0.0-x86_64.iso</span></div>
-        <div class="terminal__line terminal__out terminal__out--muted"># compare output against the SHA256 above</div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<script src="mink.js"></script>
+</footer>
+<script src="../../main.js"></script>
 </body>
 </html>

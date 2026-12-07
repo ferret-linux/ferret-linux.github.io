@@ -2,201 +2,127 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>zfetch — Ferret Linux</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>zfetch: a fast system fetch tool | Ferret Linux</title>
+<meta name="description" content="zfetch is a fast, good-looking system fetch tool written in Rust. Nine built-in themes, custom ASCII or image art, a terminal-adaptive layout, and a TUI config editor so you never have to edit the file by hand.">
 <link rel="icon" href="../../assets/ferret-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="zfetch.css">
+<link rel="preload" href="../../assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../ferret.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- NAVBAR -->
-<nav class="navbar">
-  <div class="container navbar__inner">
-    <div class="navbar__brand">
-      <span class="navbar__wordmark">ferret <span>zfetch</span></span>
-    </div>
-    
-    <div class="navbar__nav">
-      <a href="#cli" class="navbar__link">CLI</a>
-      <a href="#config" class="navbar__link">Config</a>
-      <a href="#themes" class="navbar__link">Themes</a>
-      <a href="../../index.html" class="navbar__link">← Back</a>
-    </div>
-    <div class="navbar__tag">TOOL · REV <span>A</span></div>
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="home-btn" href="../../"><i class="i i-home" aria-hidden="true"></i>Home</a>
+    <nav class="nav__links" aria-label="Main">
+      <button type="button" class="nav__menu" popovertarget="flavours-menu">Flavours<i class="i i-chev" aria-hidden="true"></i></button>
+      <div id="flavours-menu" class="flavours" popover>
+        <a data-world="koral" href="../../distros/koral-os/koral.html"><b>Koral OS</b></a>
+        <a data-world="rubin" href="../../distros/rubin-os/rubin.html"><b>Rubin OS</b></a>
+        <a data-world="norix" href="../../distros/norix-os/norix.html"><b>Norix OS</b></a>
+        <a data-world="mink" href="../../distros/mink-os/mink.html"><b>Mink OS</b></a>
+      </div>
+      <a href="../../tools/" aria-current="page">Tools</a>
+      <a href="../../repo/packages.html">Packages</a>
+      <a href="https://github.com/ferret-linux/zfetch-rs" aria-label="zfetch on GitHub"><i class="i i-github" aria-hidden="true"></i></a>
+    </nav>
   </div>
-</nav>
+</header>
 
-<!-- HERO -->
-<section class="hero" id="hero">
-  <div class="coord-readout">X <span id="coordX">000</span> · Y <span id="coordY">000</span></div>
-  <div class="container hero__inner">
-    <div class="hero__content">
-      <div class="hero__label">Fig. 01 — Overview</div>
-      <h1 class="hero__title">Your system.<br>Looking good.<br><span class="hero__title-accent">No config pain.</span></h1>
-      <p class="hero__subtitle">zfetch is a fast, good-looking system fetch tool written in Rust. Built-in TUI config editor, nine themes, custom ASCII and image art support, TOML config, and terminal-adaptive layout. No manual config file editing required.</p>
-      <div class="hero__actions">
-        <a href="https://github.com/ferret-linux/zfetch-rs" class="btn btn--primary">View on GitHub →</a>
-        <a href="https://github.com/ferret-linux/zfetch-rs/releases" class="btn btn--outline">Releases</a>
-      </div>
+<main id="main">
+<section class="wrap page-top" aria-labelledby="title">
+  <div class="split">
+    <div class="tool-hero">
+      <div class="hero__ident"><h1 id="title" class="display">zfetch</h1></div>
+      <p class="tagline">Your system, at a glance.</p>
+      <p class="lede">zfetch is a fast, good-looking system fetch tool written in Rust. Nine built-in themes, custom ASCII or image art, a terminal-adaptive layout, and a TUI config editor so you never have to edit the file by hand.</p>
+      <div class="cmd"><code id="cmd">rpm-ostree install zfetch</code><button type="button" class="copy" data-copy="#cmd"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
+      <p class="small">Needs the <a href="../../#repos">ferret-pkgs repo</a>. On a non-atomic Fedora, use <code>sudo dnf install zfetch</code>.</p>
     </div>
+    <div>
+      <div class="code">
+        <div class="code__bar"><span>~/.config/zfetch/config.toml</span><button type="button" class="mini" data-copy="#demo"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
+        <pre><code id="demo"><span class="k">[display]</span>
+os_art       = true
+art_position = "left"
+box_style    = "rounded"
+nerd_fonts   = true
 
-    <div class="hero__terminal">
-      <div class="terminal__bar">
-        <span class="terminal__bar-dot"></span>
-        <span class="terminal__bar-dot"></span>
-        <span class="terminal__bar-dot"></span>
-        <span class="terminal__bar-title">zfetch — terminal</span>
-      </div>
-      <div class="terminal__body">
-        <div class="terminal__line"><span class="terminal__prompt">you@host</span><span class="terminal__sep">:</span><span class="terminal__path">~</span><span class="terminal__sep">$</span> <span class="terminal__cmd">zfetch</span></div>
-        <div class="terminal__line terminal__spacer"></div>
-        <div class="terminal__line terminal__out"><span class="terminal__key">OS      </span><span class="terminal__val">Ferret Norix-OS x86_64</span></div>
-        <div class="terminal__line terminal__out"><span class="terminal__key">Kernel  </span><span class="terminal__val">6.12.0-ferret</span></div>
-        <div class="terminal__line terminal__out"><span class="terminal__key">Uptime  </span><span class="terminal__val">3h 42m</span></div>
-        <div class="terminal__line terminal__out"><span class="terminal__key">CPU     </span><span class="terminal__val">AMD Ryzen 9 7950X (32) @ 5.7GHz</span></div>
-        <div class="terminal__line terminal__out"><span class="terminal__key">GPU     </span><span class="terminal__val">NVIDIA RTX 4090</span></div>
-        <div class="terminal__line terminal__out"><span class="terminal__key">Memory  </span><span class="terminal__val">4.2 GiB / 64.0 GiB</span></div>
-        <div class="terminal__line terminal__out"><span class="terminal__key">Shell   </span><span class="terminal__val">fish 3.7.1</span></div>
-        <div class="terminal__line terminal__out"><span class="terminal__key">WM      </span><span class="terminal__val">niri</span></div>
-        <div class="terminal__line terminal__spacer"></div>
-        <div class="terminal__line"><span class="terminal__prompt">you@host</span><span class="terminal__sep">:</span><span class="terminal__path">~</span><span class="terminal__sep">$</span> <span class="terminal__cmd" id="typewriter-cmd"></span><span class="terminal__cursor" id="typewriter-cursor">█</span></div>
-        <div class="terminal__line terminal__out" id="typewriter-out"></div>
-      </div>
-    </div>
-  </div>
-</section>
+<span class="k">[colors]</span>
+theme = "catppuccin"
 
-<!-- CLI -->
-<section class="section" id="cli">
-  <div class="container">
-    <div class="section__label">Fig. 02 — CLI Reference</div>
-    <h2 class="section__title">Command line flags.</h2>
-    <p class="section__subtitle">Simple, explicit, no surprises.</p>
+<span class="k">[core]</span>
+os = true
+kernel = true
+uptime = true
 
-    <div class="cmd-table">
-      <div class="cmd-row">
-        <div class="cmd-flag">-o, --os [name]</div>
-        <div class="cmd-desc">Display OS-specific art. Optionally force a specific OS logo — e.g. <code>--os arch</code></div>
+<span class="k">[hardware]</span>
+cpu = true
+gpu = true
+memory = true</code></pre>
       </div>
-      <div class="cmd-row">
-        <div class="cmd-flag">-i, --image [path]</div>
-        <div class="cmd-desc">Display an image instead of ASCII art using the Kitty graphics protocol. Optionally specify an image path</div>
-      </div>
-      <div class="cmd-row">
-        <div class="cmd-flag">-c, --config</div>
-        <div class="cmd-desc">Launch the built-in TUI configuration editor — no manual file editing needed</div>
-      </div>
-      <div class="cmd-row">
-        <div class="cmd-flag">-r, --refresh</div>
-        <div class="cmd-desc">Force refresh of cached values — OS name and GPU detection</div>
-      </div>
-      <div class="cmd-row">
-        <div class="cmd-flag">-u, --update</div>
-        <div class="cmd-desc">Update config file to the latest version while preserving all your existing settings</div>
-      </div>
+      <p class="small" style="margin-top:var(--s3)">Created on first run. Edit it directly, or run <code>zfetch --config</code> and use the TUI editor instead.</p>
     </div>
   </div>
 </section>
 
-<!-- CONFIG -->
-<section class="section" id="config">
-  <div class="container">
-    <div class="section__label">Fig. 03 — Configuration</div>
-    <h2 class="section__title">TOML, or just use the TUI.</h2>
-    <p class="section__subtitle">Config lives at <code>~/.config/zfetch/config.toml</code> — created automatically on first run. Edit it directly or launch <code>zfetch --config</code> and never touch a file.</p>
-
-    <div class="hero__terminal">
-      <div class="terminal__bar">
-        <span class="terminal__bar-dot"></span>
-        <span class="terminal__bar-dot"></span>
-        <span class="terminal__bar-dot"></span>
-        <span class="terminal__bar-title">~/.config/zfetch/config.toml</span>
-      </div>
-      <div class="terminal__body terminal__body--tall">
-        <div class="terminal__line terminal__out"><span class="terminal__comment"># display</span></div>
-        <div class="terminal__line terminal__out">[display]</div>
-        <div class="terminal__line terminal__out">os_art       = <span class="terminal__bool">true</span></div>
-        <div class="terminal__line terminal__out">art_position = <span class="terminal__string">"left"</span></div>
-        <div class="terminal__line terminal__out">box_style    = <span class="terminal__string">"rounded"</span></div>
-        <div class="terminal__line terminal__out">nerd_fonts   = <span class="terminal__bool">true</span></div>
-        <div class="terminal__line terminal__spacer"></div>
-        <div class="terminal__line terminal__out"><span class="terminal__comment"># theme & colors</span></div>
-        <div class="terminal__line terminal__out">[colors]</div>
-        <div class="terminal__line terminal__out">theme  = <span class="terminal__string">"catppuccin"</span></div>
-        <div class="terminal__line terminal__spacer"></div>
-        <div class="terminal__line terminal__out"><span class="terminal__comment"># what to show</span></div>
-        <div class="terminal__line terminal__out">[core]</div>
-        <div class="terminal__line terminal__out">os = <span class="terminal__bool">true</span>  kernel = <span class="terminal__bool">true</span>  uptime = <span class="terminal__bool">true</span></div>
-        <div class="terminal__line terminal__spacer"></div>
-        <div class="terminal__line terminal__out">[hardware]</div>
-        <div class="terminal__line terminal__out">cpu = <span class="terminal__bool">true</span>  gpu = <span class="terminal__bool">true</span>  memory = <span class="terminal__bool">true</span></div>
-        <div class="terminal__line terminal__spacer"></div>
-        <div class="terminal__line terminal__out">[userspace]</div>
-        <div class="terminal__line terminal__out">shell = <span class="terminal__bool">true</span>  wm = <span class="terminal__bool">true</span>  terminal = <span class="terminal__bool">true</span>  packages = <span class="terminal__bool">true</span></div>
-      </div>
-    </div>
-
-    <div class="install-block">
-      <div class="verify-block__label">Fig. 03a — Install</div>
-      <div class="terminal__body terminal__body--flat">
-        <div class="terminal__line"><span class="terminal__prompt">you@host</span><span class="terminal__sep">:</span><span class="terminal__path">~/zfetch-rs</span><span class="terminal__sep">$</span> <span class="terminal__cmd">cargo install --path .</span></div>
-        <div class="terminal__line terminal__out terminal__out--muted"># or grab the precompiled binary from the releases page</div>
-      </div>
-    </div>
+<section id="flags" class="sec wrap" aria-labelledby="flags-h">
+  <div class="sec__head">
+    <h2 id="flags-h" class="h2">Command-line flags.</h2>
+    <p class="lede">Simple, explicit, no surprises.</p>
+  </div>
+  <ul class="points" style="margin-top:0">
+    <li><b><code>-o, --os [name]</code></b><span>Show OS-specific art, or force a specific logo, e.g. <code>--os arch</code></span></li>
+    <li><b><code>-i, --image [path]</code></b><span>Show an image instead of ASCII art, using the Kitty graphics protocol</span></li>
+    <li><b><code>-c, --config</code></b><span>Open the built-in TUI configuration editor</span></li>
+    <li><b><code>-r, --refresh</code></b><span>Refresh cached values: OS name and GPU detection</span></li>
+    <li><b><code>-u, --update</code></b><span>Update the config to the latest version and keep your settings</span></li>
+  </ul>
+</section>
+<section id="themes" class="sec wrap" aria-labelledby="themes-h">
+  <div class="sec__head">
+    <h2 id="themes-h" class="h2">Nine themes.</h2>
+    <p class="lede">Set <code>theme = "name"</code> or pick one in the TUI. <code>default</code> follows your terminal colours.</p>
+  </div>
+  <ul class="chips">
+    <li>default</li>
+    <li>dracula</li>
+    <li>catppuccin</li>
+    <li>nord</li>
+    <li>gruvbox</li>
+    <li>eldritch</li>
+    <li>kanagawa</li>
+    <li>tokyonight</li>
+    <li>onedark</li>
+  </ul>
+</section>
+<section id="install" class="sec wrap" aria-labelledby="install-h">
+  <div class="sec__head">
+    <h2 id="install-h" class="h2">Other ways in.</h2>
+    <p class="lede">Not on a Fedora system? Build it with Cargo, or grab a binary.</p>
+  </div>
+  <div class="split">
+    <div class="code"><div class="code__bar"><span>from source</span></div><pre><code>git clone https://github.com/ferret-linux/zfetch-rs
+cd zfetch-rs
+cargo install --path .</code></pre></div>
+    <div><p class="lede">Precompiled binaries are on the <a href="https://github.com/ferret-linux/zfetch-rs/releases">releases page</a>.</p></div>
   </div>
 </section>
+</main>
 
-<!-- THEMES -->
-<section class="section" id="themes">
-  <div class="container">
-    <div class="section__label">Fig. 04 — Built-in Themes</div>
-    <h2 class="section__title">Nine themes, zero setup.</h2>
-    <p class="section__subtitle">Set <code>theme = "name"</code> in your config or pick one in the TUI. Switch anytime.</p>
-
-    <div class="theme-grid">
-      <div class="theme-card theme-card--default">
-        <div class="theme-card__name">default</div>
-        <div class="theme-card__sub">follows your terminal colors</div>
-      </div>
-      <div class="theme-card theme-card--dracula">
-        <div class="theme-card__name">dracula</div>
-        <div class="theme-card__sub">purple · pink · dark</div>
-      </div>
-      <div class="theme-card theme-card--catppuccin">
-        <div class="theme-card__name">catppuccin</div>
-        <div class="theme-card__sub">pastel · warm · soft</div>
-      </div>
-      <div class="theme-card theme-card--nord">
-        <div class="theme-card__name">nord</div>
-        <div class="theme-card__sub">arctic · cool blue · minimal</div>
-      </div>
-      <div class="theme-card theme-card--gruvbox">
-        <div class="theme-card__name">gruvbox</div>
-        <div class="theme-card__sub">retro · warm · earthy</div>
-      </div>
-      <div class="theme-card theme-card--eldritch">
-        <div class="theme-card__name">eldritch</div>
-        <div class="theme-card__sub">dark · eerie · green</div>
-      </div>
-      <div class="theme-card theme-card--kanagawa">
-        <div class="theme-card__name">kanagawa</div>
-        <div class="theme-card__sub">japanese ink · deep blue</div>
-      </div>
-      <div class="theme-card theme-card--tokyonight">
-        <div class="theme-card__name">tokyonight</div>
-        <div class="theme-card__sub">neon · city · dark blue</div>
-      </div>
-      <div class="theme-card theme-card--onedark">
-        <div class="theme-card__name">onedark</div>
-        <div class="theme-card__sub">atom · balanced · clean</div>
-      </div>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="brand" href="../../"><img src="../../assets/ferret-icon.png" alt="" width="30" height="30">Ferret Linux</a>
+      <p>Signed Fedora bootc images, rebuilt five times a day.</p>
     </div>
+    <div><h2>Flavours</h2><ul><li><a href="../../distros/koral-os/koral.html">Koral OS</a></li><li><a href="../../distros/rubin-os/rubin.html">Rubin OS</a></li><li><a href="../../distros/norix-os/norix.html">Norix OS</a></li><li><a href="../../distros/mink-os/mink.html">Mink OS</a></li></ul></div>
+    <div><h2>Tools</h2><ul><li><a href="../otter/otter.html">Otter</a></li><li><a href="../zfetch/zfetch.html">zfetch</a></li><li><a href="../zrun/zrun.html">zrun</a></li></ul></div>
+    <div><h2>Source</h2><ul><li><a href="https://github.com/ferret-linux/zfetch-rs">zfetch on GitHub</a></li><li><a href="../../repo/packages.html">Package browser</a></li><li><a href="../../repo/RPM-GPG-KEY-ferret">RPM GPG key</a></li></ul></div>
   </div>
-</section>
-
-<script src="zfetch.js"></script>
+</footer>
+<script src="../../main.js" defer></script>
 </body>
 </html>

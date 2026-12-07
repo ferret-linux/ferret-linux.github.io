@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Tools: Ferret Linux</title>
+<meta name="description" content="Otter, zfetch and zrun: small tools built alongside the Ferret flavours for containers, system info and scripts. All three ship from the ferret-pkgs repo.">
+<link rel="icon" href="../assets/ferret-icon.png">
+<link rel="preload" href="../assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../ferret.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="home-btn" href="../"><i class="i i-home" aria-hidden="true"></i>Home</a>
+    <nav class="nav__links" aria-label="Main">
+      <button type="button" class="nav__menu" popovertarget="flavours-menu">Flavours<i class="i i-chev" aria-hidden="true"></i></button>
+      <div id="flavours-menu" class="flavours" popover>
+        <a data-world="koral" href="../distros/koral-os/koral.html"><b>Koral OS</b></a>
+        <a data-world="rubin" href="../distros/rubin-os/rubin.html"><b>Rubin OS</b></a>
+        <a data-world="norix" href="../distros/norix-os/norix.html"><b>Norix OS</b></a>
+        <a data-world="mink" href="../distros/mink-os/mink.html"><b>Mink OS</b></a>
+      </div>
+      <a href="./" aria-current="page">Tools</a>
+      <a href="../repo/packages.html">Packages</a>
+      <a href="https://github.com/ferret-linux" aria-label="GitHub"><i class="i i-github" aria-hidden="true"></i></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap page-top">
+  <div class="sec__head tool-intro">
+    <h1 class="display">Tools.</h1>
+    <p class="lede">Small utilities built alongside the Ferret flavours: one for containers, one for system info, one for your scripts. All three ship from the ferret-pkgs repo.</p>
+    <div class="cmd"><code id="all">rpm-ostree install otter zfetch zrun</code><button type="button" class="copy" data-copy="#all"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
+    <p class="small">Needs the <a href="../#repos">ferret-pkgs repo</a>. On a non-atomic Fedora, use <code>sudo dnf install</code> instead.</p>
+  </div>
+
+  <section class="toolrow" aria-labelledby="otter-h">
+    <div class="split">
+      <div>
+        <h2 id="otter-h" class="toolrow__name"><img src="../assets/otter.png" alt="" width="52" height="52">Otter</h2>
+        <p class="lede">Containers that feel like part of your system. Otter creates and manages host-integrated Linux environments on Podman, Docker or nerdctl. You describe them in a TOML manifest, build them with one command, and export their apps to your desktop.</p>
+        <ul class="points">
+          <li><b>60 ready images</b><span>Across 24 families, from Arch and Debian to Alpine, Void and Wolfi.</span></li>
+          <li><b>Rolls back on failure</b><span>A half-built container is removed if setup fails partway.</span></li>
+          <li><b>Full lifecycle</b><span>Lock, upgrade, back up and restore, plus resource limits and GPU access.</span></li>
+          <li><b>Docs built in</b><span>An offline docs browser ships in the binary: <code>otter docs</code>.</span></li>
+        </ul>
+        <a class="link toolrow__more" href="otter/otter.html">More about Otter <i class="i i-arrow" aria-hidden="true"></i></a>
+      </div>
+      <div class="code">
+        <div class="code__bar"><span>manifest.toml</span></div>
+        <pre><code><span class="k">[[container]]</span>
+name      = "arch-dev"
+image     = "arch"
+start-now = true
+additional.packages = ["git", "vim", "nodejs"]
+exported.apps       = ["htop"]
+
+<span class="c"># then</span>
+otter assemble create -f manifest.toml</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="toolrow" aria-labelledby="zfetch-h">
+    <div class="split">
+      <div>
+        <h2 id="zfetch-h" class="toolrow__name">zfetch</h2>
+        <p class="lede">Your system at a glance. A fast fetch tool written in Rust, with a layout that adapts to your terminal and a built-in TUI editor, so you never edit the config by hand.</p>
+        <ul class="points">
+          <li><b>Nine themes</b><span>Dracula, Catppuccin, Nord, Gruvbox, Tokyo Night and more, or follow your terminal.</span></li>
+          <li><b>Image art</b><span>Show a picture instead of ASCII with <code>--image</code>, over the Kitty graphics protocol.</span></li>
+        </ul>
+        <a class="link toolrow__more" href="zfetch/zfetch.html">More about zfetch <i class="i i-arrow" aria-hidden="true"></i></a>
+      </div>
+      <div class="code">
+        <div class="code__bar"><span>terminal</span></div>
+        <pre><code>zfetch              <span class="c"># show it</span>
+zfetch --os arch    <span class="c"># force a logo</span>
+zfetch --config     <span class="c"># open the TUI editor</span></code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="toolrow" aria-labelledby="zrun-h">
+    <div class="split">
+      <div>
+        <h2 id="zrun-h" class="toolrow__name">zrun</h2>
+        <p class="lede">All your scripts in one place. Drop <code>.sh</code> files in a folder, describe and tag them in the file itself, then pick and run them from a TUI or the CLI. Every run is recorded.</p>
+        <ul class="points">
+          <li><b>Tags in the file</b><span>A <code># @tags:</code> line, no separate config.</span></li>
+          <li><b>Fuzzy picker</b><span>Search, filter by tag and preview the source before you run it.</span></li>
+        </ul>
+        <a class="link toolrow__more" href="zrun/zrun.html">More about zrun <i class="i i-arrow" aria-hidden="true"></i></a>
+      </div>
+      <div class="code">
+        <div class="code__bar"><span>backup-home.sh</span></div>
+        <pre><code>#!/bin/bash
+<span class="k"># Back up home directory to external drive</span>
+<span class="k"># @tags: backup, system</span>
+
+rsync -avz --exclude='.cache' ~/ /mnt/backup/home/</code></pre>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="brand" href="../"><img src="../assets/ferret-icon.png" alt="" width="30" height="30">Ferret Linux</a>
+      <p>Signed Fedora bootc images, rebuilt five times a day.</p>
+    </div>
+    <div><h2>Flavours</h2><ul><li><a href="../distros/koral-os/koral.html">Koral OS</a></li><li><a href="../distros/rubin-os/rubin.html">Rubin OS</a></li><li><a href="../distros/norix-os/norix.html">Norix OS</a></li><li><a href="../distros/mink-os/mink.html">Mink OS</a></li></ul></div>
+    <div><h2>Tools</h2><ul><li><a href="otter/otter.html">Otter</a></li><li><a href="zfetch/zfetch.html">zfetch</a></li><li><a href="zrun/zrun.html">zrun</a></li></ul></div>
+    <div><h2>Source</h2><ul><li><a href="https://github.com/ferret-linux">GitHub</a></li><li><a href="../repo/packages.html">Package browser</a></li><li><a href="../repo/RPM-GPG-KEY-ferret">RPM GPG key</a></li></ul></div>
+  </div>
+</footer>
+<script src="../main.js" defer></script>
+</body>
+</html>
