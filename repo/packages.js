@@ -1,6 +1,6 @@
 const REPOS = {
-  pkgs:  { label: 'ferret-pkgs',  wordmark: 'Packages repository' },
-  kmods: { label: 'ferret-kmods', wordmark: 'Kernel module repository' },
+  pkgs:  { label: 'ferret-pkgs',  wordmark: 'Packages repository', repoFile: 'ferret-pkgs.repo' },
+  kmods: { label: 'ferret-kmods', wordmark: 'Kernel module repository', repoFile: 'ferret-kmods.repo' },
 };
 
 let activeRepo = 'pkgs';
@@ -8,15 +8,21 @@ const cache = {};
 
 const $ = id => document.getElementById(id);
 
+function syncRepoHeader(repo) {
+  const info = REPOS[repo];
+  const wordmark = $('navbar-repo-name');
+  const repoCmd = $('repo-cmd');
+  if (wordmark) wordmark.textContent = info.wordmark;
+  if (repoCmd) repoCmd.textContent = `sudo curl -fsSLo /etc/yum.repos.d/${info.repoFile} https://ferret-linux.github.io/repo/${info.repoFile}`;
+}
+
 function switchRepo(repo) {
+  if (!Object.hasOwn(REPOS, repo)) repo = 'pkgs';
   activeRepo = repo;
 
-  const search = $('search-input');
   const repoSelect = $('repo-select');
-  const wordmark = $('navbar-repo-name');
   if (repoSelect) repoSelect.value = repo;
-  if (search) search.value = '';
-  if (wordmark) wordmark.textContent = REPOS[repo].wordmark;
+  syncRepoHeader(repo);
 
   loadRepo(repo);
 }
@@ -107,9 +113,9 @@ function parseXml(xml) {
 }
 
 // ── Stats ────────────────────────────────────────────────
-function updateStats(repo, pkgs) {
+function updateStats(repo, pkgs, shown = pkgs.length) {
   $('stat-repo').textContent = REPOS[repo].label;
-  $('stat-total').textContent = pkgs.length;
+  $('stat-total').textContent = shown === pkgs.length ? `${pkgs.length}` : `${shown} of ${pkgs.length}`;
   const newest = pkgs.reduce((m, p) => p.time > m ? p.time : m, 0);
   $('stat-updated').textContent = newest ? new Date(newest * 1000).toISOString().slice(0, 10) : '—';
 }
@@ -127,14 +133,15 @@ function renderPackages() {
   );
 
   const sorters = {
-    size:    (a, b) => b.size - a.size,
+    size:    (a, b) => b.size - a.size || a.name.localeCompare(b.name),
     name:    (a, b) => a.name.localeCompare(b.name),
-    version: (a, b) => a.version.localeCompare(b.version),
+    version: (a, b) => a.version.localeCompare(b.version, undefined, { numeric: true, sensitivity: 'base' }) || a.name.localeCompare(b.name),
   };
   if (sorters[sort]) out.sort(sorters[sort]);
+  updateStats(activeRepo, pkgs, out.length);
 
   if (!out.length) {
-    list.innerHTML = stateBox('No packages match', `Nothing in ${REPOS[activeRepo].label} matches “${esc(query)}”. Try a shorter name.`);
+    list.innerHTML = `<div class="state-row"><p><b>No packages match</b>Nothing in ${REPOS[activeRepo].label} matches “${esc(query)}”.</p><button type="button" class="mini" data-clear-search style="margin-top:var(--s4)">Clear search</button></div>`;
     return;
   }
 
@@ -160,15 +167,20 @@ const fmtSize = b => !b ? '' : b > 1048576 ? (b / 1048576).toFixed(1) + ' MB' : 
 
 // ── Boot ─────────────────────────────────────────────────
 const initialRepo = new URLSearchParams(window.location.search).get('repo');
-if (initialRepo && REPOS[initialRepo]) {
+if (initialRepo && Object.hasOwn(REPOS, initialRepo)) {
   activeRepo = initialRepo;
   const repoSelect = $('repo-select');
   if (repoSelect) repoSelect.value = initialRepo;
 }
-const wordmark = $('navbar-repo-name');
-if (wordmark) wordmark.textContent = REPOS[activeRepo].wordmark;
+syncRepoHeader(activeRepo);
 loadRepo(activeRepo);
 
 $('search-input')?.addEventListener('input', renderPackages);
 $('sort-select')?.addEventListener('change', renderPackages);
 $('repo-select')?.addEventListener('change', e => switchRepo(e.target.value));
+$('pkg-list')?.addEventListener('click', (e) => {
+  if (!e.target.closest('[data-clear-search]')) return;
+  const search = $('search-input');
+  if (search) { search.value = ''; search.focus(); }
+  renderPackages();
+});

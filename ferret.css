@@ -328,13 +328,14 @@ code, pre { font-family: var(--mono); }
 .field input, .field select { min-height: 46px; padding: 0 var(--s4); border-radius: 12px; border: 1px solid var(--line-2); background: var(--glass); color: var(--text); font: 400 15px var(--sans); }
 .field select option { background: var(--bg-2); }
 .field input::placeholder { color: var(--text-3); }
-.field input:focus, .field select:focus { outline: none; border-color: var(--accent); }
+.cmd--full { width: 100%; }
+.field input:focus, .field select:focus { border-color: var(--accent); }
 .stats { display: flex; flex-wrap: wrap; gap: var(--s4); font-size: 14px; color: var(--text-2); margin-bottom: var(--s4); }
 .stats b { color: var(--text); font-family: var(--mono); font-weight: 500; }
 .pkgs { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .pkgs th { text-align: left; font-size: 13px; font-weight: 500; color: var(--text-3); padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line-2); position: sticky; top: 0; background: var(--bg); }
 .pkgs td { padding: 12px 12px 12px 0; border-bottom: 1px solid var(--line); font-size: 14px; color: var(--text-2); vertical-align: top; }
-.pkgs .n code { color: var(--text); font-weight: 500; }
+.pkgs .n code { color: var(--text); font-weight: 500; overflow-wrap: anywhere; }
 .pkgs .n small { display: block; margin-top: 2px; font-size: 14px; }
 .pkgs .num { font-family: var(--mono); font-size: 13px; white-space: nowrap; }
 .pkgs .act { text-align: right; padding-right: 0; }
@@ -342,6 +343,15 @@ code, pre { font-family: var(--mono); }
 .state-row { padding: var(--s8) 0; text-align: center; color: var(--text-2); }
 .state-row b { display: block; color: var(--text); font-size: 18px; font-weight: 600; margin-bottom: var(--s2); }
 @media (max-width: 700px) { .controls { grid-template-columns: 1fr 1fr; } .controls .field:first-child { grid-column: 1 / -1; } .pkgs .hide-sm { display: none; } }
+@media (max-width: 640px) {
+  .pkgs thead { display: none; }
+  .pkgs, .pkgs tbody { display: block; width: 100%; }
+  .pkgs tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .pkgs td { display: block; padding: 0; border: 0; min-width: 0; }
+  .pkgs .n { grid-column: 1 / -1; }
+  .pkgs .num { white-space: normal; overflow-wrap: anywhere; }
+  .pkgs .act .mini { min-height: 44px; padding: 0 16px; }
+}
 
 /* ── Arrival: hero rises in, each world reveals in its own way ── */
 .hero__in > * { animation: rise .75s var(--ease) both; }
