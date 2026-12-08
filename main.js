@@ -426,9 +426,9 @@ document.querySelectorAll(".flavours[popover]").forEach((menu) => {
   menu.addEventListener("beforetoggle", (e) => {
     btn.setAttribute("aria-expanded", e.newState === "open");
     if (e.newState !== "open") return;
-    const r = btn.getBoundingClientRect(), w = menu.offsetWidth || 140, pad = 16;
-    menu.style.top = `${r.bottom + scrollY + 10}px`;
-    menu.style.left = `${Math.max(pad, Math.min(r.left + r.width / 2 - w / 2, innerWidth - w - pad)) + scrollX}px`;
+    const r = btn.getBoundingClientRect(), w = menu.offsetWidth || 148, pad = 16;
+    menu.style.top = `${r.bottom + 10}px`;
+    menu.style.left = `${Math.max(pad, Math.min(r.left + r.width / 2 - w / 2, innerWidth - w - pad))}px`;
   });
   menu.addEventListener("click", (e) => e.target.closest("a") && menu.hidePopover());
 });
