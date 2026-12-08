@@ -18,12 +18,12 @@
   <div class="wrap nav__in">
     <a class="home-btn" href="../../"><i class="i i-home" aria-hidden="true"></i>Home</a>
     <nav class="nav__links" aria-label="Main">
-      <button type="button" class="nav__menu" popovertarget="flavours-menu">Flavours<i class="i i-chev" aria-hidden="true"></i></button>
+      <button type="button" class="nav__menu" popovertarget="flavours-menu">Distros<i class="i i-chev" aria-hidden="true"></i></button>
       <div id="flavours-menu" class="flavours" popover>
-        <a data-world="koral" href="../../distros/koral-os/koral.html"><b>Koral OS</b></a>
-        <a data-world="rubin" href="../../distros/rubin-os/rubin.html"><b>Rubin OS</b></a>
-        <a data-world="norix" href="../../distros/norix-os/norix.html"><b>Norix OS</b></a>
-        <a data-world="mink" href="../../distros/mink-os/mink.html"><b>Mink OS</b></a>
+        <a data-world="koral" href="../../distros/koral-os/koral.html"><b>Koral-OS</b></a>
+        <a data-world="rubin" href="../../distros/rubin-os/rubin.html"><b>Rubin-OS</b></a>
+        <a data-world="norix" href="../../distros/norix-os/norix.html"><b>Norix-OS</b></a>
+        <a data-world="mink" href="../../distros/mink-os/mink.html"><b>Mink-OS</b></a>
       </div>
       <a href="../../tools/">Tools</a>
       <a href="../../repo/packages.html">Packages</a>
@@ -36,7 +36,7 @@
 <section class="hero" aria-labelledby="hero-h">
   <canvas class="fx" data-mode="2" aria-hidden="true"></canvas>
   <div class="wrap hero__in">
-    <div class="hero__ident"><img src="../../assets/marks/rubin-os.png" alt="" width="309" height="200"><h1 id="hero-h" class="display">Rubin OS</h1></div>
+    <div class="hero__ident"><img src="../../assets/marks/rubin-os.png" alt="" width="309" height="200"><h1 id="hero-h" class="display">Rubin-OS</h1></div>
     <p class="tagline">GNOME, cut in ruby.</p>
 
     <form class="board" data-picker data-system="rubin-os" aria-label="Choose your Rubin image">
@@ -53,26 +53,26 @@
       <code id="cmd" data-cmd>sudo bootc switch ghcr.io/ferret-linux/rubin-os:latest</code>
       <button type="button" class="copy" data-copy="#cmd"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button>
     </div>
-    <p class="small">mx is stripped, gx is for gaming, vx for development and VMs, dx for development. Run it on any Fedora atomic or bootc system, then reboot.</p>
+    <p class="small">Variants: <code>general</code> everyday desktop, <code>mx</code> minimal, <code>gx</code> gaming, <code>vx</code> dev + VMs, <code>dx</code> developer. Run on Fedora atomic/bootc, then reboot; <code>/home</code> stays intact.</p>
   </div>
 </section>
 
 <section class="sec wrap" aria-labelledby="show-h">
   <div class="split">
     <div>
-      <h2 id="show-h" class="h2">This is Rubin.</h2>
-      <p class="lede" style="margin-top:var(--s4)">Rubin-OS is the Mink core with GNOME on top, finished with a ruby theme, tweaks and extensions already set up. Ghostty for the terminal, Bazaar for Flatpaks.</p>
+      <h2 id="show-h" class="h2">GNOME tuned in ruby.</h2>
+      <p class="lede" style="margin-top:var(--s4)">Rubin-OS layers GNOME on the Mink-OS base with a ruby theme, curated shell extensions and tweaks, Ghostty, and Bazaar for Flatpaks.</p>
       <ul class="points">
         <li><b>Desktop</b><span>GNOME</span></li>
-        <li><b>Finish</b><span>Ruby theming, tweaks and extensions, already set up</span></li>
+        <li><b>Finish</b><span>Ruby theming, tweaks and extensions, preconfigured</span></li>
         <li><b>Terminal</b><span>Ghostty</span></li>
         <li><b>App store</b><span>Bazaar, for Flatpaks</span></li>
-        <li><b>Browser</b><span>Included</span></li>
-        <li class="out"><b>Extra GNOME apps</b><span>No Rhythmbox, Maps or Weather: no clutter</span></li>
+        <li><b>Browser</b><span>Included out of the box</span></li>
+        <li class="out"><b>Extra GNOME apps</b><span>No Rhythmbox, Maps or Weather preinstalled</span></li>
       </ul>
-      <p class="core">Underneath is <a href="../mink-os/mink.html">Mink OS</a>, the shared core: codecs, non-free Mesa, ZFS, Xbox controller drivers, DisplayLink and kernel modules, plus NVIDIA and CUDA on every <code>-nvidia</code> image.</p>
+      <p class="core">Hardware core from <a href="../mink-os/mink.html">Mink-OS</a>: multimedia codecs, non-free Mesa, OpenZFS, Xbox controllers, DisplayLink, and kernel modules, plus NVIDIA + CUDA on <code>-nvidia</code> tags.</p>
     </div>
-    <div class="portal__media"><div class="shot"><picture><source srcset="../../assets/rubin-os-preview.webp" type="image/webp"><img src="../../assets/rubin-os-preview.png" alt="Rubin-OS desktop: GNOME overview with a desert wallpaper and the dash" width="1920" height="1080" loading="lazy" decoding="async"></picture></div></div>
+    <div class="portal__media"><div class="shot"><picture><source srcset="../../assets/rubin-os-preview.webp" type="image/webp"><img src="../../assets/rubin-os-preview.png" alt="GNOME desktop overview preview; Rubin-OS ships configured with ruby theming and extensions" width="1920" height="1080"></picture></div></div>
   </div>
 </section>
 
@@ -80,7 +80,7 @@
   <div class="split">
     <div class="sec__head" style="margin:0">
       <h2 id="verify-h" class="h2">Check the signature.</h2>
-      <p class="lede">Every image is signed with cosign. The public key, <code>cosign.pub</code>, lives in the <a href="https://github.com/ferret-linux/rubin-os">rubin-os repository</a>. Images rebuild from <code>fedora-bootc:latest</code> five times a day and are verified after every push.</p>
+      <p class="lede">Every image is signed with cosign and rebuilt five times a day from <code>fedora-bootc:latest</code>. Grab <code>cosign.pub</code> from the <a href="https://github.com/ferret-linux/rubin-os">rubin-os repository</a> first, then verify:</p>
     </div>
     <div class="code">
       <div class="code__bar"><span>verify rubin-os</span><button type="button" class="mini" data-copy="#verify-cmd"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
@@ -92,9 +92,9 @@
 <section class="sec wrap" aria-labelledby="others-h">
   <div class="sec__head"><h2 id="others-h" class="h2">The other distros.</h2></div>
   <div class="others">
-    <a class="other" data-world="koral" href="../koral-os/koral.html"><img src="../../assets/koral-os.png" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Koral OS</b><span>Stock KDE Plasma</span></div></a>
-    <a class="other" data-world="norix" href="../norix-os/norix.html"><img src="../../assets/norix-os.png" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Norix OS</b><span>niri · MangoWC · Noctalia</span></div></a>
-    <a class="other" data-world="mink" href="../mink-os/mink.html"><img src="../../assets/mink-os.png" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Mink OS</b><span>Headless core</span></div></a>
+    <a class="other" data-world="koral" href="../koral-os/koral.html"><img src="../../assets/koral-os.png" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Koral-OS</b><span>Stock KDE Plasma</span></div></a>
+    <a class="other" data-world="norix" href="../norix-os/norix.html"><img src="../../assets/norix-os.png" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Norix-OS</b><span>niri, MangoWC, Noctalia</span></div></a>
+    <a class="other" data-world="mink" href="../mink-os/mink.html"><img src="../../assets/mink-os.png" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Mink-OS</b><span>Headless core</span></div></a>
   </div>
 </section>
 </main>
@@ -105,7 +105,7 @@
       <a class="brand" href="../../"><img src="../../assets/ferret-icon.png" alt="" width="30" height="30" loading="lazy" decoding="async">Ferret Linux</a>
       <p>Signed Fedora bootc images, rebuilt five times a day.</p>
     </div>
-    <div><h2>Flavours</h2><ul><li><a href="../koral-os/koral.html">Koral OS</a></li><li><a href="../rubin-os/rubin.html">Rubin OS</a></li><li><a href="../norix-os/norix.html">Norix OS</a></li><li><a href="../mink-os/mink.html">Mink OS</a></li></ul></div>
+    <div><h2>Distros</h2><ul><li><a href="../koral-os/koral.html">Koral-OS</a></li><li><a href="../rubin-os/rubin.html">Rubin-OS</a></li><li><a href="../norix-os/norix.html">Norix-OS</a></li><li><a href="../mink-os/mink.html">Mink-OS</a></li></ul></div>
     <div><h2>Tools</h2><ul><li><a href="../../tools/otter/otter.html">Otter</a></li><li><a href="../../tools/zfetch/zfetch.html">zfetch</a></li><li><a href="../../tools/zrun/zrun.html">zrun</a></li></ul></div>
     <div><h2>Source</h2><ul><li><a href="https://github.com/ferret-linux/rubin-os">rubin-os on GitHub</a></li><li><a href="../../repo/packages.html">Package browser</a></li><li><a href="../../repo/RPM-GPG-KEY-ferret">RPM GPG key</a></li></ul></div>
   </div>

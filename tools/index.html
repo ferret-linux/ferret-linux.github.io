@@ -18,12 +18,12 @@
   <div class="wrap nav__in">
     <a class="home-btn" href="../"><i class="i i-home" aria-hidden="true"></i>Home</a>
     <nav class="nav__links" aria-label="Main">
-      <button type="button" class="nav__menu" popovertarget="flavours-menu">Flavours<i class="i i-chev" aria-hidden="true"></i></button>
+      <button type="button" class="nav__menu" popovertarget="flavours-menu">Distros<i class="i i-chev" aria-hidden="true"></i></button>
       <div id="flavours-menu" class="flavours" popover>
-        <a data-world="koral" href="../distros/koral-os/koral.html"><b>Koral OS</b></a>
-        <a data-world="rubin" href="../distros/rubin-os/rubin.html"><b>Rubin OS</b></a>
-        <a data-world="norix" href="../distros/norix-os/norix.html"><b>Norix OS</b></a>
-        <a data-world="mink" href="../distros/mink-os/mink.html"><b>Mink OS</b></a>
+        <a data-world="koral" href="../distros/koral-os/koral.html"><b>Koral-OS</b></a>
+        <a data-world="rubin" href="../distros/rubin-os/rubin.html"><b>Rubin-OS</b></a>
+        <a data-world="norix" href="../distros/norix-os/norix.html"><b>Norix-OS</b></a>
+        <a data-world="mink" href="../distros/mink-os/mink.html"><b>Mink-OS</b></a>
       </div>
       <a href="./" aria-current="page">Tools</a>
       <a href="../repo/packages.html">Packages</a>
@@ -35,9 +35,13 @@
 <main id="main" class="wrap page-top">
   <div class="sec__head tool-intro">
     <h1 class="display">Tools.</h1>
-    <p class="lede">Small utilities built alongside the Ferret flavours: one for containers, one for system info, one for your scripts. All three ship from the ferret-pkgs repo.</p>
+    <p class="lede">Small utilities built alongside the Ferret distros: one for containers, one for system info, one for your scripts. All three ship from the ferret-pkgs repo.</p>
     <div class="cmd"><code id="all">rpm-ostree install otter zfetch zrun</code><button type="button" class="copy" data-copy="#all"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
-    <p class="small">Needs the <a href="../#repos">ferret-pkgs repo</a>. On a non-atomic Fedora, use <code>sudo dnf install</code> instead.</p>
+    <p class="small">Requires the ferret-pkgs repo below. On non-atomic Fedora, use <code>sudo dnf install otter zfetch zrun</code>.</p>
+    <details class="repo-inline">
+      <summary>Add the ferret-pkgs repo first</summary>
+      <div class="cmd cmd--full"><code id="tools-repo">sudo curl -fsSLo /etc/yum.repos.d/ferret-pkgs.repo https://ferret-linux.github.io/repo/ferret-pkgs.repo</code><button type="button" class="copy" data-copy="#tools-repo"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
+    </details>
   </div>
 
   <section class="toolrow" aria-labelledby="otter-h">
@@ -54,8 +58,8 @@
         <a class="link toolrow__more" href="otter/otter.html">More about Otter <i class="i i-arrow" aria-hidden="true"></i></a>
       </div>
       <div class="code">
-        <div class="code__bar"><span>manifest.toml</span></div>
-        <pre><code><span class="k">[[container]]</span>
+        <div class="code__bar"><span>manifest.toml</span><button type="button" class="mini" data-copy="#demo-otter"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
+        <pre><code id="demo-otter"><span class="k">[[container]]</span>
 name      = "arch-dev"
 image     = "arch"
 start-now = true
@@ -80,8 +84,8 @@ otter assemble create -f manifest.toml</code></pre>
         <a class="link toolrow__more" href="zfetch/zfetch.html">More about zfetch <i class="i i-arrow" aria-hidden="true"></i></a>
       </div>
       <div class="code">
-        <div class="code__bar"><span>terminal</span></div>
-        <pre><code>zfetch              <span class="c"># show it</span>
+        <div class="code__bar"><span>terminal</span><button type="button" class="mini" data-copy="#demo-zfetch"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
+        <pre><code id="demo-zfetch">zfetch              <span class="c"># show it</span>
 zfetch --os arch    <span class="c"># force a logo</span>
 zfetch --config     <span class="c"># open the TUI editor</span></code></pre>
       </div>
@@ -100,8 +104,8 @@ zfetch --config     <span class="c"># open the TUI editor</span></code></pre>
         <a class="link toolrow__more" href="zrun/zrun.html">More about zrun <i class="i i-arrow" aria-hidden="true"></i></a>
       </div>
       <div class="code">
-        <div class="code__bar"><span>backup-home.sh</span></div>
-        <pre><code>#!/bin/bash
+        <div class="code__bar"><span>backup-home.sh</span><button type="button" class="mini" data-copy="#demo-zrun"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
+        <pre><code id="demo-zrun">#!/bin/bash
 <span class="k"># Back up home directory to external drive</span>
 <span class="k"># @tags: backup, system</span>
 
@@ -117,7 +121,7 @@ rsync -avz --exclude='.cache' ~/ /mnt/backup/home/</code></pre>
       <a class="brand" href="../"><img src="../assets/ferret-icon.png" alt="" width="30" height="30" loading="lazy" decoding="async">Ferret Linux</a>
       <p>Signed Fedora bootc images, rebuilt five times a day.</p>
     </div>
-    <div><h2>Flavours</h2><ul><li><a href="../distros/koral-os/koral.html">Koral OS</a></li><li><a href="../distros/rubin-os/rubin.html">Rubin OS</a></li><li><a href="../distros/norix-os/norix.html">Norix OS</a></li><li><a href="../distros/mink-os/mink.html">Mink OS</a></li></ul></div>
+    <div><h2>Distros</h2><ul><li><a href="../distros/koral-os/koral.html">Koral-OS</a></li><li><a href="../distros/rubin-os/rubin.html">Rubin-OS</a></li><li><a href="../distros/norix-os/norix.html">Norix-OS</a></li><li><a href="../distros/mink-os/mink.html">Mink-OS</a></li></ul></div>
     <div><h2>Tools</h2><ul><li><a href="otter/otter.html">Otter</a></li><li><a href="zfetch/zfetch.html">zfetch</a></li><li><a href="zrun/zrun.html">zrun</a></li></ul></div>
     <div><h2>Source</h2><ul><li><a href="https://github.com/ferret-linux">GitHub</a></li><li><a href="../repo/packages.html">Package browser</a></li><li><a href="../repo/RPM-GPG-KEY-ferret">RPM GPG key</a></li></ul></div>
   </div>

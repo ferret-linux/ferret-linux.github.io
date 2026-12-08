@@ -19,12 +19,12 @@
   <div class="wrap nav__in">
     <a class="home-btn" href="./" aria-current="page"><img src="assets/ferret-icon.png" alt="" width="20" height="20">Ferret Linux</a>
     <nav class="nav__links" aria-label="Main">
-      <button type="button" class="nav__menu" popovertarget="flavours-menu">Flavours<i class="i i-chev" aria-hidden="true"></i></button>
+      <button type="button" class="nav__menu" popovertarget="flavours-menu">Distros<i class="i i-chev" aria-hidden="true"></i></button>
       <div id="flavours-menu" class="flavours" popover>
-        <a data-world="koral" href="distros/koral-os/koral.html"><b>Koral OS</b></a>
-        <a data-world="rubin" href="distros/rubin-os/rubin.html"><b>Rubin OS</b></a>
-        <a data-world="norix" href="distros/norix-os/norix.html"><b>Norix OS</b></a>
-        <a data-world="mink" href="distros/mink-os/mink.html"><b>Mink OS</b></a>
+        <a data-world="koral" href="distros/koral-os/koral.html"><b>Koral-OS</b></a>
+        <a data-world="rubin" href="distros/rubin-os/rubin.html"><b>Rubin-OS</b></a>
+        <a data-world="norix" href="distros/norix-os/norix.html"><b>Norix-OS</b></a>
+        <a data-world="mink" href="distros/mink-os/mink.html"><b>Mink-OS</b></a>
       </div>
       <a href="tools/">Tools</a>
       <a href="repo/packages.html">Packages</a>
@@ -38,7 +38,7 @@
   <canvas class="fx" aria-hidden="true"></canvas>
   <div class="wrap hero__in">
     <h1 id="hero-h" class="display">Pick a distro.<br>Switch in one line.</h1>
-    <p class="lede">Four Fedora bootc flavours with drivers, codecs and ZFS already in. Signed, and rebuilt five times a day.</p>
+    <p class="lede">Four Fedora bootc distros with drivers, codecs and ZFS already in. Signed, and rebuilt five times a day.</p>
 
     <div class="board" data-hold>
       <div class="board__bar"><span class="board__prefix" aria-hidden="true">ghcr.io/ferret-linux/</span><span class="board__tag" aria-hidden="true">:latest</span></div>
@@ -61,15 +61,15 @@
     <p class="small">Variants: <code>mx</code> minimal, <code>gx</code> gaming, <code>vx</code> dev + VMs, <code>dx</code> dev. Switch from any Fedora atomic/bootc system and reboot; <code>/home</code> stays intact and <code>bootc rollback</code> restores your prior deployment.</p>
 
     <div class="hero__actions">
-      <a class="btn btn--solid" href="#flavours">Explore the flavours <i class="i i-arrow" aria-hidden="true"></i></a>
+      <a class="btn btn--solid" href="#flavours">Explore the distros <i class="i i-arrow" aria-hidden="true"></i></a>
     </div>
   </div>
 </section>
 
 <section id="flavours" class="sec wrap" aria-labelledby="sys-h">
   <div class="sec__head">
-    <h2 id="sys-h" class="h2">Four flavours, one base.</h2>
-    <p class="lede">Each one is Mink underneath, so they all share the same drivers and tooling. What changes is the desktop and the mood.</p>
+    <h2 id="sys-h" class="h2">Four distros, one base.</h2>
+    <p class="lede">Each one builds on Mink-OS underneath, so they share the same hardware drivers and ZFS stack. Pick the desktop and workflow that fits you.</p>
   </div>
 
   <div class="portals">
@@ -80,7 +80,7 @@
         <ul class="facts"><li>KDE Plasma</li><li>Discover</li><li>Ghostty</li></ul>
         <span class="enter" aria-hidden="true">Enter Koral <i class="i i-arrow"></i></span>
       </div>
-      <div class="portal__media"><div class="shot"><picture><source srcset="assets/koral-os-preview.webp" type="image/webp"><img src="assets/koral-os-preview.png" alt="KDE Plasma desktop preview with System Settings, Discover and System Monitor" width="1200" height="675" loading="lazy" decoding="async"></picture></div></div>
+      <div class="portal__media"><div class="shot"><picture><source srcset="assets/koral-os-preview.webp" type="image/webp"><img src="assets/koral-os-preview.png" alt="KDE Plasma desktop preview with System Settings, Discover and System Monitor" width="1200" height="675"></picture></div></div>
     </article>
 
     <article class="portal" data-world="rubin">
@@ -90,7 +90,7 @@
         <ul class="facts"><li>GNOME</li><li>Bazaar</li><li>Ghostty</li></ul>
         <span class="enter" aria-hidden="true">Enter Rubin <i class="i i-arrow"></i></span>
       </div>
-      <div class="portal__media"><div class="shot"><picture><source srcset="assets/rubin-os-preview.webp" type="image/webp"><img src="assets/rubin-os-preview.png" alt="GNOME desktop preview in overview mode" width="1920" height="1080" loading="lazy" decoding="async"></picture></div></div>
+      <div class="portal__media"><div class="shot"><picture><source srcset="assets/rubin-os-preview.webp" type="image/webp"><img src="assets/rubin-os-preview.png" alt="GNOME desktop preview in overview mode" width="1920" height="1080"></picture></div></div>
     </article>
 
     <article class="portal" data-world="norix">
@@ -100,7 +100,7 @@
         <ul class="facts"><li>niri</li><li>MangoWC</li><li>Noctalia</li></ul>
         <span class="enter" aria-hidden="true">Enter Norix <i class="i i-arrow"></i></span>
       </div>
-      <div class="portal__media"><div class="shot"><picture><source srcset="assets/norix-os-preview.webp" type="image/webp"><img src="assets/norix-os-preview.png" alt="Norix-OS desktop with the Noctalia bar, update terminal and zfetch" width="2560" height="1600" loading="lazy" decoding="async"></picture></div></div>
+      <div class="portal__media"><div class="shot"><picture><source srcset="assets/norix-os-preview.webp" type="image/webp"><img src="assets/norix-os-preview.png" alt="Norix-OS desktop with the Noctalia bar, update terminal and zfetch" width="2560" height="1600"></picture></div></div>
     </article>
 
     <article class="portal" data-world="mink">
@@ -110,14 +110,14 @@
         <ul class="facts"><li>Headless</li><li>TTY</li><li>Base image</li></ul>
         <span class="enter" aria-hidden="true">Enter Mink <i class="i i-arrow"></i></span>
       </div>
-      <div class="portal__media"><div class="term" role="figure" aria-label="Terminal output showing signed mink-os deployment via rpm-ostree status and healthy zpool status">
+      <div class="portal__media"><figure class="term" aria-label="Terminal output showing signed mink-os deployment via rpm-ostree status and healthy zpool status">
         <span class="term__bar" aria-hidden="true">mink@ferret: ~</span>
         <span><span class="p" aria-hidden="true">mink@ferret ~ $</span> rpm-ostree status</span>
         <span>● ostree-image-signed:docker://ghcr.io/ferret-linux/mink-os:latest</span>
         <span><span class="p" aria-hidden="true">mink@ferret ~ $</span> zpool status -x</span>
         <span class="ok">all pools are healthy</span>
         <span aria-hidden="true"><span class="p">mink@ferret</span> ~ $ <span class="cur"></span></span>
-      </div></div>
+      </figure></div>
     </article>
   </div>
 </section>
@@ -151,7 +151,7 @@
       <a class="brand" href="./"><img src="assets/ferret-icon.png" alt="" width="30" height="30" loading="lazy" decoding="async">Ferret Linux</a>
       <p>Signed Fedora bootc images, rebuilt five times a day.</p>
     </div>
-    <div><h2>Flavours</h2><ul><li><a href="distros/koral-os/koral.html">Koral OS</a></li><li><a href="distros/rubin-os/rubin.html">Rubin OS</a></li><li><a href="distros/norix-os/norix.html">Norix OS</a></li><li><a href="distros/mink-os/mink.html">Mink OS</a></li></ul></div>
+    <div><h2>Distros</h2><ul><li><a href="distros/koral-os/koral.html">Koral-OS</a></li><li><a href="distros/rubin-os/rubin.html">Rubin-OS</a></li><li><a href="distros/norix-os/norix.html">Norix-OS</a></li><li><a href="distros/mink-os/mink.html">Mink-OS</a></li></ul></div>
     <div><h2>Tools</h2><ul><li><a href="tools/otter/otter.html">Otter</a></li><li><a href="tools/zfetch/zfetch.html">zfetch</a></li><li><a href="tools/zrun/zrun.html">zrun</a></li></ul></div>
     <div><h2>Source</h2><ul><li><a href="https://github.com/ferret-linux">GitHub</a></li><li><a href="repo/packages.html">Package browser</a></li><li><a href="repo/RPM-GPG-KEY-ferret">RPM GPG key</a></li></ul></div>
   </div>
