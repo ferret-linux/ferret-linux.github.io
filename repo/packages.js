@@ -4,6 +4,7 @@ const REPOS = {
 };
 
 let activeRepo = 'pkgs';
+let loadSeq = 0;
 const cache = {};
 
 const $ = id => document.getElementById(id);
@@ -29,6 +30,7 @@ function switchRepo(repo) {
 
 // ── Load & parse repodata ────────────────────────────────
 async function loadRepo(repo) {
+  const seq = ++loadSeq;
   const list = $('pkg-list');
   $('stat-total').closest('.stats').hidden = false;
   if (cache[repo]) { updateStats(repo, cache[repo]); renderPackages(); return; }
@@ -42,6 +44,7 @@ async function loadRepo(repo) {
     const repomdRes = await fetch(base + 'repomd.xml');
     if (!repomdRes.ok) throw new Error('HTTP ' + repomdRes.status);
     const repomdDoc = new DOMParser().parseFromString(await repomdRes.text(), 'application/xml');
+    if (seq !== loadSeq || repo !== activeRepo) return;
     const primaryHref = [...repomdDoc.querySelectorAll('data')]
       .find(el => el.getAttribute('type') === 'primary')
       ?.querySelector('location')?.getAttribute('href');
@@ -52,11 +55,13 @@ async function loadRepo(repo) {
     const res = await fetch(base + file);
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const xml = await decompress(await res.arrayBuffer(), file);
+    if (seq !== loadSeq || repo !== activeRepo) return;
 
     cache[repo] = parseXml(xml);
     updateStats(repo, cache[repo]);
     renderPackages();
   } catch (err) {
+    if (seq !== loadSeq || repo !== activeRepo) return;
     $('stat-total').closest('.stats').hidden = true;
     const recovery = err.unsupported
       ? 'Open this page in a current version of Chrome or Firefox, or browse'
@@ -163,7 +168,7 @@ const loadScript = src => new Promise((ok, fail) => {
 });
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const stateBox = (title, msg) => `<p class="state-row"><b>${title}</b>${msg}</p>`;
-const fmtSize = b => !b ? '' : b > 1048576 ? (b / 1048576).toFixed(1) + ' MB' : b > 1024 ? (b / 1024).toFixed(0) + ' KB' : b + ' B';
+const fmtSize = b => !b ? '' : b >= 1048576 ? (b / 1048576).toFixed(1) + ' MB' : b >= 1024 ? (b / 1024).toFixed(0) + ' KB' : b + ' B';
 
 // ── Boot ─────────────────────────────────────────────────
 const initialRepo = new URLSearchParams(window.location.search).get('repo');
