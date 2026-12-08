@@ -26,9 +26,11 @@ function Board(el, len) {
   const timers = new Set();
   const glyph = ch => (ch === " " ? NB : ch);
   const setAll = (cell, ch) => { cell.querySelectorAll("i").forEach(i => (i.textContent = glyph(ch))); cell.dataset.c = ch; cell.classList.toggle("is-blank", ch === " "); };
-  const later = (fn, ms) => { const t = setTimeout(() => { timers.delete(t); fn(); }, ms); timers.add(t); };
+  const later = (fn, ms) => { const t = setTimeout(() => { timers.delete(t); fn(); }, ms); timers.add(t); return t; };
+  let gen = 0;
 
   function flip(cell, ch, ms) {
+    clearTimeout(cell._done);
     const old = cell.dataset.c;
     const [u, l, fu, fl] = cell.children;
     u.firstChild.textContent = fl.firstChild.textContent = glyph(ch);
@@ -36,10 +38,15 @@ function Board(el, len) {
     cell.classList.remove("is-blank", "is-flip");
     cell.style.setProperty("--fd", ms / 2 + "ms");
     cell.dataset.c = ch;
+    const seq = (cell._seq = (cell._seq || 0) + 1), run = gen;
     requestAnimationFrame(() => {
-      if (cell.dataset.c !== ch) return;
+      if (run !== gen || cell._seq !== seq) return;
       cell.classList.add("is-flip");
-      later(() => { cell.classList.remove("is-flip"); setAll(cell, ch); }, ms + 10);
+      cell._done = later(() => {
+        if (run !== gen || cell._seq !== seq) return;
+        cell.classList.remove("is-flip");
+        setAll(cell, ch);
+      }, ms + 10);
     });
   }
 
@@ -58,25 +65,25 @@ function Board(el, len) {
     return (m ? m[1].padEnd(len / 2) + m[2] : text).padEnd(len).slice(0, len);
   };
   NARROW.addEventListener("change", () => last && api.snap(last));
+  function reset(text) {
+    gen++;
+    last = text;
+    timers.forEach(clearTimeout); timers.clear();
+    const target = formatTarget(text);
+    cells.forEach(cell => { cell._seq = (cell._seq || 0) + 1; cell.classList.remove("is-flip"); });
+    return target;
+  }
   const api = {
     snap(text) {
-      last = text;
-      timers.forEach(clearTimeout); timers.clear();
-      const target = formatTarget(text);
-      cells.forEach((cell, i) => {
-        cell.classList.remove("is-flip");
-        setAll(cell, target[i]);
-      });
+      const target = reset(text);
+      cells.forEach((cell, i) => setAll(cell, target[i]));
     },
     set(text) {
-      last = text;
-      timers.forEach(clearTimeout); timers.clear();
-      const target = formatTarget(text);
+      const target = reset(text);
+      const ms = 150;
       cells.forEach((cell, i) => {
-        cell.classList.remove("is-flip");
         if (REDUCE) return setAll(cell, target[i]);
-        const ms = 150;
-        path(cell.dataset.c, target[i]).forEach((ch, s) => later(() => flip(cell, ch, ms), i * 28 + s * (ms + 20)));
+        path(cell.dataset.c, target[i]).forEach((ch, s) => later(() => flip(cell, ch, ms), i * 28 + s * (ms + 32)));
       });
     },
   };
@@ -144,15 +151,16 @@ function Shader(canvas, mode, world, bg) {
   gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
   gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
   const u = Object.fromEntries(["R", "T", "M", "I", "BG", "A", "B", "C"].map(k => [k, gl.getUniformLocation(prog, k)]));
-  const scale = 0.5;
   const w = WORLDS[world];
   const cur = { bg: bg || w.bg, a: [...w.a], b: [...w.b], c: [...w.c] };
   let tgt = { a: w.a, b: w.b, c: w.c }, visible = true, raf = 0;
   const t0 = performance.now();
 
   function size() {
-    canvas.width = Math.max(1, Math.round(canvas.clientWidth * scale));
-    canvas.height = Math.max(1, Math.round(canvas.clientHeight * scale));
+    const cw = Math.max(1, canvas.clientWidth), ch = Math.max(1, canvas.clientHeight);
+    const scale = Math.min(0.5, Math.sqrt(360000 / (cw * ch)));
+    canvas.width = Math.max(1, Math.round(cw * scale));
+    canvas.height = Math.max(1, Math.round(ch * scale));
     gl.viewport(0, 0, canvas.width, canvas.height);
   }
   function frame(now) {
@@ -169,7 +177,7 @@ function Shader(canvas, mode, world, bg) {
   const start = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(frame); };
   size(); start();
   addEventListener("resize", () => { size(); start(); });
-  document.addEventListener("visibilitychange", start);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && visible && !REDUCE) start(); });
   new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible) start(); }).observe(canvas);
   return { to(key) { const x = WORLDS[key]; tgt = { a: x.a, b: x.b, c: x.c }; start(); } };
 }
@@ -295,7 +303,7 @@ function Ring(canvas) {
   const start = () => { cancelAnimationFrame(raf); last = 0; raf = requestAnimationFrame(frame); };
   size(); start();
   addEventListener("resize", () => { size(); start(); });
-  document.addEventListener("visibilitychange", start);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && visible && !REDUCE) start(); });
   new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible) start(); }).observe(canvas);
 }
 
@@ -413,11 +421,11 @@ document.addEventListener("click", async (e) => {
   const text = src ? src.textContent.trim() : btn.dataset.text;
   if (!(await copyText(text))) { status.textContent = "Copy failed. Select the command and copy it manually."; return; }
   const label = btn.querySelector("[data-label]");
-  const was = label ? label.textContent : "";
+  if (label && label.dataset.was == null) label.dataset.was = label.textContent;
   btn.classList.add("is-done"); if (label) label.textContent = "Copied";
   status.textContent = "Copied: " + text;
   clearTimeout(btn._t);
-  btn._t = setTimeout(() => { btn.classList.remove("is-done"); if (label) label.textContent = was; }, 1600);
+  btn._t = setTimeout(() => { btn.classList.remove("is-done"); if (label) label.textContent = label.dataset.was; }, 1600);
 });
 
 /* ── Flavours menu: native popover, placed under its button ── */
