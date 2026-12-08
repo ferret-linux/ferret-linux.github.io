@@ -65,26 +65,27 @@ function Board(el, len) {
     return (m ? m[1].padEnd(len / 2) + m[2] : text).padEnd(len).slice(0, len);
   };
   NARROW.addEventListener("change", () => last && api.snap(last));
-  function reset(text) {
+  function reset(text, snap = false) {
     gen++;
     last = text;
     timers.forEach(clearTimeout); timers.clear();
     const target = formatTarget(text);
-    cells.forEach(cell => { cell._seq = (cell._seq || 0) + 1; cell.classList.remove("is-flip"); });
+    cells.forEach((cell, i) => {
+      cell._seq = (cell._seq || 0) + 1;
+      cell.classList.remove("is-flip");
+      setAll(cell, snap ? target[i] : cell.dataset.c);
+    });
     return target;
   }
   const api = {
-    snap(text) {
-      const target = reset(text);
-      cells.forEach((cell, i) => setAll(cell, target[i]));
-    },
+    snap(text) { reset(text, true); },
     set(text) {
-      const target = reset(text);
+      const target = reset(text, REDUCE);
+      if (REDUCE) return;
       const ms = 150;
-      cells.forEach((cell, i) => {
-        if (REDUCE) return setAll(cell, target[i]);
-        path(cell.dataset.c, target[i]).forEach((ch, s) => later(() => flip(cell, ch, ms), i * 28 + s * (ms + 32)));
-      });
+      cells.forEach((cell, i) =>
+        path(cell.dataset.c, target[i]).forEach((ch, s) => later(() => flip(cell, ch, ms), i * 28 + s * (ms + 32)))
+      );
     },
   };
   return api;
