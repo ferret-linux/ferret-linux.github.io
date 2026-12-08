@@ -377,15 +377,12 @@ button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-al
   60% { clip-path: inset(0); filter: brightness(1.3); }
   100% { clip-path: inset(0); filter: none; }
 }
-.wash { position: fixed; inset: 0; z-index: 100; pointer-events: none; opacity: 0; transition: opacity .26s ease-in; }
-.wash.is-on { opacity: 1; }
-
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .hero__in > *, .nav, .fx, [data-world="mink"] .hero, .grain::after, .term .cur,
   .cell .fu, .cell .fl, .cell.is-flip .u i, .cell.is-flip .l i { animation: none; }
   .portal::before, .portal .shot, .portal .term, .portal .enter .i, .btn, .btn .i,
-  .copy, .other, .toolrow__more .i, .flavours, .wash { transition-duration: 0.01ms; }
+  .copy, .other, .toolrow__more .i, .flavours { transition-duration: 0.01ms; }
 }
 .tool-hero { display: grid; gap: var(--s5); justify-items: start; }
 .tool-hero .hero__ident { justify-content: flex-start; }

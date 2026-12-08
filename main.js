@@ -88,13 +88,13 @@ const FRAG = `precision mediump float;
 uniform vec2 R; uniform float T, M, I; uniform vec3 BG, A, B, C;
 float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1.,0.)),f.x),mix(h(i+vec2(0.,1.)),h(i+1.),f.x),f.y);}
-float fbm(vec2 p){float v=0.,a=.5;for(int k=0;k<5;k++){v+=a*n(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return v;}
+float fbm(vec2 p){float v=0.,a=.5;for(int k=0;k<4;k++){v+=a*n(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return v;}
 void main(){
   vec2 p=(gl_FragCoord.xy-.5*R)/R.y; float t=T*.05;
-  vec2 q=vec2(fbm(p*1.4+t),fbm(p*1.4-t+3.1));
-  float f=fbm(p*1.2+q*1.6+vec2(t*.6,-t*.4));
   vec3 col=BG;
   if(M<.5){
+    vec2 q=vec2(fbm(p*1.4+t),fbm(p*1.4-t+3.1));
+    float f=fbm(p*1.2+q*1.6+vec2(t*.6,-t*.4));
     float y=p.y-.2*(f-.5)*2.;
     float r1=exp(-pow((y-.26-.07*sin(p.x*2.1+t*2.))*3.4,2.));
     float r2=exp(-pow((y+.12-.18*(q.x-.5)-.05*sin(p.x*3.1-t*1.7))*4.2,2.));
@@ -102,6 +102,8 @@ void main(){
     col=BG+A*r1*rays*.78+B*r2*rays*.5+C*pow(r1*rays,5.)*.35;
     col=mix(BG,col,I);
   } else if(M<1.5){
+    vec2 q=vec2(fbm(p*1.4+t),fbm(p*1.4-t+3.1));
+    float f=fbm(p*1.2+q*1.6+vec2(t*.6,-t*.4));
     vec2 w=mod(p*4.2+vec2(0.,T*.03),6.2831)-250.; vec2 i=w; float c=1.; float tt=T*.22;
     for(int k=0;k<4;k++){float t2=tt*(1.-3.5/float(k+1));i=w+vec2(cos(t2-i.x)+sin(t2+i.y),sin(t2-i.y)+cos(t2+i.x));c+=1./length(vec2(w.x/(sin(i.x+t2)/.005),w.y/(cos(i.y+t2)/.005)));}
     c/=4.; c=1.17-pow(c,1.4); float caus=clamp(pow(abs(c),8.),0.,1.);
@@ -112,6 +114,7 @@ void main(){
     float ring=exp(-pow((rr-front+.035*smoothstep(.05,.6,rr)*sin(atan(p.y,p.x)*7.+T*2.))*10.,2.))*(1.-I);
     col=mix(BG,col,reveal)+mix(B,C,.5)*ring*.7;
   } else {
+    float f=fbm(p*1.4+vec2(t*.6,-t*.4));
     vec2 g=p*2.3+vec2(t*.5,t*.2); vec2 i=floor(g); float md=9.,md2=9.; vec2 id=vec2(0.);
     for(int y=-1;y<=1;y++)for(int x=-1;x<=1;x++){vec2 o=vec2(float(x),float(y));vec2 r=o+vec2(h(i+o),h(i+o+7.))-fract(g);float d=dot(r,r);if(d<md){md2=md;md=d;id=i+o;}else if(d<md2){md2=d;}}
     float s=h(id); float edge=smoothstep(0.,.05,sqrt(md2)-sqrt(md));
@@ -141,7 +144,7 @@ function Shader(canvas, mode, world, bg) {
   gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
   gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
   const u = Object.fromEntries(["R", "T", "M", "I", "BG", "A", "B", "C"].map(k => [k, gl.getUniformLocation(prog, k)]));
-  const scale = mode === 2 ? 0.75 : 0.5;
+  const scale = 0.5;
   const w = WORLDS[world];
   const cur = { bg: bg || w.bg, a: [...w.a], b: [...w.b], c: [...w.c] };
   let tgt = { a: w.a, b: w.b, c: w.c }, visible = true, raf = 0;
@@ -431,23 +434,6 @@ document.querySelectorAll(".flavours[popover]").forEach((menu) => {
     menu.style.left = `${Math.max(pad, Math.min(r.left + r.width / 2 - w / 2, innerWidth - w - pad))}px`;
   });
   menu.addEventListener("click", (e) => e.target.closest("a") && menu.hidePopover());
-});
-
-/* ── Page hand-off: fade into the next world's ground, the next page reveals itself ── */
-const GROUND = { koral: "#04141a", rubin: "#12060a", norix: "#07061a", mink: "#14110d" };
-const wash = Object.assign(document.createElement("div"), { className: "wash" });
-document.body.append(wash);
-addEventListener("pageshow", () => wash.classList.remove("is-on"));
-document.addEventListener("click", (e) => {
-  const a = e.target.closest("a[href]");
-  if (REDUCE || !a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target || a.hasAttribute("download")) return;
-  const url = new URL(a.href, location.href);
-  if (url.origin !== location.origin || url.pathname === location.pathname || !/(\/|\.html)$/.test(url.pathname)) return;
-  const m = url.pathname.match(/distros\/(\w+)-os\//);
-  e.preventDefault();
-  wash.style.background = m ? GROUND[m[1]] : "#0a0b0e";
-  wash.classList.add("is-on");
-  setTimeout(() => (location.href = url.href), 260);
 });
 
 document.querySelectorAll("[data-home]").forEach(initHome);
