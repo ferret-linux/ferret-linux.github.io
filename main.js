@@ -5,10 +5,10 @@ const REDUCE = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const NARROW = matchMedia("(max-width: 600px)");
 
 const WORLDS = {
-  koral: { name: "Koral OS", desk: "KDE Plasma", bg: [0.016, 0.078, 0.102], a: [1, 0.416, 0.302], b: [0.184, 0.831, 0.769], c: [0.75, 0.95, 0.92], css: "#ff6a4d", on: "#1a0703" },
-  rubin: { name: "Rubin OS", desk: "GNOME in ruby", bg: [0.07, 0.024, 0.04], a: [1, 0.176, 0.333], b: [1, 0.56, 0.66], c: [0.96, 0.79, 0.82], css: "#ff2d55", on: "#1c0309" },
-  norix: { name: "Norix OS", desk: "niri · MangoWC", bg: [0.027, 0.024, 0.102], a: [0.545, 0.482, 1], b: [0.369, 0.94, 1], c: [0.89, 0.87, 1], css: "#8b7bff", on: "#0b0824" },
-  mink:  { name: "Mink OS", desk: "headless core", bg: [0.078, 0.067, 0.051], a: [0.878, 0.643, 0.345], b: [0.624, 0.682, 0.478], c: [0.95, 0.87, 0.77], css: "#e0a458", on: "#1a1206" },
+  koral: { name: "Koral-OS", desk: "KDE Plasma", bg: [0.016, 0.078, 0.102], a: [1, 0.416, 0.302], b: [0.184, 0.831, 0.769], c: [0.75, 0.95, 0.92], css: "#ff6a4d", on: "#1a0703" },
+  rubin: { name: "Rubin-OS", desk: "GNOME in ruby", bg: [0.07, 0.024, 0.04], a: [1, 0.176, 0.333], b: [1, 0.56, 0.66], c: [0.96, 0.79, 0.82], css: "#ff2d55", on: "#1c0309" },
+  norix: { name: "Norix-OS", desk: "niri and MangoWC", bg: [0.027, 0.024, 0.102], a: [0.545, 0.482, 1], b: [0.369, 0.94, 1], c: [0.89, 0.87, 1], css: "#8b7bff", on: "#0b0824" },
+  mink:  { name: "Mink-OS", desk: "headless core", bg: [0.078, 0.067, 0.051], a: [0.878, 0.643, 0.345], b: [0.624, 0.682, 0.478], c: [0.95, 0.87, 0.77], css: "#e0a458", on: "#1a1206" },
 };
 const VARIANTS = { mx: "stripped", gx: "gaming", vx: "dev + VMs", dx: "dev" };
 
@@ -35,10 +35,12 @@ function Board(el, len) {
     l.firstChild.textContent = fu.firstChild.textContent = glyph(old);
     cell.classList.remove("is-blank", "is-flip");
     cell.style.setProperty("--fd", ms / 2 + "ms");
-    void cell.offsetWidth;
-    cell.classList.add("is-flip");
     cell.dataset.c = ch;
-    later(() => { cell.classList.remove("is-flip"); setAll(cell, ch); }, ms + 10);
+    requestAnimationFrame(() => {
+      if (cell.dataset.c !== ch) return;
+      cell.classList.add("is-flip");
+      later(() => { cell.classList.remove("is-flip"); setAll(cell, ch); }, ms + 10);
+    });
   }
 
   // shortcut: a few random letters then the target, instead of walking the whole alphabet
@@ -50,13 +52,26 @@ function Board(el, len) {
   }
 
   let last = "";
-  NARROW.addEventListener("change", () => last && api.set(last));
+  const formatTarget = (text) => {
+    const m = NARROW.matches && text.match(/^([^-]+-[^-]+-?)(.*)$/);
+    el.classList.toggle("flap--one-row", NARROW.matches && (!m || !m[2]));
+    return (m ? m[1].padEnd(len / 2) + m[2] : text).padEnd(len).slice(0, len);
+  };
+  NARROW.addEventListener("change", () => last && api.snap(last));
   const api = {
+    snap(text) {
+      last = text;
+      timers.forEach(clearTimeout); timers.clear();
+      const target = formatTarget(text);
+      cells.forEach((cell, i) => {
+        cell.classList.remove("is-flip");
+        setAll(cell, target[i]);
+      });
+    },
     set(text) {
       last = text;
       timers.forEach(clearTimeout); timers.clear();
-      const m = NARROW.matches && text.match(/^([^-]+-[^-]+-?)(.*)$/);
-      const target = (m ? m[1].padEnd(len / 2) + m[2] : text).padEnd(len).slice(0, len);
+      const target = formatTarget(text);
       cells.forEach((cell, i) => {
         cell.classList.remove("is-flip");
         if (REDUCE) return setAll(cell, target[i]);
@@ -283,32 +298,76 @@ function Ring(canvas) {
 
 /* ── Home: the board flips through real images by itself ──── */
 function initHome(root) {
-  const LIST = ["koral-os-gx-nvidia", "rubin-os", "norix-os-dx", "mink-os-vx", "koral-os", "rubin-os-gx-nvidia",
+  const LIST = ["koral-os", "rubin-os", "norix-os-dx", "mink-os-vx", "koral-os-gx-nvidia", "rubin-os-gx-nvidia",
                 "norix-os-mx", "mink-os-nvidia", "koral-os-dx", "rubin-os-vx", "norix-os-gx-nvidia", "mink-os-mx"];
   const board = Board(root.querySelector("[data-flap]"), 18);
   const cmd = root.querySelector("[data-cmd]");
   const sr = root.querySelector("[data-board-text]");
+  const caption = root.querySelector("[data-home-caption]");
+  const worldBtns = [...root.querySelectorAll("[data-world-pick]")];
+  const pauseBtn = root.querySelector("[data-board-pause]");
   const canvas = document.querySelector("canvas.fx");
   const fx = canvas && Shader(canvas, 0, "koral", [0.039, 0.043, 0.055]);
-  let i = 0, paused = false;
+  let i = 0, manualPaused = REDUCE;
+  const activeHolds = new Set();
 
-  function show(name) {
-    const { world } = parse(name), w = WORLDS[world];
+  function syncPauseUi() {
+    if (!pauseBtn) return;
+    pauseBtn.setAttribute("aria-pressed", String(manualPaused));
+    pauseBtn.textContent = manualPaused ? "Play" : "Pause";
+  }
+
+  function show(name, immediate = false) {
+    const { world, variant, nvidia } = parse(name), w = WORLDS[world];
     // the hero's accent follows the world on the board, like the aurora does
     root.style.setProperty("--accent", w.css);
     root.style.setProperty("--on-accent", w.on);
-    board.set(name);
+    if (immediate) board.snap(name);
+    else board.set(name);
     cmd.textContent = `sudo bootc switch ${REG}${name}:latest`;
-    sr.textContent = REG + name;
+    sr.textContent = `${REG}${name}:latest`;
+    if (caption) {
+      const vLabel = variant ? `${variant} (${VARIANTS[variant]})` : "general";
+      caption.textContent = `${w.name}: ${w.desk}, ${vLabel}, ${nvidia ? "NVIDIA + CUDA" : "standard GPU"}`;
+    }
+    worldBtns.forEach(btn => {
+      const on = btn.dataset.worldPick === world;
+      btn.classList.toggle("is-on", on);
+      btn.setAttribute("aria-pressed", String(on));
+    });
     if (fx) fx.to(world);
   }
-  setTimeout(() => show(LIST[0]), REDUCE ? 0 : 380);
-  const hold = root.querySelector("[data-hold]");
-  hold.addEventListener("pointerenter", () => (paused = true));
-  hold.addEventListener("pointerleave", () => (paused = false));
-  hold.addEventListener("focusin", () => (paused = true));
-  hold.addEventListener("focusout", () => (paused = false));
-  if (!REDUCE) setInterval(() => { if (!paused && !document.hidden) show(LIST[(i = (i + 1) % LIST.length)]); }, 4200);
+
+  show(LIST[0], true);
+  syncPauseUi();
+
+  root.querySelectorAll("[data-hold]").forEach(el => {
+    el.addEventListener("pointerenter", () => activeHolds.add(el));
+    el.addEventListener("pointerleave", () => activeHolds.delete(el));
+    el.addEventListener("focusin", () => activeHolds.add(el));
+    el.addEventListener("focusout", (e) => {
+      if (!el.contains(e.relatedTarget)) activeHolds.delete(el);
+    });
+  });
+
+  worldBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const idx = LIST.findIndex(item => parse(item).world === btn.dataset.worldPick);
+      if (idx >= 0) { i = idx; show(LIST[i], REDUCE); }
+    });
+  });
+
+  if (pauseBtn) {
+    pauseBtn.addEventListener("click", () => {
+      manualPaused = !manualPaused;
+      syncPauseUi();
+    });
+  }
+
+  setInterval(() => {
+    const held = activeHolds.size > 0 || root.querySelectorAll("[data-hold] :focus").length > 0;
+    if (!manualPaused && !held && !document.hidden) show(LIST[(i = (i + 1) % LIST.length)]);
+  }, 4200);
 }
 
 /* ── System page: picker drives the board ──────────────────── */
@@ -316,16 +375,19 @@ function initPicker(form) {
   const sys = form.dataset.system;
   const board = Board(form.querySelector("[data-flap]"), 18);
   const cmd = form.closest("section").querySelector("[data-cmd]");
+  const verify = document.getElementById("verify-cmd");
   const sr = form.querySelector("[data-board-text]");
-  function render() {
+  function render(immediate = false) {
     const fd = new FormData(form);
     const name = sys + (fd.get("variant") ? "-" + fd.get("variant") : "") + (fd.get("gpu") || "");
-    board.set(name);
+    if (immediate) board.snap(name);
+    else board.set(name);
     cmd.textContent = `sudo bootc switch ${REG}${name}:latest`;
-    sr.textContent = REG + name;
+    if (verify) verify.textContent = `cosign verify --key cosign.pub ${REG}${name}:latest`;
+    sr.textContent = `${REG}${name}:latest`;
   }
-  form.addEventListener("change", render);
-  setTimeout(render, REDUCE ? 0 : 380);
+  form.addEventListener("change", () => render(false));
+  render(true);
 }
 
 /* ── Copy buttons ──────────────────────────────────────────── */

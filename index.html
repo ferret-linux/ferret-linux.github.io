@@ -41,15 +41,24 @@
     <p class="lede">Four Fedora bootc flavours with drivers, codecs and ZFS already in. Signed, and rebuilt five times a day.</p>
 
     <div class="board" data-hold>
-      <span class="board__prefix" aria-hidden="true">ghcr.io/ferret-linux/</span>
+      <div class="board__bar"><span class="board__prefix" aria-hidden="true">ghcr.io/ferret-linux/</span><span class="board__tag" aria-hidden="true">:latest</span></div>
       <div class="flap" data-flap></div>
+      <p class="board__meta" data-home-caption>Koral-OS: KDE Plasma, general, standard GPU</p>
+      <div class="board__nav" role="group" aria-label="Preview flavour on board">
+        <button type="button" class="board__pill is-on" data-world-pick="koral" aria-pressed="true">Koral</button>
+        <button type="button" class="board__pill" data-world-pick="rubin" aria-pressed="false">Rubin</button>
+        <button type="button" class="board__pill" data-world-pick="norix" aria-pressed="false">Norix</button>
+        <button type="button" class="board__pill" data-world-pick="mink" aria-pressed="false">Mink</button>
+        <button type="button" class="board__pill board__pause" data-board-pause aria-pressed="false">Pause</button>
+      </div>
       <p class="vh" aria-live="off" data-board-text></p>
     </div>
 
     <div class="cmd" data-hold>
-      <code id="home-cmd" data-cmd>sudo bootc switch ghcr.io/ferret-linux/koral-os-gx-nvidia:latest</code>
+      <code id="home-cmd" data-cmd>sudo bootc switch ghcr.io/ferret-linux/koral-os:latest</code>
       <button type="button" class="copy" data-copy="#home-cmd"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button>
     </div>
+    <p class="small">Variants: <code>mx</code> minimal, <code>gx</code> gaming, <code>vx</code> dev + VMs, <code>dx</code> dev. Switch from any Fedora atomic/bootc system and reboot; <code>/home</code> stays intact and <code>bootc rollback</code> restores your prior deployment.</p>
 
     <div class="hero__actions">
       <a class="btn btn--solid" href="#flavours">Explore the flavours <i class="i i-arrow" aria-hidden="true"></i></a>
