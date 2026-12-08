@@ -387,7 +387,7 @@ button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-al
 @keyframes fade { from { opacity: 0; } }
 .fx { animation: fade .5s ease-out both; }
 /* Mink: a CRT powering on */
-[data-world="mink"] .hero { animation: crt-on 1s cubic-bezier(.2, .8, .2, 1) both; }
+[data-world="mink"] .grain { animation: crt-on .85s cubic-bezier(.2, .8, .2, 1) both; }
 @keyframes crt-on {
   0% { clip-path: inset(50% 49% 50% 49%); filter: brightness(4); }
   22% { clip-path: inset(49.8% 0 49.8% 0); filter: brightness(3); }
@@ -396,7 +396,7 @@ button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-al
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .hero__in > *, .nav, .fx, [data-world="mink"] .hero, .grain::after, .term .cur,
+  .hero__in > *, .nav, .fx, [data-world="mink"] .grain, .grain::after, .term .cur,
   .cell .fu, .cell .fl, .cell.is-flip .u i, .cell.is-flip .l i { animation: none; }
   .portal::before, .portal .shot, .portal .term, .portal .enter .i, .btn, .btn .i,
   .copy, .other, .toolrow__more .i, .flavours, .home-btn, .nav__links a, .nav__menu,
