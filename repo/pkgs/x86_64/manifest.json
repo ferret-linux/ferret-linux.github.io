@@ -2,32 +2,32 @@
  "packages": {
   "albino": {
    "assets": {
-    "albino-4.33.0-3.20261216git5135005.mink.fc45.x86_64.rpm": "albino-4.33.0-3.20261216git5135005.mink.fc45.x86_64.78c01b58.rpm"
+    "albino-4.33.0-4.20261216git2793162.mink.fc45.x86_64.rpm": "albino-4.33.0-4.20261216git2793162.mink.fc45.x86_64.1bc9d9aa.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "8f4b6c58132479a73f19539a762c58044a7830f7f2bd573d5b65d41ee9468473",
+   "fingerprint": "3e590cb45bd0c327bc0b66918bdc6eb54ec0fbda2768a51a97dbd8f48540f744",
    "helpers": 1,
    "links": {
     "gtk3-devel": "3.24.52",
     "webkit2gtk4.1-devel": "2.54.3"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
     "recipe changed",
     "pin moved"
    ],
-   "recipe": "a025d78bc06d0ede14bc4d6bd9fc6cb5ce993d917b84760b67ed011c5093d34f",
+   "recipe": "bf815f300c2d93805cc7267f0e3d681ceca185a03d31d99dcf0ba4844aa1795d",
    "republish": {},
    "rpms": [
     [
      "albino",
      "4.33.0",
      "x86_64",
-     "20261216git5135005"
+     "20261216git2793162"
     ]
    ],
    "source": [
-    "anarchy:albino=277287ca94835fc55db6e189f0c17bdc1fd3d277"
+    "anarchy:albino=8c984387d52b431bce7c70920c3effaca6204b31"
    ]
   },
   "brew-helpers": {
@@ -58,41 +58,41 @@
   },
   "burrow": {
    "assets": {
-    "burrow-1.3.1-3.20261216git5135005.mink.fc45.x86_64.rpm": "burrow-1.3.1-3.20261216git5135005.mink.fc45.x86_64.68dd8039.rpm"
+    "burrow-1.3.1-4.20261216git2793162.mink.fc45.x86_64.rpm": "burrow-1.3.1-4.20261216git2793162.mink.fc45.x86_64.91b62d7b.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "c2ab4589fd574bafcdeeae2a5257c9b30cf83e904e905d1c950e317d68f1bb70",
+   "fingerprint": "6db093c7169bc05305354819a6e9f56d7b0e0311d9ee3b82500551d3ebb40d11",
    "helpers": 1,
    "links": {
     "fontconfig-devel": "2.18.4",
     "libxkbcommon-devel": "1.13.1",
     "wayland-devel": "1.26.0"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
     "recipe changed",
     "pin moved"
    ],
-   "recipe": "7690dd81eed2b66e4f62c93ee8bf081b0a864c837f9ac1ddaf5e7af98587c77c",
+   "recipe": "e55ed17d940dd0c8d01566e6c94d15111128d87e0daadfacae8dc8db26b7496c",
    "republish": {},
    "rpms": [
     [
      "burrow",
      "1.3.1",
      "x86_64",
-     "20261216git5135005"
+     "20261216git2793162"
     ]
    ],
    "source": [
-    "anarchy:burrow=49f05506e682a932bde79c213586b8faa9d7e906,dook=7100829d66303d7cdf71437d20ed897f6432ec46"
+    "anarchy:burrow=fc6aa2460b6d22f53a90a7539e450c6d146a1713,dook=7100829d66303d7cdf71437d20ed897f6432ec46"
    ]
   },
   "collar": {
    "assets": {
-    "collar-0.7.4-3.hypr0.57.2_3.20261216git5135005.mink.fc45.x86_64.rpm": "collar-0.7.4-3.hypr0.57.2_3.20261216git5135005.mink.fc45.x86_64.fcedd918.rpm"
+    "collar-0.7.4-4.hypr0.57.2_3.20261216git2793162.mink.fc45.x86_64.rpm": "collar-0.7.4-4.hypr0.57.2_3.20261216git2793162.mink.fc45.x86_64.5565033b.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "3e1a40f700880b1350dc3c9f3830873c4efdcaf17ea2f32b0331833a27a21c18",
+   "fingerprint": "4ce44483e419337bef28b89c1493e8f41411b43d97b0dac0de723e9af7e60327",
    "helpers": 1,
    "links": {
     "hyprgraphics-devel": "0.8.0",
@@ -104,52 +104,53 @@
     "systemd-devel": "262.2",
     "wayland-devel": "1.26.0"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
-    "new package"
+    "recipe changed",
+    "pin moved"
    ],
-   "recipe": "b4a080479a5c6c95da26329bc99e1c03f7cdcd79ff571ed96694ca516eb1c109",
+   "recipe": "33428324eb0cb57da6cb5605267459ceb098a9e6e9df7eae705baa4f9cd48a4d",
    "republish": {},
    "rpms": [
     [
      "collar",
      "0.7.4",
      "x86_64",
-     "hypr0.57.2_3.20261216git5135005"
+     "hypr0.57.2_3.20261216git2793162"
     ]
    ],
    "source": [
-    "anarchy:collar=a229b047be8d23aa2d12f31dfc64eba223c56d19"
+    "anarchy:collar=56c11dff0293735364498dbe3063e318e2e78338"
    ]
   },
   "den": {
    "assets": {
-    "den-1.7.0-3.20261216git5135005.mink.fc45.x86_64.rpm": "den-1.7.0-3.20261216git5135005.mink.fc45.x86_64.197edd6a.rpm"
+    "den-1.7.0-4.20261216git2793162.mink.fc45.x86_64.rpm": "den-1.7.0-4.20261216git2793162.mink.fc45.x86_64.a98beee7.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "c66124c2f0959e21d1e3f496b2f047b4b8fbb2c63405accf3498b4e51ca06855",
+   "fingerprint": "b2be402bdec0553dededa0f3de255e45fd26767bcaf800c5a0bacb07d91dff6c",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
     "recipe changed",
     "pin moved"
    ],
-   "recipe": "325eebe0c53c3921e6ff13953ff75b6f76479128bf21c2d78875c8fda0528989",
+   "recipe": "f63aae20e8164983f2a7c237cfe1aedb13e5df2f805c7101d833c9d50a91f708",
    "republish": {},
    "rpms": [
     [
      "den",
      "1.7.0",
      "x86_64",
-     "20261216git5135005"
+     "20261216git2793162"
     ]
    ],
    "source": [
-    "anarchy:den=35cf5337dbcf20dab5244a21ec685874f89d212d"
+    "anarchy:den=e0ec34882ca3d8f8aa56f358483de2807921f4cf"
    ]
   },
   "disktree": {
@@ -267,23 +268,23 @@
   },
   "gnome-shell-extensions": {
    "assets": {
-    "gnome-shell-extension-accent-directories-18-2.mink.fc45.noarch.rpm": "gnome-shell-extension-accent-directories-18-2.mink.fc45.noarch.rpm",
-    "gnome-shell-extension-auto-accent-colour-21-2.mink.fc45.noarch.rpm": "gnome-shell-extension-auto-accent-colour-21-2.mink.fc45.noarch.rpm",
-    "gnome-shell-extension-clipboard-indicator-74-2.mink.fc45.noarch.rpm": "gnome-shell-extension-clipboard-indicator-74-2.mink.fc45.noarch.rpm",
-    "gnome-shell-extension-coverflow-alt-tab-92-2.mink.fc45.noarch.rpm": "gnome-shell-extension-coverflow-alt-tab-92-2.mink.fc45.noarch.rpm",
-    "gnome-shell-extension-mosaic-22-2.mink.fc45.noarch.rpm": "gnome-shell-extension-mosaic-22-2.mink.fc45.noarch.rpm",
-    "gnome-shell-extension-tiling-shell-78-2.mink.fc45.noarch.rpm": "gnome-shell-extension-tiling-shell-78-2.mink.fc45.noarch.rpm",
-    "gnome-shell-extension-vertical-workspaces-125-2.mink.fc45.noarch.rpm": "gnome-shell-extension-vertical-workspaces-125-2.mink.fc45.noarch.rpm"
+    "gnome-shell-extension-accent-directories-18-3.mink.fc45.noarch.rpm": "gnome-shell-extension-accent-directories-18-3.mink.fc45.noarch.b0eef259.rpm",
+    "gnome-shell-extension-auto-accent-colour-21-3.mink.fc45.noarch.rpm": "gnome-shell-extension-auto-accent-colour-21-3.mink.fc45.noarch.9626ddfc.rpm",
+    "gnome-shell-extension-clipboard-indicator-74-3.mink.fc45.noarch.rpm": "gnome-shell-extension-clipboard-indicator-74-3.mink.fc45.noarch.60baa89f.rpm",
+    "gnome-shell-extension-coverflow-alt-tab-92-3.mink.fc45.noarch.rpm": "gnome-shell-extension-coverflow-alt-tab-92-3.mink.fc45.noarch.e97f042b.rpm",
+    "gnome-shell-extension-mosaic-22-3.mink.fc45.noarch.rpm": "gnome-shell-extension-mosaic-22-3.mink.fc45.noarch.431f53f0.rpm",
+    "gnome-shell-extension-tiling-shell-78-3.mink.fc45.noarch.rpm": "gnome-shell-extension-tiling-shell-78-3.mink.fc45.noarch.51ff7247.rpm",
+    "gnome-shell-extension-vertical-workspaces-125-3.mink.fc45.noarch.rpm": "gnome-shell-extension-vertical-workspaces-125-3.mink.fc45.noarch.92513ddf.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "83a16e90a1b650ef1fd973f3c7f7b5a9822a02def3a0442dfa2c490cff24c904",
+   "fingerprint": "177e23266ef9d1e83cf14dfc57e4a014dd440a5954b0c6903a5fd8316cd10fe9",
    "helpers": 1,
    "links": {},
-   "n": 2,
+   "n": 3,
    "reasons": [
-    "new package"
+    "recipe changed"
    ],
-   "recipe": "9a5325169b4099b98f7842500104927425e310538950fac8449e56572c762be1",
+   "recipe": "851acf8e31c5e625575db49811790c8d60b3a59b74da9c80174f202de5165cff",
    "republish": {},
    "rpms": [
     [
@@ -455,12 +456,12 @@
   },
   "kit": {
    "assets": {
-    "kit-background-0.1.0-3.20261216git5135005.mink.fc45.x86_64.rpm": "kit-background-0.1.0-3.20261216git5135005.mink.fc45.x86_64.64cac422.rpm",
-    "kit-launcher-0.1.2-3.20261216git5135005.mink.fc45.x86_64.rpm": "kit-launcher-0.1.2-3.20261216git5135005.mink.fc45.x86_64.e69ff6ad.rpm",
-    "kit-status-0.1.2-3.20261216git5135005.mink.fc45.x86_64.rpm": "kit-status-0.1.2-3.20261216git5135005.mink.fc45.x86_64.979453c5.rpm"
+    "kit-background-0.1.0-4.20261216git2793162.mink.fc45.x86_64.rpm": "kit-background-0.1.0-4.20261216git2793162.mink.fc45.x86_64.f9960cc2.rpm",
+    "kit-launcher-0.1.2-4.20261216git2793162.mink.fc45.x86_64.rpm": "kit-launcher-0.1.2-4.20261216git2793162.mink.fc45.x86_64.869d9f7e.rpm",
+    "kit-status-0.1.2-4.20261216git2793162.mink.fc45.x86_64.rpm": "kit-status-0.1.2-4.20261216git2793162.mink.fc45.x86_64.baa82bab.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "6efb7a249b1fb4c01f42e8443bfad8d61c37f92f3918a3f330ddb295d73e9a8b",
+   "fingerprint": "f9a0e8f677a74a9f420274306950f00dbe545eb2a3be115c8fbbc8e0de591e2c",
    "helpers": 1,
    "links": {
     "freetype-devel": "2.14.3",
@@ -469,35 +470,35 @@
     "wayland-devel": "1.26.0",
     "wayland-protocols-devel": "1.50"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
     "recipe changed",
     "pin moved"
    ],
-   "recipe": "2a2650acb2fdf2fd81c82932081b96c7f88b4b501cb1a8104721036539c3a235",
+   "recipe": "c96bbd4cba1b428466e7eeffa042d2b882d42b3f880f7d17a886c9559ed42e93",
    "republish": {},
    "rpms": [
     [
      "kit-background",
      "0.1.0",
      "x86_64",
-     "20261216git5135005"
+     "20261216git2793162"
     ],
     [
      "kit-launcher",
      "0.1.2",
      "x86_64",
-     "20261216git5135005"
+     "20261216git2793162"
     ],
     [
      "kit-status",
      "0.1.2",
      "x86_64",
-     "20261216git5135005"
+     "20261216git2793162"
     ]
    ],
    "source": [
-    "anarchy:kit=d7747848026abf2aded9a0ed42eb02843e833ac0"
+    "anarchy:kit=3af62329bf1c59a06d5a79abb7e7b33c296d1d35"
    ]
   },
   "lazydocker": {
@@ -528,32 +529,33 @@
   },
   "lure": {
    "assets": {
-    "hyprland-preview-share-picker-0.3.1-3.20261216git5135005.mink.fc45.x86_64.rpm": "hyprland-preview-share-picker-0.3.1-3.20261216git5135005.mink.fc45.x86_64.f55034b5.rpm"
+    "hyprland-preview-share-picker-0.3.1-4.20261216git2793162.mink.fc45.x86_64.rpm": "hyprland-preview-share-picker-0.3.1-4.20261216git2793162.mink.fc45.x86_64.24ad3a40.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "d3886273b072ef4deac49800836a0e0a0ddf868cfa627feebb7d7578d2b02ada",
+   "fingerprint": "0d5c3935d339cffdfe2e5330fb4b885498ffbf52497d70108afeba2367c543af",
    "helpers": 1,
    "links": {
     "gtk4-devel": "4.24.2",
     "gtk4-layer-shell-devel": "1.3.0",
     "wayland-devel": "1.26.0"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
-    "new package"
+    "recipe changed",
+    "pin moved"
    ],
-   "recipe": "fbcbbba7508aafb784c2b9b6f9153f25635cfee20da018aef282c2d37cb51b1f",
+   "recipe": "79bfe1e9867b9761b4b9aba0e76a04a6f8aca937e7ee1bee80dbbf4cd344fb3e",
    "republish": {},
    "rpms": [
     [
      "hyprland-preview-share-picker",
      "0.3.1",
      "x86_64",
-     "20261216git5135005"
+     "20261216git2793162"
     ]
    ],
    "source": [
-    "anarchy:lure=dd2ef1e433023eb8fc0ea0a36147e63591b5b80a"
+    "anarchy:lure=dcf297949da242e6f51251b3cdb16701ed6fb906"
    ]
   },
   "mise": {
@@ -647,36 +649,37 @@
   },
   "nvim": {
    "assets": {
-    "anarchy-nvim-2026.12.16-1.git5135005.mink.fc45.x86_64.rpm": "anarchy-nvim-2026.12.16-1.git5135005.mink.fc45.x86_64.737199de.rpm"
+    "anarchy-nvim-2026.12.16-2.git3914503.mink.fc45.x86_64.rpm": "anarchy-nvim-2026.12.16-2.git3914503.mink.fc45.x86_64.c6126fee.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "0ad54e0bf08946d0ceed7cfc0889242975c4d18e272aef28c85b04fd0bada8a4",
+   "fingerprint": "c4b3cc0be9aaf3593322f8d999f2b0217134f8a23281ca52a73276c47eadab73",
    "helpers": 1,
    "links": {},
-   "n": 1,
+   "n": 2,
    "reasons": [
-    "new package"
+    "recipe changed",
+    "pin moved"
    ],
-   "recipe": "f72a79e5efbaec7fd362c88ab80636f5b275371d5de91cce5a77f859a2b103be",
+   "recipe": "376396c69af6f5b3da83941fc19d9bf937b9e837a8e34d932accd6f53dfe476b",
    "republish": {},
    "rpms": [
     [
      "anarchy-nvim",
      "2026.12.16",
      "x86_64",
-     "git5135005"
+     "git3914503"
     ]
    ],
    "source": [
-    "anarchy:nvim=c41a3894f796126efe0b3e329b2c3d420c02fb14"
+    "anarchy:nvim=5f6cf8e0d2e1db211204f0d4ef6ac30f8f8d5953"
    ]
   },
   "pelt": {
    "assets": {
-    "pelt-0.2.21-3.20261216git5135005.mink.fc45.x86_64.rpm": "pelt-0.2.21-3.20261216git5135005.mink.fc45.x86_64.bf53c9b7.rpm"
+    "pelt-0.2.21-4.20261216git2793162.mink.fc45.x86_64.rpm": "pelt-0.2.21-4.20261216git2793162.mink.fc45.x86_64.a9fbb908.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "f9de771615268a500242e286f540a10ed82c7c9a2b5b1ae17545085014040fe7",
+   "fingerprint": "bb5c0a84d419ea97ddc2e0d1675195abd7303d96f75c373117090e04a38b0525",
    "helpers": 1,
    "links": {
     "ffmpeg-devel": "9.0.3",
@@ -689,23 +692,23 @@
     "wayland-devel": "1.26.0",
     "wayland-protocols-devel": "1.50"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
     "recipe changed",
     "pin moved"
    ],
-   "recipe": "e13f1a5e0a9d21b9f97e7dcaa18aec9f63a4410f86ac9cdc01e0c3677187bedf",
+   "recipe": "3e97638d8846c67fc966fcb379fc8bb318f2ee79ff57f07cd4d5d3c8f90f65ff",
    "republish": {},
    "rpms": [
     [
      "pelt",
      "0.2.21",
      "x86_64",
-     "20261216git5135005"
+     "20261216git2793162"
     ]
    ],
    "source": [
-    "anarchy:pelt=b9722ba42cc96617d9ae8fb4e71e4da325e48d21"
+    "anarchy:pelt=66addb02f488fb81311aa0a3719d9a87ed2ee9fb"
    ]
   },
   "pika-backup": {
@@ -921,10 +924,10 @@
   },
   "rouse": {
    "assets": {
-    "rouse-0.1.2-3.20261216git5135005.mink.fc45.x86_64.rpm": "rouse-0.1.2-3.20261216git5135005.mink.fc45.x86_64.4e355e02.rpm"
+    "rouse-0.1.2-4.20261216git2793162.mink.fc45.x86_64.rpm": "rouse-0.1.2-4.20261216git2793162.mink.fc45.x86_64.491910a6.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "a6fcd70c7e5870f65a5ff61cbec6f23b1c4c42dbf1b9cf0a3d4708ad683ae489",
+   "fingerprint": "5be625ac1ef2cc02e961197c0c218ebeb3e2a833628f3eef9a53a59189215bc2",
    "helpers": 1,
    "links": {
     "freetype-devel": "2.14.3",
@@ -933,31 +936,31 @@
     "libxkbcommon-devel": "1.13.1",
     "systemd-devel": "262.2"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
     "recipe changed",
     "pin moved"
    ],
-   "recipe": "516165ea45c8a1a46f0a5494bf5e134befeb681f486a58f48d82d51a16a18318",
+   "recipe": "c39aab6c2e9bafc9b4d087798e49a8fde666503d9f767a9c7959002bae7d23eb",
    "republish": {},
    "rpms": [
     [
      "rouse",
      "0.1.2",
      "x86_64",
-     "20261216git5135005"
+     "20261216git2793162"
     ]
    ],
    "source": [
-    "anarchy:rouse=6a67c0f3f848825fba1954b9371b0e494212633a"
+    "anarchy:rouse=00f92c4704111bd7587bb2141509c458376e1d07"
    ]
   },
   "snare": {
    "assets": {
-    "snare-1.27.0-3.20261216git5135005.mink.fc45.x86_64.rpm": "snare-1.27.0-3.20261216git5135005.mink.fc45.x86_64.72fee1f0.rpm"
+    "snare-1.27.0-4.20261216git2793162.mink.fc45.x86_64.rpm": "snare-1.27.0-4.20261216git2793162.mink.fc45.x86_64.8efe93c7.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "89b5acf60aa39e7f70250776fe3c4c3ea46bc94b4a8d5d34a5355fec0ba94f25",
+   "fingerprint": "04ce645fc03d601ea4a51c29714f5ef63618db1ce3f18da570a683591ab79401",
    "helpers": 1,
    "links": {
     "layer-shell-qt-devel": "6.8.4",
@@ -967,23 +970,23 @@
     "wayland-devel": "1.26.0",
     "wayland-protocols-devel": "1.50"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
     "recipe changed",
     "pin moved"
    ],
-   "recipe": "91b9cedd2ab88bbc322e7f1d829afd02f6c4e0cb13091c586190f3e65215678c",
+   "recipe": "1dba09252688e4cd09b9b63b355df28a3fc26885edabe9686770759f8333c1f5",
    "republish": {},
    "rpms": [
     [
      "snare",
      "1.27.0",
      "x86_64",
-     "20261216git5135005"
+     "20261216git2793162"
     ]
    ],
    "source": [
-    "anarchy:snare=3f0c202a0719ae75cfc48e871430464662f44158"
+    "anarchy:snare=59283279f8834ce12a4f4f46a5ed1ab8db1dcf46"
    ]
   },
   "ssh-tpm-agent": {
@@ -1016,10 +1019,10 @@
   },
   "stash": {
    "assets": {
-    "stash-0.8.7-3.20261216git5135005.mink.fc45.x86_64.rpm": "stash-0.8.7-3.20261216git5135005.mink.fc45.x86_64.62c3c58d.rpm"
+    "stash-0.8.7-4.20261216git2793162.mink.fc45.x86_64.rpm": "stash-0.8.7-4.20261216git2793162.mink.fc45.x86_64.ea1a6b06.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "fadec77ed4787366917dc04d98ce822e20bebd1faab663ce85c12b5836a9c0b8",
+   "fingerprint": "9a782723ef6e6b397dc4d850661ec71098c7bd077d2a847109a51add443822ab",
    "helpers": 1,
    "links": {
     "fontconfig-devel": "2.18.4",
@@ -1030,23 +1033,23 @@
     "wayland-devel": "1.26.0",
     "zlib-ng-compat-devel": "2.3.3"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
     "recipe changed",
     "pin moved"
    ],
-   "recipe": "ad34ce082f587369d50cc0a50964ce8c9253926ef00d18e1d4942f8830ba65dc",
+   "recipe": "4090ceef84ad22161b34a91969da6e870f0618acfc5c1bd1c3d876def4823bb1",
    "republish": {},
    "rpms": [
     [
      "stash",
      "0.8.7",
      "x86_64",
-     "20261216git5135005"
+     "20261216git2793162"
     ]
    ],
    "source": [
-    "anarchy:stash=1e0c4cad756bc9f13d338d5b24a761c11208ace2"
+    "anarchy:stash=fcbc01c6edc9b713f94676be79a9af2c64d451a4"
    ]
   },
   "try": {
@@ -1124,10 +1127,10 @@
   },
   "warren": {
    "assets": {
-    "warren-0.5.1-3.20261216git5135005.mink.fc45.x86_64.rpm": "warren-0.5.1-3.20261216git5135005.mink.fc45.x86_64.b55ddd8c.rpm"
+    "warren-0.5.1-4.20261216git2793162.mink.fc45.x86_64.rpm": "warren-0.5.1-4.20261216git2793162.mink.fc45.x86_64.5a82f931.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "6455d34b6b64d91552f1b2f9c31a8647ed68231c4d14b358c20ae138b13a7268",
+   "fingerprint": "cf3718a96f8bf442f7c9dae1a5f06afb23089df96ef367a9b5675194de2b3218",
    "helpers": 1,
    "links": {
     "dbus-devel": "1.16.6",
@@ -1140,23 +1143,23 @@
     "vulkan-loader-devel": "1.4.363.0",
     "wayland-devel": "1.26.0"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
     "recipe changed",
     "pin moved"
    ],
-   "recipe": "f349010d7aaa23102497fc1aebb1bb74deee6d2f1b4b4957c3200c0218f7ab56",
+   "recipe": "01ea1b0e4192ce809ffe5a1faa1f07573dd70a31edfbfb371738a43b1e153bec",
    "republish": {},
    "rpms": [
     [
      "warren",
      "0.5.1",
      "x86_64",
-     "20261216git5135005"
+     "20261216git2793162"
     ]
    ],
    "source": [
-    "anarchy:warren=66f45dc88755196e70af2ff78d7821124fc43a50"
+    "anarchy:warren=5f8b3713b109d49139b729202c7984ae32be986a"
    ]
   },
   "wm-hyprland": {
