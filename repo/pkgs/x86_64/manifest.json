@@ -1,0 +1,1257 @@
+{
+ "packages": {
+  "albino": {
+   "assets": {
+    "albino-4.33.0-2.20261215git606feb5.mink.fc45.x86_64.rpm": "albino-4.33.0-2.20261215git606feb5.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "00e012bd14810091cb36388d4ff5e2427faa3a8cf45087b446fc406505afcffe",
+   "helpers": 1,
+   "links": {
+    "gtk3-devel": "3.24.52",
+    "webkit2gtk4.1-devel": "2.54.3"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "58c4af676dbf1e2325fc61807851106b3f72fd12cd79d62453e1f57b31007a7b",
+   "republish": {},
+   "rpms": [
+    [
+     "albino",
+     "4.33.0",
+     "x86_64",
+     "20261215git606feb5"
+    ]
+   ],
+   "source": [
+    "anarchy:albino=75dcd6c8095f4c39148a7b65eca44c62977d5720"
+   ]
+  },
+  "anarchy-nvim": {
+   "assets": {
+    "anarchy-nvim-2026.12.11-2.git6142a97.mink.fc45.x86_64.rpm": "anarchy-nvim-2026.12.11-2.git6142a97.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "95e37e6e9c6ab6e6171322f8cdb9613c967795a324592b577bf034a2dccd0556",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "05a46ef9fd2d83ac8cf4dc746106d74a67e17b09e104e48127fbe87c84c425cd",
+   "republish": {},
+   "rpms": [
+    [
+     "anarchy-nvim",
+     "2026.12.11",
+     "x86_64",
+     "git6142a97"
+    ]
+   ],
+   "source": [
+    "anarchy:nvim=858f81ba5d24aca78491729969956ef37903cec7"
+   ]
+  },
+  "brew-helpers": {
+   "assets": {
+    "brew-helpers-7.0.21-2.mink.fc45.x86_64.rpm": "brew-helpers-7.0.21-2.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "4dd87be8a166497b89247d498bef428a6e508832f825ad6508796f7d1e0e02f3",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "76bcf6b1fc8aa91caf87c4f7337d576331bda333f9ac750553c146a1ed008ebc",
+   "republish": {},
+   "rpms": [
+    [
+     "brew-helpers",
+     "7.0.21",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "git:https://github.com/Homebrew/brew.git@013bf00d550d9645bbbb3bc62071157d5069ec9f"
+   ]
+  },
+  "burrow": {
+   "assets": {
+    "burrow-1.3.1-2.20261211gite9665bb.mink.fc45.x86_64.rpm": "burrow-1.3.1-2.20261211gite9665bb.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "8ed307c970340c82283acbc0f0b511f1ac59e335fff945ab6825e325ebad6380",
+   "helpers": 1,
+   "links": {
+    "fontconfig-devel": "2.18.4",
+    "libxkbcommon-devel": "1.13.1",
+    "wayland-devel": "1.26.0"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "c1ddc01c580cb8cd2a0153d727d17026d8845176f360f9399f4b260ccf61e38a",
+   "republish": {},
+   "rpms": [
+    [
+     "burrow",
+     "1.3.1",
+     "x86_64",
+     "20261211gite9665bb"
+    ]
+   ],
+   "source": [
+    "anarchy:burrow=282b3cabed79fe7dbb0e5453e245b3d090a6e511,dook=5e6e1e41c608fa9edd3e57c5bb544772e9691e8c"
+   ]
+  },
+  "den": {
+   "assets": {
+    "den-1.7.0-2.20261215git31e0a30.mink.fc45.x86_64.rpm": "den-1.7.0-2.20261215git31e0a30.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "ea59d7edac0b72733e7cc30bbb305304062f8814ecfed345ee1a2d431fafe890",
+   "helpers": 1,
+   "links": {
+    "qt6-qtbase-devel": "6.12.1",
+    "qt6-qtdeclarative-devel": "6.12.1"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "fba01b16391d65889ae8953652a97f85ecd59a42a3536057e89f97ab7fcc946f",
+   "republish": {},
+   "rpms": [
+    [
+     "den",
+     "1.7.0",
+     "x86_64",
+     "20261215git31e0a30"
+    ]
+   ],
+   "source": [
+    "anarchy:den=05f80af9c8f8c611e5fccd246f26ff6facc5c792"
+   ]
+  },
+  "disktree": {
+   "assets": {
+    "disktree-0.11.0-2.mink.fc45.x86_64.rpm": "disktree-0.11.0-2.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "2245db0708ef87d823db9f240fa96568769447e2cfa46c3617bb57019077531f",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "3d9609882e7ebd34841307b99454023da039c42d4a0fff1d8d699e9c3dbb8dfd",
+   "republish": {},
+   "rpms": [
+    [
+     "disktree",
+     "0.11.0",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/tobi/disktree/releases/download/v0.11.0/disktree-0.11.0-x86_64-linux.tar.gz@sha256:7e75afa2283c8b4f9290d52eadbfc00d9f14c13aed2d224ccdf0f7826fcc05b2"
+   ]
+  },
+  "docker-ce": {
+   "assets": {
+    "containerd.io-2.4.3-1.fc45.x86_64.rpm": "containerd.io-2.4.3-1.fc45.x86_64.rpm",
+    "docker-buildx-plugin-0.39.1-1.fc45.x86_64.rpm": "docker-buildx-plugin-0.39.1-1.fc45.x86_64.rpm",
+    "docker-ce-29.10.2-1.fc45.x86_64.rpm": "docker-ce-29.10.2-1.fc45.x86_64.rpm",
+    "docker-ce-cli-29.10.2-1.fc45.x86_64.rpm": "docker-ce-cli-29.10.2-1.fc45.x86_64.rpm",
+    "docker-compose-plugin-5.8.1-1.fc45.x86_64.rpm": "docker-compose-plugin-5.8.1-1.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "65478074d1ec8035db11b901124d23c6bd7e5b0c0c50019d0bb7ff2b2945d284",
+   "helpers": 1,
+   "links": {},
+   "n": 0,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "82768373bdbcba51f410a8d9ece6a6513779a048bcb7e99c42ebecee92684864",
+   "republish": {
+    "containerd.io-2.4.3-1.fc45.x86_64.rpm": "14cf0ee533c07f64230b76c873a0f2e48e4e69e224ded65dc1eacd706607236c",
+    "docker-buildx-plugin-0.39.1-1.fc45.x86_64.rpm": "671ba259dea4a74d79c29383715c6099c009ddc305c7c6acd89c733724d3cc2e",
+    "docker-ce-29.10.2-1.fc45.x86_64.rpm": "fbfeade981e038d8b059b7c6367fde385611d1af3db1a46329784b1da65ca60f",
+    "docker-ce-cli-29.10.2-1.fc45.x86_64.rpm": "456225f4fedfa5b5f500dfc82ed9ca38e41eef825ba92dcf9f58daf30e5223ce",
+    "docker-compose-plugin-5.8.1-1.fc45.x86_64.rpm": "a7ba84b9626b8217beb4dfb5bcb52fb47257048a4591f7341b1f9032bc88061a"
+   },
+   "rpms": [],
+   "source": []
+  },
+  "extension-manager": {
+   "assets": {
+    "extension-manager-0.7.0-2.mink.fc45.x86_64.rpm": "extension-manager-0.7.0-2.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "80fc571cfe61bb842e85e823fc4456a916190258914bc3afc973fb3862eabe0c",
+   "helpers": 1,
+   "links": {
+    "glib2-devel": "2.90.2",
+    "glycin-gtk4-devel": "2.2.6",
+    "gtk4-devel": "4.24.2",
+    "json-glib-devel": "1.10.8",
+    "libadwaita-devel": "1.10.0",
+    "libsoup3-devel": "3.8.1",
+    "libxml2-devel": "2.15.4"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "dae4d6424962e8f46ce017666160272d3f57728ab433e78451cc2b70ea612445",
+   "republish": {},
+   "rpms": [
+    [
+     "extension-manager",
+     "0.7.0",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "git:https://github.com/mjakeman/extension-manager.git@07fa3c852ef2038cd969a5519496695045aff54a"
+   ]
+  },
+  "fedora-logos": {
+   "assets": {
+    "fedora-logos-42.0.1-2.mink.fc45.noarch.rpm": "fedora-logos-42.0.1-2.mink.fc45.noarch.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "2dc8992c22b5bd3b6f1d7fd440677917978b5f24360b18afb367d94e2511ad7e",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "5953b9dc911105cb2c11b3fb3f1dd34e1ccd5998e6dcb15ecb3cb047382541d6",
+   "republish": {},
+   "rpms": [
+    [
+     "fedora-logos",
+     "42.0.1",
+     "noarch",
+     ""
+    ]
+   ],
+   "source": [
+    "dnf:fedora-logos@6231a7ac72d14eea12c0256ac09428e5ce9dbea9056516609677088ced9c57e9"
+   ]
+  },
+  "gnome-shell-extensions": {
+   "assets": {
+    "gnome-shell-extension-accent-directories-18-2.mink.fc45.noarch.rpm": "gnome-shell-extension-accent-directories-18-2.mink.fc45.noarch.rpm",
+    "gnome-shell-extension-auto-accent-colour-21-2.mink.fc45.noarch.rpm": "gnome-shell-extension-auto-accent-colour-21-2.mink.fc45.noarch.rpm",
+    "gnome-shell-extension-clipboard-indicator-74-2.mink.fc45.noarch.rpm": "gnome-shell-extension-clipboard-indicator-74-2.mink.fc45.noarch.rpm",
+    "gnome-shell-extension-coverflow-alt-tab-92-2.mink.fc45.noarch.rpm": "gnome-shell-extension-coverflow-alt-tab-92-2.mink.fc45.noarch.rpm",
+    "gnome-shell-extension-mosaic-22-2.mink.fc45.noarch.rpm": "gnome-shell-extension-mosaic-22-2.mink.fc45.noarch.rpm",
+    "gnome-shell-extension-tiling-shell-78-2.mink.fc45.noarch.rpm": "gnome-shell-extension-tiling-shell-78-2.mink.fc45.noarch.rpm",
+    "gnome-shell-extension-vertical-workspaces-125-2.mink.fc45.noarch.rpm": "gnome-shell-extension-vertical-workspaces-125-2.mink.fc45.noarch.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "83a16e90a1b650ef1fd973f3c7f7b5a9822a02def3a0442dfa2c490cff24c904",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "9a5325169b4099b98f7842500104927425e310538950fac8449e56572c762be1",
+   "republish": {},
+   "rpms": [
+    [
+     "gnome-shell-extension-clipboard-indicator",
+     "74",
+     "noarch",
+     ""
+    ],
+    [
+     "gnome-shell-extension-mosaic",
+     "22",
+     "noarch",
+     ""
+    ],
+    [
+     "gnome-shell-extension-tiling-shell",
+     "78",
+     "noarch",
+     ""
+    ],
+    [
+     "gnome-shell-extension-coverflow-alt-tab",
+     "92",
+     "noarch",
+     ""
+    ],
+    [
+     "gnome-shell-extension-accent-directories",
+     "18",
+     "noarch",
+     ""
+    ],
+    [
+     "gnome-shell-extension-auto-accent-colour",
+     "21",
+     "noarch",
+     ""
+    ],
+    [
+     "gnome-shell-extension-vertical-workspaces",
+     "125",
+     "noarch",
+     ""
+    ]
+   ],
+   "source": []
+  },
+  "gui-cli": {
+   "assets": {
+    "bazaar-0.10.0-6.fc45.x86_64.rpm": "bazaar-0.10.0-6.fc45.x86_64.rpm",
+    "brave-keyring-1.19-1.noarch.rpm": "brave-keyring-1.19-1.noarch.rpm",
+    "brave-origin-1.101.63-1.x86_64.rpm": "brave-origin-1.101.63-1.x86_64.rpm",
+    "code-1.151.0-1797318065.el8.x86_64.rpm": "code-1.151.0-1797318065.el8.x86_64.rpm",
+    "ghostty-1.4.0-2.fc45.x86_64.rpm": "ghostty-1.4.0-2.fc45.x86_64.rpm",
+    "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm",
+    "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.rpm": "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.rpm",
+    "morewaita-icon-theme-49-1.fc45.x86_64.rpm": "morewaita-icon-theme-49-1.fc45.x86_64.rpm",
+    "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm",
+    "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm",
+    "protonplus-0-0.6.10-1.fc45.x86_64.rpm": "protonplus-0-0.6.10-1.fc45.x86_64.rpm",
+    "scx-scheds-0-1.1.5-1.fc45.x86_64.rpm": "scx-scheds-0-1.1.5-1.fc45.x86_64.rpm",
+    "scx-tools-0-1.2.0-1.fc45.x86_64.rpm": "scx-tools-0-1.2.0-1.fc45.x86_64.rpm",
+    "starship-0-1.28.0-1.fc45.x86_64.rpm": "starship-0-1.28.0-1.fc45.x86_64.rpm",
+    "topgrade-18.0.0-latest.fc45.x86_64.rpm": "topgrade-18.0.0-latest.fc45.x86_64.rpm",
+    "yazi-0-26.9.1-1.fc45.x86_64.rpm": "yazi-0-26.9.1-1.fc45.x86_64.rpm",
+    "zen-browser-0-1.26-1.fc45.x86_64.rpm": "zen-browser-0-1.26-1.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "898187da9be8cdc26f6ba86b50efe8f5e2e4176a4b017d2380912a748ac8956c",
+   "helpers": 1,
+   "links": {},
+   "n": 0,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "c8290486ed15bd1c0f7cbbaaec79b92594a8d769318309dd4f0e4f8881679572",
+   "republish": {
+    "bazaar-0.10.0-6.fc45.x86_64.rpm": "b9e2494ce70b2a9e577918cf59b200770940c0b26ddf78c6970a4381dd7d4f65",
+    "brave-keyring-1.19-1.noarch.rpm": "f416dcf7f3c0c6c26c2c3c915e733ba2a93ae0cf21686b1bfc18fcae8907256b",
+    "brave-origin-1.101.63-1.x86_64.rpm": "25d52318c3a56b4cd8baaa318fe0254f48fd826a227bbef08cf598cfdf2823ce",
+    "code-1.151.0-1797318065.el8.x86_64.rpm": "53bb95e5f4adf4acc1ab0a482da13086a67da9ec23b1203eafc82b2610ed538a",
+    "ghostty-1.4.0-2.fc45.x86_64.rpm": "f1a9667939c7aa0ed15bb109e7ad227be0ec4c6367312396e6c17ed3946810ef",
+    "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "644602148a63ba92b5dd96bb2dabd370f1c1bf1478c4838a90f3ae21d5f5d63e",
+    "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.rpm": "b0402fd93b7484b15ed082bdf45ab5bd30deeb1276755ccab5e9742e0bc9a31c",
+    "morewaita-icon-theme-49-1.fc45.x86_64.rpm": "9eda0ac6124ff6a2abbe2c6dd2b942ac0fc0f9be2b1e1e166576baaaee7ee176",
+    "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "b69f24e8fcf99c3e323e02ee3775a366c604864eb5b679cb68b606464f04339d",
+    "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "879c01415be634b4299c91c3798f6e8a4f438350468ef963d7ef1dd0185813d8",
+    "protonplus-0-0.6.10-1.fc45.x86_64.rpm": "a05b07aad72fc66096ccfe12a988f5a94df874c5ccf4435bf33d205f40785981",
+    "scx-scheds-0-1.1.5-1.fc45.x86_64.rpm": "62a81ff6ea85fe42e559bdfb1605b0e992fb32bc69f035721c142f63d08f5ffd",
+    "scx-tools-0-1.2.0-1.fc45.x86_64.rpm": "7d0a35b703b57927fdee8f55837f22040e5465a8b7770fb11d4802d03f0e6953",
+    "starship-0-1.28.0-1.fc45.x86_64.rpm": "a92240e3a5ae4892f5d891dfad1d5784cdeb0f06e35c4b0cbc01d0e53bb520b3",
+    "topgrade-18.0.0-latest.fc45.x86_64.rpm": "4b2f6c8993a3af3f61dfdd7c6efffc4e0dc20704857c5e458bc4487e508ea332",
+    "yazi-0-26.9.1-1.fc45.x86_64.rpm": "87d4de845adb4242955e3d516cf8a630e5a28a8d1e05b5033552e3279aac3f5b",
+    "zen-browser-0-1.26-1.fc45.x86_64.rpm": "cc150e07f29f05049d5f40935aefe2bfd26ef89b86ced092e22d521729007388"
+   },
+   "rpms": [],
+   "source": []
+  },
+  "helium-drm": {
+   "assets": {
+    "helium-drm-0.23.1.1-1.fc45.x86_64.rpm": "helium-drm-0.23.1.1-1.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "8a3fda023126bd70203aad5995d462653094d15a94bd2cf145852092b9b4ba23",
+   "helpers": 1,
+   "links": {},
+   "n": 0,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "82a93014c80f5ed399bd19f57fa2280c3ceca2852d1972020e65926a01d99e6f",
+   "republish": {
+    "helium-drm-0.23.1.1-1.fc45.x86_64.rpm": "3554606f8d4e1b44dd1d612907243879644d1605746e63f568522f9be069e916+31117563c1b24aef18bd27bc1b274d416927c58dc6e8527a902ff5861c95753b"
+   },
+   "rpms": [],
+   "source": []
+  },
+  "herdr": {
+   "assets": {
+    "herdr-0.9.5-2.mink.fc45.x86_64.rpm": "herdr-0.9.5-2.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "0b79d7ee506ec8b53fdd5504221680b6d1bdc745bd5dd988970706d8f6f43ec7",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "eb5406b1efc52461a700a8d62b76ffc02b0d1f811f1d2b07bc46f455251beff1",
+   "republish": {},
+   "rpms": [
+    [
+     "herdr",
+     "0.9.5",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/herdrdev/herdr/archive/refs/tags/v0.9.5.tar.gz@sha256:a2486b09a8153630f6a19e72606ba1c961a6194bce13c09cba67ccce5e4252de"
+   ]
+  },
+  "hyprland-preview-share-picker": {
+   "assets": {
+    "hyprland-preview-share-picker-0.3.1-2.git90ee200.mink.fc45.x86_64.rpm": "hyprland-preview-share-picker-0.3.1-2.git90ee200.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "6a3f28c679ead907957fff88e932e1f8405e223ffab2a817bf7a84eaa3faee53",
+   "helpers": 1,
+   "links": {
+    "gtk4-devel": "4.24.2",
+    "gtk4-layer-shell-devel": "1.3.0",
+    "wayland-devel": "1.26.0"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "ae19ef6d5e966c9f150ee4e0e51dd6399c1ce55730a991e9cff9130ae3d759f5",
+   "republish": {},
+   "rpms": [
+    [
+     "hyprland-preview-share-picker",
+     "0.3.1",
+     "x86_64",
+     "git90ee200"
+    ]
+   ],
+   "source": [
+    "git:https://github.com/WhySoBad/hyprland-preview-share-picker.git@90ee200c6876174e434fefa124a9ce9a721e01b1"
+   ]
+  },
+  "incus-ui": {
+   "assets": {
+    "incus-ui-0.23.1.2-2.mink.fc45.noarch.rpm": "incus-ui-0.23.1.2-2.mink.fc45.noarch.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "4ac34128560adc392ed74131ffeb29eb1f6b0699f485bdcc0967ef1db95bde94",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "8de82a2a3cacea04b3b812c2607cabc9de52d082fba5f2f8f476276431275ae5",
+   "republish": {},
+   "rpms": [
+    [
+     "incus-ui",
+     "0.23.1.2",
+     "noarch",
+     ""
+    ]
+   ],
+   "source": [
+    "git:https://github.com/zabbly/incus-ui-canonical.git@0d7e37776e0b64c0ec6fd9202194913a20a9d651"
+   ]
+  },
+  "kit": {
+   "assets": {
+    "kit-background-0.1.0-2.20261211gite9665bb.mink.fc45.x86_64.rpm": "kit-background-0.1.0-2.20261211gite9665bb.mink.fc45.x86_64.rpm",
+    "kit-launcher-0.1.2-2.20261211gite9665bb.mink.fc45.x86_64.rpm": "kit-launcher-0.1.2-2.20261211gite9665bb.mink.fc45.x86_64.rpm",
+    "kit-status-0.1.2-2.20261211gite9665bb.mink.fc45.x86_64.rpm": "kit-status-0.1.2-2.20261211gite9665bb.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "572d536a2bbd8b43095f4a20f83bdbae8537a681206ffa81f650eace6aa96c0e",
+   "helpers": 1,
+   "links": {
+    "freetype-devel": "2.14.3",
+    "libxkbcommon-devel": "1.13.1",
+    "pixman-devel": "0.46.2",
+    "wayland-devel": "1.26.0",
+    "wayland-protocols-devel": "1.50"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "ddb1078150ff924f4875c7d7291e3b50dc748e33016f34ebe62d3f8743168bf9",
+   "republish": {},
+   "rpms": [
+    [
+     "kit-background",
+     "0.1.0",
+     "x86_64",
+     "20261211gite9665bb"
+    ],
+    [
+     "kit-launcher",
+     "0.1.2",
+     "x86_64",
+     "20261211gite9665bb"
+    ],
+    [
+     "kit-status",
+     "0.1.2",
+     "x86_64",
+     "20261211gite9665bb"
+    ]
+   ],
+   "source": [
+    "anarchy:kit=bdc793c1a1c6be871a0283c2590d96181e6e8519"
+   ]
+  },
+  "lazydocker": {
+   "assets": {
+    "lazydocker-0.25.2-2.mink.fc45.x86_64.rpm": "lazydocker-0.25.2-2.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "29cd36c07adf53ab24138b2fd4f38da22a056a93ab37e83584eca201771a9027",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "586873189d16916535ebb49eb4f8e95c48d8e5f8b2c91a2d8f89de208e0b105a",
+   "republish": {},
+   "rpms": [
+    [
+     "lazydocker",
+     "0.25.2",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Linux_x86_64.tar.gz@sha256:0d9dbfc26068b218e7ed84b104748cadc6e3cf733c0afd35465306fb39b9523c"
+   ]
+  },
+  "mise": {
+   "assets": {
+    "mise-2026.12.10-1.mink.fc45.x86_64.rpm": "mise-2026.12.10-1.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "2d7c64aa78d5f102bef9574666a69b0ccfcacd44cafbf1bd4a8032070229d25b",
+   "helpers": 1,
+   "links": {
+    "openssl-devel": "4.0.4"
+   },
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "296232e56b1f6cce0f5db9ab31a2037a50c3a08093bee974555df1a41d0b7862",
+   "republish": {},
+   "rpms": [
+    [
+     "mise",
+     "2026.12.10",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "srpm:mise-2026.12.10-1.fc45.src.rpm@sha256:d5ae736f43fa43e1d3b0ca68caf37a1ce95dcddf93a0bd7f8a431dd6be1541f5"
+   ]
+  },
+  "nerdctl": {
+   "assets": {
+    "nerdctl-2.4.4-2.mink.fc45.x86_64.rpm": "nerdctl-2.4.4-2.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "f854a2c7845c9205e9783d452b0671f6e112c6e98844c672146a11c402a93793",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "5004db2baa83c2f6bc3f8db4ceefcedd3fe3d797083c29da1e0f30e4a7bff395",
+   "republish": {},
+   "rpms": [
+    [
+     "nerdctl",
+     "2.4.4",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-amd64.tar.gz@sha256:750e8c8558143d5a234339eb5b803d5ce4f61a5a7d2c0497fb8a1b65f157c5b8"
+   ]
+  },
+  "nvidia-container-toolkit": {
+   "assets": {
+    "libnvidia-container-tools-1.20.3-1.x86_64.rpm": "libnvidia-container-tools-1.20.3-1.x86_64.rpm",
+    "libnvidia-container1-1.20.3-1.x86_64.rpm": "libnvidia-container1-1.20.3-1.x86_64.rpm",
+    "nvidia-container-toolkit-1.20.3-1.x86_64.rpm": "nvidia-container-toolkit-1.20.3-1.x86_64.rpm",
+    "nvidia-container-toolkit-base-1.20.3-1.x86_64.rpm": "nvidia-container-toolkit-base-1.20.3-1.x86_64.rpm",
+    "nvidia-container-toolkit-selinux-1.20.3-2.mink.fc45.noarch.rpm": "nvidia-container-toolkit-selinux-1.20.3-2.mink.fc45.noarch.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "6ade95a16244141c836d0b0f7c42314d715be0a83a12adc66ca81098684d9218",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "d81184d58ae9bca346335496adf978c8243cf0bd4a3503f761c33aaee286236c",
+   "republish": {
+    "libnvidia-container-tools-1.20.3-1.x86_64.rpm": "8a6eb6b5ea20dcabf8041224b40a0dccf1654d6531ee030b4d1eb7c25ffec336c1b33511218c9164f5d1bf5ed4968e1189d0189eb21fbde511a960008d041ca1",
+    "libnvidia-container1-1.20.3-1.x86_64.rpm": "054ba8aaa75c275dd333d53bf50834bc46b9f75dfec5b0219d197659fc92af89ead4a241e0f4bfdacf14373eac86d84c991b0539e5e0b99a0df529adcec8cd29",
+    "nvidia-container-toolkit-1.20.3-1.x86_64.rpm": "a5662db4decaf62013a5feabe2e17dcd55c3a3f303c017d39f43d45157844cd0e7aaaafe27eeceb61dc77daa8053d0f7bc32c45ecaf5c548adf47a38e56c1857",
+    "nvidia-container-toolkit-base-1.20.3-1.x86_64.rpm": "a270775a9c1d503c8952d101b5c42f6ffb90174ebe7296d9eda176abd4bd7b2b1ccd9a1dc36f9fe88b0f9efc4275535239d3ec1beac74b3fac6eeaefef875cc9"
+   },
+   "rpms": [
+    [
+     "nvidia-container-toolkit-selinux",
+     "1.20.3",
+     "noarch",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://raw.githubusercontent.com/NVIDIA/dgx-selinux/master/bin/RHEL9/nvidia-container.pp@sha256:d131ebd51b74e5aae881ae88ae9670426e584036347aa5f346bf8448fe0256c7"
+   ]
+  },
+  "pelt": {
+   "assets": {
+    "pelt-0.2.21-2.20261215git606feb5.mink.fc45.x86_64.rpm": "pelt-0.2.21-2.20261215git606feb5.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "9adc090d25d9c2ce7b5bcabb9a5e43deb282e6c85ebfac4353e75201e9918d10",
+   "helpers": 1,
+   "links": {
+    "ffmpeg-devel": "9.0.3",
+    "libepoxy-devel": "1.5.10",
+    "libglvnd-devel": "1.7.0",
+    "mesa-libEGL-devel": "26.2.8",
+    "mesa-libGL-devel": "26.2.8",
+    "mpv-devel": "0.41.0",
+    "systemd-devel": "262.2",
+    "wayland-devel": "1.26.0",
+    "wayland-protocols-devel": "1.50"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "d6f5eed78a2c6f2e6cbc41ff90941fed0613ad524ba13ccf8b71d391f67b300f",
+   "republish": {},
+   "rpms": [
+    [
+     "pelt",
+     "0.2.21",
+     "x86_64",
+     "20261215git606feb5"
+    ]
+   ],
+   "source": [
+    "anarchy:pelt=ad4b73a2f840f21d94f4f763ee23e0f41fe4a4d1"
+   ]
+  },
+  "pika-backup": {
+   "assets": {
+    "pika-backup-0.8.4-2.mink.fc45.x86_64.rpm": "pika-backup-0.8.4-2.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "541fdc4c4e63af977d41626ee0950a0587990417ef1c991891395a2ea6d2427e",
+   "helpers": 1,
+   "links": {
+    "glib2-devel": "2.90.2",
+    "gtk4-devel": "4.24.2",
+    "libadwaita-devel": "1.10.0",
+    "openssl-devel": "4.0.4"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "21c9076fe6466d6cfbd7fe78afe0c5b230e8774fe544d767a5367e0cf578cde7",
+   "republish": {},
+   "rpms": [
+    [
+     "pika-backup",
+     "0.8.4",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "git:https://github.com/pika-backup/pika-backup.git@a528dec8d579797ba6f18079e9fabf8b16062fb0"
+   ]
+  },
+  "plasma-lookandfeel-fedora": {
+   "assets": {
+    "plasma-lookandfeel-fedora-6.8.4-2.mink.fc45.noarch.rpm": "plasma-lookandfeel-fedora-6.8.4-2.mink.fc45.noarch.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "0f034b787d442bbf85bfbee2debd7f2344c194fb103c3c7f807d18197e0c226a",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "dc43293e08b6b8fe81093dc0580ca95fb917802356bde8c3232593e8941920ce",
+   "republish": {},
+   "rpms": [
+    [
+     "plasma-lookandfeel-fedora",
+     "6.8.4",
+     "noarch",
+     ""
+    ]
+   ],
+   "source": [
+    "dnf:plasma-lookandfeel-fedora@01f6b1466ee655fb671d6462e8ec5b6bfc2ccdb5157264d3e21c9a54375e6310"
+   ]
+  },
+  "playwright-cli": {
+   "assets": {
+    "playwright-cli-0.1.26-2.mink.fc45.noarch.rpm": "playwright-cli-0.1.26-2.mink.fc45.noarch.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "8061160f93f8b0c870cd6f17f7131337f40e180f91795a1b5dce8046c70bc160",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "3d0ddb636423842adf02f531f7a6743adace760dc6e4b3aca4a9d81709b8074a",
+   "republish": {},
+   "rpms": [
+    [
+     "playwright-cli",
+     "0.1.26",
+     "noarch",
+     ""
+    ]
+   ],
+   "source": [
+    "npm:@playwright/cli@0.1.26"
+   ]
+  },
+  "pods": {
+   "assets": {
+    "pods-3.3.0-2.mink.fc45.x86_64.rpm": "pods-3.3.0-2.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "c8a404da6827ea4a4554f60223b821c46c1dc997055e4dd5346677b2a4a4d8d8",
+   "helpers": 1,
+   "links": {
+    "glib2-devel": "2.90.2",
+    "gtk4-devel": "4.24.2",
+    "gtksourceview5-devel": "5.22.0",
+    "libadwaita-devel": "1.10.0",
+    "vte291-gtk4-devel": "0.84.1"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "67e19fa810c339b8ca5885793784da662bad6744af6cc5d4571f170b22132ccd",
+   "republish": {},
+   "rpms": [
+    [
+     "pods",
+     "3.3.0",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "git:https://github.com/marhkb/pods.git@34e057c68bbd59974e72d3091a749fd6f813bc63"
+   ]
+  },
+  "prime-run": {
+   "assets": {
+    "prime-run-0-1.0.0-2.fc45.noarch.rpm": "prime-run-0-1.0.0-2.fc45.noarch.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "608221aee75428488b0e618415827cdae6b8e47c2935998b80588f5185ca87fb",
+   "helpers": 1,
+   "links": {},
+   "n": 0,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "15a62f22a8719c51a5301584439e8ec29688f720bdf911723d53c1625ea92da2",
+   "republish": {
+    "prime-run-0-1.0.0-2.fc45.noarch.rpm": "72a31374725387d76f38e14e71384d7d47589950902a30592fc75cdd2b4d3f46"
+   },
+   "rpms": [],
+   "source": []
+  },
+  "qtengine": {
+   "assets": {
+    "qtengine-0.2.4-3.mink.fc45.x86_64.rpm": "qtengine-0.2.4-3.mink.fc45.x86_64.rpm",
+    "qtengine-qt5-0.2.4-3.mink.fc45.x86_64.rpm": "qtengine-qt5-0.2.4-3.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "761e565f8c0b4964c03d7eae021b91f0c0334ce28201238113d8704e099c7289",
+   "helpers": 1,
+   "links": {
+    "kf5-kconfig-devel": "5.116.0",
+    "kf5-kconfigwidgets-devel": "5.116.0",
+    "kf5-kiconthemes-devel": "5.116.0",
+    "kf6-kcolorscheme-devel": "6.33.0",
+    "kf6-kconfig-devel": "6.33.0",
+    "kf6-kiconthemes-devel": "6.33.0",
+    "qt5-qtbase-devel": "5.15.18",
+    "qt5-qtbase-private-devel": "5.15.18",
+    "qt5-qtbase-static": "5.15.18",
+    "qt5-qtquickcontrols2-devel": "5.15.18",
+    "qt6-qtbase-devel": "6.12.1",
+    "qt6-qtbase-private-devel": "6.12.1",
+    "qt6-qtdeclarative-devel": "6.12.1"
+   },
+   "n": 3,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "ffb25cd340bcaeb30175fcfdad07cdb71e689e2be127ec555ba818a67a041d96",
+   "republish": {},
+   "rpms": [
+    [
+     "qtengine",
+     "0.2.4",
+     "x86_64",
+     ""
+    ],
+    [
+     "qtengine-qt5",
+     "0.2.4",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/kossLAN/qtengine/archive/refs/tags/0.2.4.tar.gz@sha256:8f70dd48c7c2d6d897a1cc023a5436574cfdc288be4f5c0648c6474dd0b4ce87"
+   ]
+  },
+  "resources": {
+   "assets": {
+    "resources-1.10.2-2.mink.fc45.x86_64.rpm": "resources-1.10.2-2.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "b5bf43295cdff0289b72a25455d1cfb8c2c1070ad601d138ee3256e73bc13ce6",
+   "helpers": 1,
+   "links": {
+    "glib2-devel": "2.90.2",
+    "gtk4-devel": "4.24.2",
+    "libadwaita-devel": "1.10.0"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "62bb2e46d12a48286afb02754af91c7b7fda5e71a143bc30ed2c0df7b16aac67",
+   "republish": {},
+   "rpms": [
+    [
+     "resources",
+     "1.10.2",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "git:https://github.com/nokyan/resources.git@b99edbf8c5151ab04fe26862e8496f112c181d88"
+   ]
+  },
+  "rouse": {
+   "assets": {
+    "rouse-0.1.2-2.20261215git20308fe.mink.fc45.x86_64.rpm": "rouse-0.1.2-2.20261215git20308fe.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "93bd527746d89e161c6769120f38217bd431e6496e2917cf3e45bcd25bf9defc",
+   "helpers": 1,
+   "links": {
+    "freetype-devel": "2.14.3",
+    "libdrm-devel": "2.4.134",
+    "libinput-devel": "1.32.0",
+    "libxkbcommon-devel": "1.13.1",
+    "systemd-devel": "262.2"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "4c3c9d1aede3bab8aafdcf71bc8a78919cb24f3bff70014f25cf0f16520b5c3d",
+   "republish": {},
+   "rpms": [
+    [
+     "rouse",
+     "0.1.2",
+     "x86_64",
+     "20261215git20308fe"
+    ]
+   ],
+   "source": [
+    "anarchy:rouse=d41d797b5c9f079101166502e1305c1a10cd424d"
+   ]
+  },
+  "snare": {
+   "assets": {
+    "snare-1.27.0-2.20261211gite9665bb.mink.fc45.x86_64.rpm": "snare-1.27.0-2.20261211gite9665bb.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "2c65e0e73bdb6b89ebe47a2d4faa36014dde038bc1500569a7f79e24029da064",
+   "helpers": 1,
+   "links": {
+    "layer-shell-qt-devel": "6.8.4",
+    "libdeflate-devel": "1.27",
+    "qt6-qtbase-devel": "6.12.1",
+    "qt6-qtbase-private-devel": "6.12.1",
+    "wayland-devel": "1.26.0",
+    "wayland-protocols-devel": "1.50"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "e4f41884b3d94e0ff6fd022887eec59d42424f2c1de43c11e07da27343736d22",
+   "republish": {},
+   "rpms": [
+    [
+     "snare",
+     "1.27.0",
+     "x86_64",
+     "20261211gite9665bb"
+    ]
+   ],
+   "source": [
+    "anarchy:snare=f1446fba88e7f1f528e598173350e5068f79f600"
+   ]
+  },
+  "ssh-tpm-agent": {
+   "assets": {
+    "ssh-tpm-agent-0.9.0-2.mink.fc45.x86_64.rpm": "ssh-tpm-agent-0.9.0-2.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "fd965a267605539219bea9e3361d91886f381f8a3a71a956630ad654c058400b",
+   "helpers": 1,
+   "links": {
+    "openssl-devel": "4.0.4"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "e3e104b7f674b061888852b77e810aeea6765af245a1316a63f3ff54758b602f",
+   "republish": {},
+   "rpms": [
+    [
+     "ssh-tpm-agent",
+     "0.9.0",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/Foxboron/ssh-tpm-agent/archive/refs/tags/v0.9.0.tar.gz@sha256:355f8ec5b07fcc1ad60041c0806fd477adc3f5f0c82b0f8883710be1db0b0e75"
+   ]
+  },
+  "stash": {
+   "assets": {
+    "stash-0.8.7-2.20261215git31e0a30.mink.fc45.x86_64.rpm": "stash-0.8.7-2.20261215git31e0a30.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "0ffdf5784761352a9bbfed41dcf67a3c8057d9d3314d5d185f8c60a5f52274fb",
+   "helpers": 1,
+   "links": {
+    "fontconfig-devel": "2.18.4",
+    "glib2-devel": "2.90.2",
+    "qt6-qtbase-devel": "6.12.1",
+    "qt6-qtbase-private-devel": "6.12.1",
+    "qt6-qtdeclarative-devel": "6.12.1",
+    "wayland-devel": "1.26.0",
+    "zlib-ng-compat-devel": "2.3.3"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "c6c1454a469f412d537013a7b0fcb931681489acac87ff8710054c15b68cf79c",
+   "republish": {},
+   "rpms": [
+    [
+     "stash",
+     "0.8.7",
+     "x86_64",
+     "20261215git31e0a30"
+    ]
+   ],
+   "source": [
+    "anarchy:stash=03b48ea52f3de14acc97a705f979323cd05ce295"
+   ]
+  },
+  "try": {
+   "assets": {
+    "try-1.10.1-2.mink.fc45.noarch.rpm": "try-1.10.1-2.mink.fc45.noarch.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "35ee41f023468a670b2647fe27e09bad851c204beac83b8a0df5a6326a8d4abf",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "f3faaac1a01a68410d572d79260655716df8fa35ad70a39c4517367990c33b60",
+   "republish": {},
+   "rpms": [
+    [
+     "try",
+     "1.10.1",
+     "noarch",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/tobi/try/archive/refs/tags/v1.10.1.tar.gz@sha256:4520a71a2485e04b09a93514d4818ad24800ea4738b8dceba24e941cbe2fc879"
+   ]
+  },
+  "udev-rules": {
+   "assets": {
+    "oversteer-udev-0.0.git.415.7f6b3ad8-1.fc45.noarch.rpm": "oversteer-udev-0.0.git.415.7f6b3ad8-1.fc45.noarch.rpm",
+    "ublue-os-udev-rules-0.10-1.fc45.noarch.rpm": "ublue-os-udev-rules-0.10-1.fc45.noarch.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "d3ecbb16591f6a0b48535d17dffc44e131d6cd253d27ce8809828303fe9c8189",
+   "helpers": 1,
+   "links": {},
+   "n": 0,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "c82fc6717beea4cad650fc60803e6bcdf3aa9449e8ab0cab7f852c6002ab37cf",
+   "republish": {
+    "oversteer-udev-0.0.git.415.7f6b3ad8-1.fc45.noarch.rpm": "4579380ebed11a0b9e7a1af70f834578ff886bf2e28448bb3c0a4120476181f2",
+    "ublue-os-udev-rules-0.10-1.fc45.noarch.rpm": "91d73f106adc3ace23e210bcd1ef78758722609c264a166a8e836f7f62760b36"
+   },
+   "rpms": [],
+   "source": []
+  },
+  "usage": {
+   "assets": {
+    "usage-7.6.0-2.mink.fc45.x86_64.rpm": "usage-7.6.0-2.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "cc4526d732418939146a9cfc961eb28b629a39cde291ad64193477d9f0a9aa09",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "60dc25f9a650238439079882c559cd90545a7a58bf10eff8190a73f998368806",
+   "republish": {},
+   "rpms": [
+    [
+     "usage",
+     "7.6.0",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/jdx/usage/archive/refs/tags/v7.6.0.tar.gz@sha256:df408e5e904475af2f0bc83f535bf5ebf042a47af4faab2372bf2da928201371"
+   ]
+  },
+  "warren": {
+   "assets": {
+    "warren-0.5.1-2.20261215git31e0a30.mink.fc45.x86_64.rpm": "warren-0.5.1-2.20261215git31e0a30.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "bdce2514d36d8028034127e76bbce34d2f17caedb01ab470881de640ce6a3fb8",
+   "helpers": 1,
+   "links": {
+    "dbus-devel": "1.16.6",
+    "gtk4-devel": "4.24.2",
+    "libadwaita-devel": "1.10.0",
+    "libdrm-devel": "2.4.134",
+    "libva-devel": "2.24.1",
+    "libxkbcommon-devel": "1.13.1",
+    "mesa-libgbm-devel": "26.3.2",
+    "vulkan-loader-devel": "1.4.363.0",
+    "wayland-devel": "1.26.0"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "5baf50dad8a7c131f26fbdc48d64278c27fec68a476fb9d0a4331f51c5e12629",
+   "republish": {},
+   "rpms": [
+    [
+     "warren",
+     "0.5.1",
+     "x86_64",
+     "20261215git31e0a30"
+    ]
+   ],
+   "source": [
+    "anarchy:warren=d3ef9f25cad2b4269ec4af27505e34ad45e616fc"
+   ]
+  },
+  "wm-hyprland": {
+   "assets": {
+    "aquamarine-0.16.0-1.fc45.x86_64.rpm": "aquamarine-0.16.0-1.fc45.x86_64.rpm",
+    "collar-0.7.4-2.hypr0.57.2_3.20261211gite9665bb.mink.fc45.x86_64.rpm": "collar-0.7.4-2.hypr0.57.2_3.20261211gite9665bb.mink.fc45.x86_64.rpm",
+    "gpu-screen-recorder-6.2.3-1.fc45.x86_64.rpm": "gpu-screen-recorder-6.2.3-1.fc45.x86_64.rpm",
+    "hyprcursor-0.1.14-1.fc45.x86_64.rpm": "hyprcursor-0.1.14-1.fc45.x86_64.rpm",
+    "hyprgraphics-0.8.0-1.fc45.x86_64.rpm": "hyprgraphics-0.8.0-1.fc45.x86_64.rpm",
+    "hyprland-0.57.2-3.fc45.x86_64.rpm": "hyprland-0.57.2-3.fc45.x86_64.rpm",
+    "hyprland-guiutils-0.2.2-4.fc45.x86_64.rpm": "hyprland-guiutils-0.2.2-4.fc45.x86_64.rpm",
+    "hyprlang-0.6.8-4.fc45.x86_64.rpm": "hyprlang-0.6.8-4.fc45.x86_64.rpm",
+    "hyprpicker-0.4.8-1.fc45.x86_64.rpm": "hyprpicker-0.4.8-1.fc45.x86_64.rpm",
+    "hyprsunset-0.4.0-2.fc45.x86_64.rpm": "hyprsunset-0.4.0-2.fc45.x86_64.rpm",
+    "hyprtoolkit-0.8.0-1.fc45.x86_64.rpm": "hyprtoolkit-0.8.0-1.fc45.x86_64.rpm",
+    "hyprutils-0.14.5-1.fc45.x86_64.rpm": "hyprutils-0.14.5-1.fc45.x86_64.rpm",
+    "hyprwire-0.3.1-3.fc45.x86_64.rpm": "hyprwire-0.3.1-3.fc45.x86_64.rpm",
+    "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm",
+    "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.rpm": "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.rpm",
+    "uwsm-0-0.27.3-1.fc45.noarch.rpm": "uwsm-0-0.27.3-1.fc45.noarch.rpm",
+    "xdg-desktop-portal-hyprland-1.5.0-3.fc45.x86_64.rpm": "xdg-desktop-portal-hyprland-1.5.0-3.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "eaf4be6d5b44d842eff39be918f49bbfc670ecd98bbd2ccc4dc2ff99d751ed91",
+   "helpers": 1,
+   "links": {
+    "hyprgraphics-devel": "0.8.0",
+    "hyprland-devel": "0.57.2",
+    "libdrm-devel": "2.4.134",
+    "libinput-devel": "1.32.0",
+    "libxkbcommon-devel": "1.13.1",
+    "pixman-devel": "0.46.2",
+    "systemd-devel": "262.2",
+    "wayland-devel": "1.26.0"
+   },
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "90a72305f7fe21042d536b24a777eaa421992e417eb5738409542ce393816644",
+   "republish": {
+    "aquamarine-0.16.0-1.fc45.x86_64.rpm": "ec35b2368d7579a2f471f8a89d4a0db672bb2ad22c8602044f63f4fb219eeacb",
+    "gpu-screen-recorder-6.2.3-1.fc45.x86_64.rpm": "ef37f488b42a851bede336367dfaa1a8867843b6cf58b41987551fff345ce793",
+    "hyprcursor-0.1.14-1.fc45.x86_64.rpm": "320503b5177f80aa22e407d385ef91799891771c36b1700fa2eb1f50b4320464",
+    "hyprgraphics-0.8.0-1.fc45.x86_64.rpm": "b7ec4a83af9629ffec3eade2fc4ccd8adfb33df48e5e811c7802527eafca1244",
+    "hyprland-0.57.2-3.fc45.x86_64.rpm": "d175c10b88d1280e0e39782190211f3ccd85136beb142646ebae5d3ddc0b57f9",
+    "hyprland-guiutils-0.2.2-4.fc45.x86_64.rpm": "562032ad2ecf60185efd0715e0830b10619904d0a25ff886b61262c0f70be7f4",
+    "hyprlang-0.6.8-4.fc45.x86_64.rpm": "d9e76a7250c2a74e8864870e6ee2cff8b50e63dc860509e3d6f9236c40a00117",
+    "hyprpicker-0.4.8-1.fc45.x86_64.rpm": "c51624a33684d4a8aef5bbd8ea3efaa580103ad86f5aec1621da277e8b1529d2",
+    "hyprsunset-0.4.0-2.fc45.x86_64.rpm": "d3ebbb169f7e4772c14699e188e5ceeb2188704eee1ce85c0342f1898b37d6e7",
+    "hyprtoolkit-0.8.0-1.fc45.x86_64.rpm": "8612cb9e805d4ee246b9a008290b9d5af6d7595490188a698b029326af53a9c6",
+    "hyprutils-0.14.5-1.fc45.x86_64.rpm": "e2cd07347acc0b2d46ec1555f204140747ed7b5bde06bedb178e84953e908fb1",
+    "hyprwire-0.3.1-3.fc45.x86_64.rpm": "3c0597261a915e207d68da479a4c2bfebf5014aa2f49188e0ae4b3307a46a1a0",
+    "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "652904122e21f5683580abacb30c17cc415c91e1887785c899bc6f9130c2380a",
+    "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.rpm": "9d28ce8fa8041b82ad495c2235785716c5e27c9e42873f03f3b4fd693ba477bc",
+    "uwsm-0-0.27.3-1.fc45.noarch.rpm": "3f018f533836ba710c92958ad0ce4d3f3d6f94f26110d3619f1aabbecb415f5d",
+    "xdg-desktop-portal-hyprland-1.5.0-3.fc45.x86_64.rpm": "ed1fb5d99ece3b154edb8c3b41e0b2b5590d9d7e77ada87bf54a8d5442e5b311"
+   },
+   "rpms": [
+    [
+     "collar",
+     "0.7.4",
+     "x86_64",
+     "hypr0.57.2_3.20261211gite9665bb"
+    ]
+   ],
+   "source": [
+    "anarchy:collar=83f34138e1525b06ca390403a560e6ae62d8e9d5"
+   ]
+  },
+  "wm-noctalia": {
+   "assets": {
+    "mangowm-0-0.19.16-1.fc45.x86_64.rpm": "mangowm-0-0.19.16-1.fc45.x86_64.rpm",
+    "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm",
+    "nwg-look-0-1.2.1-1.fc45.x86_64.rpm": "nwg-look-0-1.2.1-1.fc45.x86_64.rpm",
+    "satty-0-0.23.0-1.fc45.x86_64.rpm": "satty-0-0.23.0-1.fc45.x86_64.rpm",
+    "xcur2png-0.7.1-2.fc45.x86_64.rpm": "xcur2png-0.7.1-2.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "951eb6037f30de2ee79fa11512e32b5cec1837510887e16ede6964e5d11706ac",
+   "helpers": 1,
+   "links": {},
+   "n": 0,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "ab4847dc2112a875d34df54c42601919f08ff9f31232c9d66be6b53da0493526",
+   "republish": {
+    "mangowm-0-0.19.16-1.fc45.x86_64.rpm": "871ccee90955b17edbbc71c5e0031b9a5beab2aec1795684c55ac7176e1afa30",
+    "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "879c01415be634b4299c91c3798f6e8a4f438350468ef963d7ef1dd0185813d8",
+    "nwg-look-0-1.2.1-1.fc45.x86_64.rpm": "dde9bb19c838356352735e16f5788ba08c8e7409eaa092ef5cb035c78d5e7f72",
+    "satty-0-0.23.0-1.fc45.x86_64.rpm": "7d8ca7cb8664fe5f84db2e876894b37852eab3c1d5b30aff548268643284d94e",
+    "xcur2png-0.7.1-2.fc45.x86_64.rpm": "91112fa5be081392662d6411c54982f6acff717efb81d56dbf2356bedab3cac7"
+   },
+   "rpms": [],
+   "source": []
+  },
+  "zutils-rs": {
+   "assets": {
+    "otter-0.0.9-2.mink.fc45.x86_64.rpm": "otter-0.0.9-2.mink.fc45.x86_64.rpm",
+    "zfetch-2.9.0-2.mink.fc45.x86_64.rpm": "zfetch-2.9.0-2.mink.fc45.x86_64.rpm",
+    "zrun-1.2.1-2.mink.fc45.x86_64.rpm": "zrun-1.2.1-2.mink.fc45.x86_64.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "c988b87ab13eac87e497afcc0c443444128b29e42c1a159c38accef4d98c0a39",
+   "helpers": 1,
+   "links": {},
+   "n": 2,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "9efea89f3cca085b374af348c5734b77db267287b46cc02575e4f70dcbb60422",
+   "republish": {},
+   "rpms": [
+    [
+     "zrun",
+     "1.2.1",
+     "x86_64",
+     ""
+    ],
+    [
+     "zfetch",
+     "2.9.0",
+     "x86_64",
+     ""
+    ],
+    [
+     "otter",
+     "0.0.9",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/zodium-project/zrun-rs/archive/refs/heads/stable.tar.gz@sha256:a82d4f30b33148c097231234b202a125c05af87a7d60e66e1d6775520b603ee3",
+    "tarball:https://github.com/zodium-project/zfetch-rs/archive/refs/heads/stable.tar.gz@sha256:3c65bae7cae3f4da7dfa873a2ee0b55d930d4af040bfdd563c57cea319bf7701",
+    "git:https://github.com/ferret-linux/otter.git@721c5cb20fb6f7d679b288fe53af672e63498ea0"
+   ]
+  }
+ },
+ "version": 1
+}
