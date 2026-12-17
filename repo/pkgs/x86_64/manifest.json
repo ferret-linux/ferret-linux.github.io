@@ -529,18 +529,18 @@
   },
   "libnccl": {
    "assets": {
-    "libnccl-2.32.7-1+cuda13.5.x86_64.rpm": "libnccl-2.32.7-1.cuda13.5.x86_64.970e8bf8.rpm",
-    "libnccl-devel-2.32.7-1+cuda13.5.x86_64.rpm": "libnccl-devel-2.32.7-1.cuda13.5.x86_64.fb42dd04.rpm"
+    "libnccl-2.32.7-1+cuda13.5.x86_64.rpm": "libnccl-2.32.7-1.cuda13.5.x86_64.22251670.rpm",
+    "libnccl-devel-2.32.7-1+cuda13.5.x86_64.rpm": "libnccl-devel-2.32.7-1.cuda13.5.x86_64.3eab6877.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "0673e13fb9718ae8e47cf7f1b22e2b2baa65a8aecc701c2847c9cda879636bc2",
+   "fingerprint": "bf49550bdf664a98c5f668eb2d0f02ae5f7819696bab352672ffb02b6b10ce82",
    "helpers": 1,
    "links": {},
    "n": 0,
    "reasons": [
-    "new package"
+    "recipe changed"
    ],
-   "recipe": "3a27b0e7a98e3c711c57faf8b032af8896644c5b10135cbe49dda1b8019632b2",
+   "recipe": "fbef282d63f5bc0a2941264b7cdbaefbf9612b3ebb02bf18470e1bdb75b1b09b",
    "republish": {
     "libnccl-2.32.7-1+cuda13.5.x86_64.rpm": "a22961e93b901296beebf062cc4d1856ac4a0b431b209806955da87ad723ab0c",
     "libnccl-devel-2.32.7-1+cuda13.5.x86_64.rpm": "3e90d7cba2fc0687ddff402b1f9f85e9db6d00b1475ed735b4801950dc2c370b"
@@ -550,12 +550,12 @@
   },
   "llama-cpp": {
    "assets": {
-    "llama-cpp-1.2.0-2.mink.fc45.x86_64.rpm": "llama-cpp-1.2.0-2.mink.fc45.x86_64.0650e922.rpm",
-    "llama-cpp-devel-1.2.0-2.mink.fc45.x86_64.rpm": "llama-cpp-devel-1.2.0-2.mink.fc45.x86_64.52af7607.rpm",
-    "llama-cpp-nvidia-1.2.0-2.mink.fc45.x86_64.rpm": "llama-cpp-nvidia-1.2.0-2.mink.fc45.x86_64.df2a3b19.rpm"
+    "llama-cpp-1.2.0-3.mink.fc45.x86_64.rpm": "llama-cpp-1.2.0-3.mink.fc45.x86_64.1a3b9f4a.rpm",
+    "llama-cpp-devel-1.2.0-3.mink.fc45.x86_64.rpm": "llama-cpp-devel-1.2.0-3.mink.fc45.x86_64.0d168328.rpm",
+    "llama-cpp-nvidia-1.2.0-3.mink.fc45.x86_64.rpm": "llama-cpp-nvidia-1.2.0-3.mink.fc45.x86_64.12666f3d.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "e4856395b67dd6d17bab8443064f1a88e8a394fef53fbb2c22cb31179d9dd6de",
+   "fingerprint": "61d45ef73165d0a111f2a3a7806cabec399d8c0f1347daafd73d0d7937545e01",
    "helpers": 1,
    "links": {
     "cccl-devel": "13.3.5.0.6",
@@ -569,11 +569,11 @@
     "spirv-headers-devel": "1.5.5",
     "vulkan-loader-devel": "1.4.363.0"
    },
-   "n": 2,
+   "n": 3,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "c3d24e65be9333ac228e3d4c23dbe94d2afe3730335510109259dc73dcc5844a",
+   "recipe": "86d6ce4df505e37e78fae565c118452dfd6efec07b1993fbf01dfd3bfbba39c6",
    "republish": {},
    "rpms": [
     [
@@ -745,6 +745,49 @@
    ],
    "source": [
     "anarchy:nvim=5f6cf8e0d2e1db211204f0d4ef6ac30f8f8d5953"
+   ]
+  },
+  "ollama": {
+   "assets": {
+    "ollama-0.40.23-1.mink.fc45.x86_64.rpm": "ollama-0.40.23-1.mink.fc45.x86_64.a4b623a2.rpm",
+    "ollama-nvidia-0.40.23-1.mink.fc45.x86_64.rpm": "ollama-nvidia-0.40.23-1.mink.fc45.x86_64.75443d2d.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "3d9c5d170ad3d2c259fb56735d967110045f31e5d6e0554369c05fdc1ce5c04b",
+   "helpers": 1,
+   "links": {
+    "cccl-devel": "13.3.5.0.6",
+    "cuda-cudart-devel": "13.5.76",
+    "cuda-cudart-static": "13.5.76",
+    "cuda-nvml-devel": "13.5.79",
+    "libcublas-devel": "13.11.0.59",
+    "libnvvm-devel": "13.5.79",
+    "spirv-headers-devel": "1.5.5",
+    "vulkan-loader-devel": "1.4.363.0"
+   },
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "215cee35a3176c13061a3cf413b2402cb485d615aa7be10de4bfa46397a23e15",
+   "republish": {},
+   "rpms": [
+    [
+     "ollama",
+     "0.40.23",
+     "x86_64",
+     ""
+    ],
+    [
+     "ollama-nvidia",
+     "0.40.23",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/ollama/ollama/archive/refs/tags/v0.40.23.tar.gz@sha256:07ad55469f99aa93b317091c945247d83548753b12bf070af94ef45a4c4cba48",
+    "tarball:https://github.com/ggml-org/llama.cpp/archive/b13269.tar.gz@sha256:0da32fdfc51202ce86b6d6fdf26ae02289b19306f078e237780cc26c67716dd4"
    ]
   },
   "pelt": {
@@ -1198,6 +1241,53 @@
     "tarball:https://github.com/jdx/usage/archive/refs/tags/v7.6.0.tar.gz@sha256:df408e5e904475af2f0bc83f535bf5ebf042a47af4faab2372bf2da928201371"
    ]
   },
+  "voxtype": {
+   "assets": {
+    "voxtype-1.3.2-1.mink.fc45.x86_64.rpm": "voxtype-1.3.2-1.mink.fc45.x86_64.0b3b51db.rpm",
+    "voxtype-meetings-gtk4-1.3.2-1.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-1.3.2-1.mink.fc45.x86_64.8a1f80ed.rpm",
+    "voxtype-osd-gtk4-1.3.2-1.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-1.3.2-1.mink.fc45.x86_64.b80b6098.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "641880d80921bcf12e3df992e78ab6bf9f53688a12322df0677e5647705fd719",
+   "helpers": 1,
+   "links": {
+    "alsa-lib-devel": "1.2.16.1",
+    "clang-devel": "23.1.6",
+    "gtk4-devel": "4.24.2",
+    "gtk4-layer-shell-devel": "1.3.0",
+    "spirv-headers-devel": "1.5.5",
+    "vulkan-loader-devel": "1.4.363.0"
+   },
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "399dd3672e76a60e88c19cef75936408ccd81aa1129434d8821660aa06ebaa5e",
+   "republish": {},
+   "rpms": [
+    [
+     "voxtype",
+     "1.3.2",
+     "x86_64",
+     ""
+    ],
+    [
+     "voxtype-osd-gtk4",
+     "1.3.2",
+     "x86_64",
+     ""
+    ],
+    [
+     "voxtype-meetings-gtk4",
+     "1.3.2",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/peteonrails/voxtype/archive/refs/tags/v1.3.2.tar.gz@sha256:c98cd433872e30de57c3b48756ec1177404f07ebd7f65a4bd9116d7310240841"
+   ]
+  },
   "warren": {
    "assets": {
     "warren-0.5.1-4.20261216git2793162.mink.fc45.x86_64.rpm": "warren-0.5.1-4.20261216git2793162.mink.fc45.x86_64.5a82f931.rpm"
@@ -1237,11 +1327,11 @@
   },
   "whisper-cpp": {
    "assets": {
-    "whisper-cpp-1.9.6-2.mink.fc45.x86_64.rpm": "whisper-cpp-1.9.6-2.mink.fc45.x86_64.0a2e5a51.rpm",
-    "whisper-cpp-nvidia-1.9.6-2.mink.fc45.x86_64.rpm": "whisper-cpp-nvidia-1.9.6-2.mink.fc45.x86_64.d55ceb3e.rpm"
+    "whisper-cpp-1.9.6-3.mink.fc45.x86_64.rpm": "whisper-cpp-1.9.6-3.mink.fc45.x86_64.1ac12e34.rpm",
+    "whisper-cpp-nvidia-1.9.6-3.mink.fc45.x86_64.rpm": "whisper-cpp-nvidia-1.9.6-3.mink.fc45.x86_64.b3252f74.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "798005e9296d1e5d5b673179ea61e45031caf3aa3c3dd1ecef09017af2a3fb63",
+   "fingerprint": "5b88b7cc76dbb74e0129f67cece9b0b677f3c3640cdbcd17fda5d3c8977c15e3",
    "helpers": 1,
    "links": {
     "cccl-devel": "13.3.5.0.6",
@@ -1256,11 +1346,11 @@
     "spirv-headers-devel": "1.5.5",
     "vulkan-loader-devel": "1.4.363.0"
    },
-   "n": 2,
+   "n": 3,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "ecc5308bb7913bbb0de8452738494123c3d394e7321cbabdbb49fafba73daab3",
+   "recipe": "5fc9b94ce9af42065f4caa53a2a7c12bbc249eea216c2f01b877be48178be272",
    "republish": {},
    "rpms": [
     [
@@ -1358,17 +1448,17 @@
   },
   "zutils-rs": {
    "assets": {
-    "otter-0.0.9-4.mink.fc45.x86_64.rpm": "otter-0.0.9-4.mink.fc45.x86_64.ef7f793e.rpm",
-    "zfetch-2.9.0-4.mink.fc45.x86_64.rpm": "zfetch-2.9.0-4.mink.fc45.x86_64.e1ba6431.rpm",
-    "zrun-1.2.1-4.mink.fc45.x86_64.rpm": "zrun-1.2.1-4.mink.fc45.x86_64.cedb88e5.rpm"
+    "otter-0.0.9-5.mink.fc45.x86_64.rpm": "otter-0.0.9-5.mink.fc45.x86_64.90eb7add.rpm",
+    "zfetch-3.0.0-5.mink.fc45.x86_64.rpm": "zfetch-3.0.0-5.mink.fc45.x86_64.4b7f558f.rpm",
+    "zrun-1.2.1-5.mink.fc45.x86_64.rpm": "zrun-1.2.1-5.mink.fc45.x86_64.4c530082.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "a4b046f9c8a6082f6a38aea9ea92a7eb1e8379f5002b25c808b7a5b6a27fd92c",
+   "fingerprint": "89e3310538b0805f9e806f5e7ffec3a2789ea78c383a523562929e4f71371530",
    "helpers": 1,
    "links": {},
-   "n": 4,
+   "n": 5,
    "reasons": [
-    "recipe changed"
+    "new upstream version: zfetch 2.9.0 \u2192 3.0.0"
    ],
    "recipe": "c26bcd17b74dc562bd89309ed9c7b28a495cfcd0148204a1e0e21caa3a52fc08",
    "republish": {},
@@ -1381,7 +1471,7 @@
     ],
     [
      "zfetch",
-     "2.9.0",
+     "3.0.0",
      "x86_64",
      ""
     ],
@@ -1394,7 +1484,7 @@
    ],
    "source": [
     "tarball:https://github.com/zodium-project/zrun-rs/archive/refs/heads/stable.tar.gz@sha256:a82d4f30b33148c097231234b202a125c05af87a7d60e66e1d6775520b603ee3",
-    "tarball:https://github.com/zodium-project/zfetch-rs/archive/refs/heads/stable.tar.gz@sha256:3c65bae7cae3f4da7dfa873a2ee0b55d930d4af040bfdd563c57cea319bf7701",
+    "tarball:https://github.com/zodium-project/zfetch-rs/archive/refs/heads/stable.tar.gz@sha256:38a04f6602f98a994ab1a36a7a43b77153c9ff3059a485c15cd0b7c84c4fff95",
     "git:https://github.com/ferret-linux/otter.git@721c5cb20fb6f7d679b288fe53af672e63498ea0"
    ]
   }
