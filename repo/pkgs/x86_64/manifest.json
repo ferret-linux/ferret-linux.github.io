@@ -208,10 +208,10 @@
   },
   "extension-manager": {
    "assets": {
-    "extension-manager-0.7.0-4.mink.fc45.x86_64.rpm": "extension-manager-0.7.0-4.mink.fc45.x86_64.c6aa9087.rpm"
+    "extension-manager-0.7.0-5.mink.fc45.x86_64.rpm": "extension-manager-0.7.0-5.mink.fc45.x86_64.7c843537.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "cc1e52a06fcfb56d8b3383fa5519fd84cc5b47bb7149e79b4b7039e0403d9912",
+   "fingerprint": "6ab018d7b7ecb1e1f0ea767893e74ad67d6ef4eefd5aacb39ddb981d09fe63e9",
    "helpers": 1,
    "links": {
     "glib2-devel": "2.90.2",
@@ -219,12 +219,12 @@
     "gtk4-devel": "4.24.2",
     "json-glib-devel": "1.10.8",
     "libadwaita-devel": "1.10.0",
-    "libsoup3-devel": "3.8.1",
+    "libsoup3-devel": "3.8.2",
     "libxml2-devel": "2.15.4"
    },
-   "n": 4,
+   "n": 5,
    "reasons": [
-    "recipe changed"
+    "library moved: libsoup3-devel 3.8.1 \u2192 3.8.2"
    ],
    "recipe": "463b868fb425fe78ef813752a278d31e2b7450df821b3b6e497244fe00b3c05b",
    "republish": {},
@@ -385,19 +385,19 @@
   },
   "helium-drm": {
    "assets": {
-    "helium-drm-0.23.1.1-1.fc45.x86_64.rpm": "helium-drm-0.23.1.1-1.fc45.x86_64.feeeccae.rpm"
+    "helium-drm-0.23.3.1-1.fc45.x86_64.rpm": "helium-drm-0.23.3.1-1.fc45.x86_64.6a618c83.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "19c04f9ab6c2399924ff5e78121c4190cf4ab5838d2436b7930cee9e9794be20",
+   "fingerprint": "06d7f346cd1571cf4f268c5fd43e068e2530a8ae14c08d56b8a2697f87ca0708",
    "helpers": 1,
    "links": {},
    "n": 0,
    "reasons": [
-    "recipe changed"
+    "new upstream version: helium-drm-0.23.3.1-1.fc45.x86_64.rpm"
    ],
    "recipe": "f06d366b23aa695de5767a0a20bfbf8593c02ba5c32ecae9994d3b21ff27c0e5",
    "republish": {
-    "helium-drm-0.23.1.1-1.fc45.x86_64.rpm": "3554606f8d4e1b44dd1d612907243879644d1605746e63f568522f9be069e916+31117563c1b24aef18bd27bc1b274d416927c58dc6e8527a902ff5861c95753b"
+    "helium-drm-0.23.3.1-1.fc45.x86_64.rpm": "c38bd6cca73f64a5bb306fd697b52ef25e1e0e288e79c0466490c019cc17da56+31117563c1b24aef18bd27bc1b274d416927c58dc6e8527a902ff5861c95753b"
    },
    "rpms": [],
    "source": []
@@ -869,21 +869,21 @@
   },
   "pods": {
    "assets": {
-    "pods-3.3.0-4.mink.fc45.x86_64.rpm": "pods-3.3.0-4.mink.fc45.x86_64.4e6021d5.rpm"
+    "pods-3.3.0-5.mink.fc45.x86_64.rpm": "pods-3.3.0-5.mink.fc45.x86_64.50484988.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "0dd76389c01cf8f43b53c222e5e8601548c0f335347b682cf78d65d3b31dc896",
+   "fingerprint": "5bc1c3a4bbd88078831b6db9e4a21ea7f848590760c25bd779acd6e756a872cc",
    "helpers": 1,
    "links": {
     "glib2-devel": "2.90.2",
     "gtk4-devel": "4.24.2",
     "gtksourceview5-devel": "5.22.0",
     "libadwaita-devel": "1.10.0",
-    "vte291-gtk4-devel": "0.84.1"
+    "vte291-gtk4-devel": "0.84.3"
    },
-   "n": 4,
+   "n": 5,
    "reasons": [
-    "recipe changed"
+    "library moved: vte291-gtk4-devel 0.84.1 \u2192 0.84.3"
    ],
    "recipe": "b8e4995ca15c5a4b3f598938c46144d6df1fd34a9f651cc9e5c18242787271dd",
    "republish": {},
