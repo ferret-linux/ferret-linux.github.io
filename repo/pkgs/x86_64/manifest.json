@@ -32,17 +32,17 @@
   },
   "brew-helpers": {
    "assets": {
-    "brew-helpers-7.0.21-4.mink.fc45.x86_64.rpm": "brew-helpers-7.0.21-4.mink.fc45.x86_64.13d320a0.rpm"
+    "brew-helpers-7.0.21-5.mink.fc45.x86_64.rpm": "brew-helpers-7.0.21-5.mink.fc45.x86_64.5c4936b0.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "7e864985c368de20b7c604874d8fa71513ebf3427e2e5f4b5935cbd74ec5c578",
+   "fingerprint": "ce3ae8372c06453cf742fe73960c21e461fa1797692a2d04fa970662b6a386c7",
    "helpers": 1,
    "links": {},
-   "n": 4,
+   "n": 5,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "d29e79ba9ec109f509d82265f14d0b5c9bb9ed4fa06168508972a1c185c4d6cc",
+   "recipe": "510068ea0876d0db636aacdce373bc2c884d1a86a0d8d8000e91c7e5203560e4",
    "republish": {},
    "rpms": [
     [
@@ -155,17 +155,17 @@
   },
   "disktree": {
    "assets": {
-    "disktree-0.11.0-5.mink.fc45.x86_64.rpm": "disktree-0.11.0-5.mink.fc45.x86_64.4971fbeb.rpm"
+    "disktree-0.11.0-6.mink.fc45.x86_64.rpm": "disktree-0.11.0-6.mink.fc45.x86_64.586058f1.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "66613fef4ba128bbf738125413f7ed0cd30ce459eab8e0a433d3386d84a56c94",
+   "fingerprint": "8357cfaf6f3369a0fc8d0493d032ff5358c4063fdbada514f2c6d31cf4b1b107",
    "helpers": 1,
    "links": {},
-   "n": 5,
+   "n": 6,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "0946243a7f1b82e40c41b54838bc5c5e1043a0ae2872d220d6fa1d1a68152c5d",
+   "recipe": "ee213765caabb7aa4deb7af0321f60abcf318c7f3c7c8c9c249fa288fd5705a4",
    "republish": {},
    "rpms": [
     [
@@ -208,10 +208,10 @@
   },
   "extension-manager": {
    "assets": {
-    "extension-manager-0.7.0-5.mink.fc45.x86_64.rpm": "extension-manager-0.7.0-5.mink.fc45.x86_64.7c843537.rpm"
+    "extension-manager-0.7.0-6.mink.fc45.x86_64.rpm": "extension-manager-0.7.0-6.mink.fc45.x86_64.7c8e5ab8.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "6ab018d7b7ecb1e1f0ea767893e74ad67d6ef4eefd5aacb39ddb981d09fe63e9",
+   "fingerprint": "494181d6211a8240d052092c8829394c5f7ca2deef0d9f1f5a226e704d34d066",
    "helpers": 1,
    "links": {
     "glib2-devel": "2.90.2",
@@ -222,11 +222,11 @@
     "libsoup3-devel": "3.8.2",
     "libxml2-devel": "2.15.4"
    },
-   "n": 5,
+   "n": 6,
    "reasons": [
-    "library moved: libsoup3-devel 3.8.1 \u2192 3.8.2"
+    "recipe changed"
    ],
-   "recipe": "463b868fb425fe78ef813752a278d31e2b7450df821b3b6e497244fe00b3c05b",
+   "recipe": "5990d5bdf572d6c29a6bd922a4445de7de017999ac8ec28fee28e5a4467168c3",
    "republish": {},
    "rpms": [
     [
@@ -242,17 +242,17 @@
   },
   "fedora-logos": {
    "assets": {
-    "fedora-logos-42.0.1-4.mink.fc45.noarch.rpm": "fedora-logos-42.0.1-4.mink.fc45.noarch.ad06cc74.rpm"
+    "fedora-logos-42.0.1-5.mink.fc45.noarch.rpm": "fedora-logos-42.0.1-5.mink.fc45.noarch.ee6b7d1a.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "da7ff141d476de9b00fc3b97752d46a4da033c9be33ca1df5c6c277a19bc73d0",
+   "fingerprint": "6237b24e1061c7d7b03bfedb6c04e9284838dcaef93c2e4d0edf1a0b3c237088",
    "helpers": 1,
    "links": {},
-   "n": 4,
+   "n": 5,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "67931deefa166c459f255a63f900766f2022c231935afd3c1aeb52d44ee9a9a1",
+   "recipe": "da003df09f41118cabfa3226ce5424ce1b7518fc561a0770e54406ccde6ea64e",
    "republish": {},
    "rpms": [
     [
@@ -268,23 +268,23 @@
   },
   "gnome-shell-extensions": {
    "assets": {
-    "gnome-shell-extension-accent-directories-18-5.mink.fc45.noarch.rpm": "gnome-shell-extension-accent-directories-18-5.mink.fc45.noarch.f90bd43b.rpm",
-    "gnome-shell-extension-auto-accent-colour-21-5.mink.fc45.noarch.rpm": "gnome-shell-extension-auto-accent-colour-21-5.mink.fc45.noarch.8187c815.rpm",
-    "gnome-shell-extension-clipboard-indicator-74-5.mink.fc45.noarch.rpm": "gnome-shell-extension-clipboard-indicator-74-5.mink.fc45.noarch.ddb214ff.rpm",
-    "gnome-shell-extension-coverflow-alt-tab-92-5.mink.fc45.noarch.rpm": "gnome-shell-extension-coverflow-alt-tab-92-5.mink.fc45.noarch.a4768bc5.rpm",
-    "gnome-shell-extension-mosaic-22-5.mink.fc45.noarch.rpm": "gnome-shell-extension-mosaic-22-5.mink.fc45.noarch.1a626d80.rpm",
-    "gnome-shell-extension-tiling-shell-78-5.mink.fc45.noarch.rpm": "gnome-shell-extension-tiling-shell-78-5.mink.fc45.noarch.871a97a2.rpm",
-    "gnome-shell-extension-vertical-workspaces-125-5.mink.fc45.noarch.rpm": "gnome-shell-extension-vertical-workspaces-125-5.mink.fc45.noarch.207ab117.rpm"
+    "gnome-shell-extension-accent-directories-18-6.mink.fc45.noarch.rpm": "gnome-shell-extension-accent-directories-18-6.mink.fc45.noarch.146f2184.rpm",
+    "gnome-shell-extension-auto-accent-colour-21-6.mink.fc45.noarch.rpm": "gnome-shell-extension-auto-accent-colour-21-6.mink.fc45.noarch.e7801959.rpm",
+    "gnome-shell-extension-clipboard-indicator-74-6.mink.fc45.noarch.rpm": "gnome-shell-extension-clipboard-indicator-74-6.mink.fc45.noarch.4c00a36c.rpm",
+    "gnome-shell-extension-coverflow-alt-tab-92-6.mink.fc45.noarch.rpm": "gnome-shell-extension-coverflow-alt-tab-92-6.mink.fc45.noarch.74c3a2b8.rpm",
+    "gnome-shell-extension-mosaic-22-6.mink.fc45.noarch.rpm": "gnome-shell-extension-mosaic-22-6.mink.fc45.noarch.918a48ee.rpm",
+    "gnome-shell-extension-tiling-shell-78-6.mink.fc45.noarch.rpm": "gnome-shell-extension-tiling-shell-78-6.mink.fc45.noarch.e8c37a3c.rpm",
+    "gnome-shell-extension-vertical-workspaces-125-6.mink.fc45.noarch.rpm": "gnome-shell-extension-vertical-workspaces-125-6.mink.fc45.noarch.2bc671ae.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "6e8f0e0146bb6fbf61637501722b65020f8a12f77b9314c1af9fd8c0ba469d2d",
+   "fingerprint": "8146eddecdc5f1cf540c2248253b69a0242345a7de5aa469eca56dc6d28c7b86",
    "helpers": 1,
    "links": {},
-   "n": 5,
+   "n": 6,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "75de4fcc4a2e0de31d5c024b001cec55296a89be1983e1c3d36bf6fb022a7131",
+   "recipe": "460a2c02fd6cf8c09a25202e21615bfc40276b1271a7789d866538dc2837200e",
    "republish": {},
    "rpms": [
     [
@@ -404,17 +404,17 @@
   },
   "herdr": {
    "assets": {
-    "herdr-0.9.5-5.mink.fc45.x86_64.rpm": "herdr-0.9.5-5.mink.fc45.x86_64.8bda904f.rpm"
+    "herdr-0.9.5-6.mink.fc45.x86_64.rpm": "herdr-0.9.5-6.mink.fc45.x86_64.a7969a13.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "3896f2f6ff3306801af1b2ee046590545425283f18cd33e33ece32e0b6290597",
+   "fingerprint": "9967f233a9950043c0d285d9b86cdef30ffb3d3f734036fc6ecbe34755bba955",
    "helpers": 1,
    "links": {},
-   "n": 5,
+   "n": 6,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "a25002d7a6cd5c53f08c5847e0a44076b2c39fae7bb52a8cc66ec231922d7bd1",
+   "recipe": "dea33deb77c3652cd3553a45169501486a6e69f7ffda4cda48ded27900c212c8",
    "republish": {},
    "rpms": [
     [
@@ -430,17 +430,17 @@
   },
   "incus-ui": {
    "assets": {
-    "incus-ui-0.23.1.2-4.mink.fc45.noarch.rpm": "incus-ui-0.23.1.2-4.mink.fc45.noarch.da8d9967.rpm"
+    "incus-ui-0.23.1.2-5.mink.fc45.noarch.rpm": "incus-ui-0.23.1.2-5.mink.fc45.noarch.2a21f2f9.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "da2f4bb23f9f802d3ae8c7d4da1d52af5ffa1af65dde2cd44d2930874c3cb102",
+   "fingerprint": "f807df6ac83e8cf32a2630f30030c3ea9c6777216de366818ba5289e4071b8c8",
    "helpers": 1,
    "links": {},
-   "n": 4,
+   "n": 5,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "173cbd61d695dcb2b3ecd6aeca05eb853ae398c94a6386345b968db6f0b960e2",
+   "recipe": "dbd3c62792e016d2dc18553bc8d9208a89875730d1c94e1bd121db8652d2a982",
    "republish": {},
    "rpms": [
     [
@@ -503,17 +503,17 @@
   },
   "lazydocker": {
    "assets": {
-    "lazydocker-0.25.2-4.mink.fc45.x86_64.rpm": "lazydocker-0.25.2-4.mink.fc45.x86_64.359a775b.rpm"
+    "lazydocker-0.25.2-5.mink.fc45.x86_64.rpm": "lazydocker-0.25.2-5.mink.fc45.x86_64.a9155b9d.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "afd5a4ed01b45b91752f501ae58e7b9aa78f5d9049ed1478d42a504be9a17ebe",
+   "fingerprint": "f1e1e4bcde018808f6d8d3c42c47dff1306b7708e46be683eb132623d40f0497",
    "helpers": 1,
    "links": {},
-   "n": 4,
+   "n": 5,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "fa3f0684bceecff3e45e0e8b90c352ca0321610da8f36540170551fbded16a8d",
+   "recipe": "51be4a664596ca94aaf6b732f37cf9cbff92bdcb8425db6c64ebdfd4b1b6c4d6",
    "republish": {},
    "rpms": [
     [
@@ -550,12 +550,12 @@
   },
   "llama-cpp": {
    "assets": {
-    "llama-cpp-1.2.0-1.mink.fc45.x86_64.rpm": "llama-cpp-1.2.0-1.mink.fc45.x86_64.ab2b9b01.rpm",
-    "llama-cpp-devel-1.2.0-1.mink.fc45.x86_64.rpm": "llama-cpp-devel-1.2.0-1.mink.fc45.x86_64.5e7a7f67.rpm",
-    "llama-cpp-nvidia-1.2.0-1.mink.fc45.x86_64.rpm": "llama-cpp-nvidia-1.2.0-1.mink.fc45.x86_64.7929fe11.rpm"
+    "llama-cpp-1.2.0-2.mink.fc45.x86_64.rpm": "llama-cpp-1.2.0-2.mink.fc45.x86_64.0650e922.rpm",
+    "llama-cpp-devel-1.2.0-2.mink.fc45.x86_64.rpm": "llama-cpp-devel-1.2.0-2.mink.fc45.x86_64.52af7607.rpm",
+    "llama-cpp-nvidia-1.2.0-2.mink.fc45.x86_64.rpm": "llama-cpp-nvidia-1.2.0-2.mink.fc45.x86_64.df2a3b19.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "b80b63ca339094f801b7c5780c4d0bd9286b055b40b3e75b3f0f1583623daed0",
+   "fingerprint": "e4856395b67dd6d17bab8443064f1a88e8a394fef53fbb2c22cb31179d9dd6de",
    "helpers": 1,
    "links": {
     "cccl-devel": "13.3.5.0.6",
@@ -569,11 +569,11 @@
     "spirv-headers-devel": "1.5.5",
     "vulkan-loader-devel": "1.4.363.0"
    },
-   "n": 1,
+   "n": 2,
    "reasons": [
-    "new package"
+    "recipe changed"
    ],
-   "recipe": "3461a17bbfd2913677429fa195bb0e5e1e3f347cbd71b8600718f5f8dff751e6",
+   "recipe": "c3d24e65be9333ac228e3d4c23dbe94d2afe3730335510109259dc73dcc5844a",
    "republish": {},
    "rpms": [
     [
@@ -661,17 +661,17 @@
   },
   "nerdctl": {
    "assets": {
-    "nerdctl-2.4.4-4.mink.fc45.x86_64.rpm": "nerdctl-2.4.4-4.mink.fc45.x86_64.cf990b42.rpm"
+    "nerdctl-2.4.4-5.mink.fc45.x86_64.rpm": "nerdctl-2.4.4-5.mink.fc45.x86_64.d741e502.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "26c9a3ae63afec709722cd9820d1f6d00c1a677c283714d12c6b19b78929482e",
+   "fingerprint": "e4d4c5128c5dfe31ceb77a51f84d37bd31a04cb8410fd2bd03f5b89813fc67dc",
    "helpers": 1,
    "links": {},
-   "n": 4,
+   "n": 5,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "7574a7ae1a4303db7ab411a0929263e2e8baf91b7593c7c94a4d4bff0bc1b912",
+   "recipe": "70418f77f00403e155558df6ea7593a967b391595f913eb9ce92ed5b4a87762a",
    "republish": {},
    "rpms": [
     [
@@ -687,21 +687,21 @@
   },
   "nvidia-container-toolkit": {
    "assets": {
-    "libnvidia-container-tools-1.20.3-1.x86_64.rpm": "libnvidia-container-tools-1.20.3-1.x86_64.d3963354.rpm",
-    "libnvidia-container1-1.20.3-1.x86_64.rpm": "libnvidia-container1-1.20.3-1.x86_64.2a2f5079.rpm",
-    "nvidia-container-toolkit-1.20.3-1.x86_64.rpm": "nvidia-container-toolkit-1.20.3-1.x86_64.bc88c6a5.rpm",
-    "nvidia-container-toolkit-base-1.20.3-1.x86_64.rpm": "nvidia-container-toolkit-base-1.20.3-1.x86_64.56f2fd0a.rpm",
-    "nvidia-container-toolkit-selinux-1.20.3-4.mink.fc45.noarch.rpm": "nvidia-container-toolkit-selinux-1.20.3-4.mink.fc45.noarch.d5379322.rpm"
+    "libnvidia-container-tools-1.20.3-1.x86_64.rpm": "libnvidia-container-tools-1.20.3-1.x86_64.555a5523.rpm",
+    "libnvidia-container1-1.20.3-1.x86_64.rpm": "libnvidia-container1-1.20.3-1.x86_64.2cabcf77.rpm",
+    "nvidia-container-toolkit-1.20.3-1.x86_64.rpm": "nvidia-container-toolkit-1.20.3-1.x86_64.60739ce3.rpm",
+    "nvidia-container-toolkit-base-1.20.3-1.x86_64.rpm": "nvidia-container-toolkit-base-1.20.3-1.x86_64.f8ce974e.rpm",
+    "nvidia-container-toolkit-selinux-1.20.3-5.mink.fc45.noarch.rpm": "nvidia-container-toolkit-selinux-1.20.3-5.mink.fc45.noarch.0293c391.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "497d1bd53afe67b5cf1a4754d17fc795561717cb4c0cf5681639eaa64782dcb1",
+   "fingerprint": "b556c73277427b9351743751db34cbb08962231013287559439d37510bcf03c3",
    "helpers": 1,
    "links": {},
-   "n": 4,
+   "n": 5,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "06fff42da48b4f600ec3f1b10e7638814eedb223cf66316545b6ad261cc2ed50",
+   "recipe": "a5b009d48b2b1beaa03515c759f640f36867daaddd78d9d3bed4221bef702252",
    "republish": {
     "libnvidia-container-tools-1.20.3-1.x86_64.rpm": "8a6eb6b5ea20dcabf8041224b40a0dccf1654d6531ee030b4d1eb7c25ffec336c1b33511218c9164f5d1bf5ed4968e1189d0189eb21fbde511a960008d041ca1",
     "libnvidia-container1-1.20.3-1.x86_64.rpm": "054ba8aaa75c275dd333d53bf50834bc46b9f75dfec5b0219d197659fc92af89ead4a241e0f4bfdacf14373eac86d84c991b0539e5e0b99a0df529adcec8cd29",
@@ -786,10 +786,10 @@
   },
   "pika-backup": {
    "assets": {
-    "pika-backup-0.8.4-3.mink.fc45.x86_64.rpm": "pika-backup-0.8.4-3.mink.fc45.x86_64.ae39c956.rpm"
+    "pika-backup-0.8.4-4.mink.fc45.x86_64.rpm": "pika-backup-0.8.4-4.mink.fc45.x86_64.7cd25b9b.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "e4d70690acfcea77709626a2528b9940c9d2d846378c0916c77c1120d1c890c6",
+   "fingerprint": "83f67a4175a5104f1bc72b234834f52a0b0adcb53802032dd721364698999575",
    "helpers": 1,
    "links": {
     "glib2-devel": "2.90.2",
@@ -797,11 +797,11 @@
     "libadwaita-devel": "1.10.0",
     "openssl-devel": "4.0.4"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "501332ea347a500cf6a4ca22b302c27f53ebdbef543abf6aad07cb2220357593",
+   "recipe": "24b406bcd393967e4023271516b1131124071851419bacce30b2ffc493c6347e",
    "republish": {},
    "rpms": [
     [
@@ -817,17 +817,17 @@
   },
   "plasma-lookandfeel-fedora": {
    "assets": {
-    "plasma-lookandfeel-fedora-6.8.4-4.mink.fc45.noarch.rpm": "plasma-lookandfeel-fedora-6.8.4-4.mink.fc45.noarch.243d7939.rpm"
+    "plasma-lookandfeel-fedora-6.8.4-5.mink.fc45.noarch.rpm": "plasma-lookandfeel-fedora-6.8.4-5.mink.fc45.noarch.fd0c6779.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "1987dfeeb93ed1b1c242cd23dfe6a614cdd6b7e36047f1234db02f200b3c9b38",
+   "fingerprint": "0124e8ce2eac86e30e98951b5836e329735fb516a5d5231916c4874be5392739",
    "helpers": 1,
    "links": {},
-   "n": 4,
+   "n": 5,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "8ca692613a234beae9f1a88479bef3e6d6f380997f5f298510e4080ec481c296",
+   "recipe": "77cd034fb92a513567fec14cf5d4da0ab4ea3ae93a42fb47ab555e15e8a6f86b",
    "republish": {},
    "rpms": [
     [
@@ -843,17 +843,17 @@
   },
   "playwright-cli": {
    "assets": {
-    "playwright-cli-0.1.26-5.mink.fc45.noarch.rpm": "playwright-cli-0.1.26-5.mink.fc45.noarch.43b36fb3.rpm"
+    "playwright-cli-0.1.26-6.mink.fc45.noarch.rpm": "playwright-cli-0.1.26-6.mink.fc45.noarch.7df92d88.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "6e0a2ea877c6c6894ea7992d1bb7fa7a3f51aacf56c4bec75c18e0caa447b276",
+   "fingerprint": "504f76a8fb9136fd34cb9938948d0f3c61cacfdb9bf4e90128cd1c57ae3f5aa5",
    "helpers": 1,
    "links": {},
-   "n": 5,
+   "n": 6,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "d51e02607bd30bd7516a32acee76815eab0b5e58900d72ffc53d25a9aadb0075",
+   "recipe": "8b0db6a3666b29480ebc43e44e3ffefb14bf969bb02c13ac459525ffd64d68dd",
    "republish": {},
    "rpms": [
     [
@@ -869,10 +869,10 @@
   },
   "pods": {
    "assets": {
-    "pods-3.3.0-5.mink.fc45.x86_64.rpm": "pods-3.3.0-5.mink.fc45.x86_64.50484988.rpm"
+    "pods-3.3.0-6.mink.fc45.x86_64.rpm": "pods-3.3.0-6.mink.fc45.x86_64.5d2bd871.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "5bc1c3a4bbd88078831b6db9e4a21ea7f848590760c25bd779acd6e756a872cc",
+   "fingerprint": "a087250ba3558a924e2312891f14557ad8438c393c845050a017379af14837a3",
    "helpers": 1,
    "links": {
     "glib2-devel": "2.90.2",
@@ -881,11 +881,11 @@
     "libadwaita-devel": "1.10.0",
     "vte291-gtk4-devel": "0.84.3"
    },
-   "n": 5,
+   "n": 6,
    "reasons": [
-    "library moved: vte291-gtk4-devel 0.84.1 \u2192 0.84.3"
+    "recipe changed"
    ],
-   "recipe": "b8e4995ca15c5a4b3f598938c46144d6df1fd34a9f651cc9e5c18242787271dd",
+   "recipe": "671589eab321e5c9f037385a66ff18073d0bab25463b3e7e79a99409bc14eda5",
    "republish": {},
    "rpms": [
     [
@@ -920,11 +920,11 @@
   },
   "qtengine": {
    "assets": {
-    "qtengine-0.2.4-6.mink.fc45.x86_64.rpm": "qtengine-0.2.4-6.mink.fc45.x86_64.846334a5.rpm",
-    "qtengine-qt5-0.2.4-6.mink.fc45.x86_64.rpm": "qtengine-qt5-0.2.4-6.mink.fc45.x86_64.8b9a4a28.rpm"
+    "qtengine-0.2.4-7.mink.fc45.x86_64.rpm": "qtengine-0.2.4-7.mink.fc45.x86_64.83f4c496.rpm",
+    "qtengine-qt5-0.2.4-7.mink.fc45.x86_64.rpm": "qtengine-qt5-0.2.4-7.mink.fc45.x86_64.a239943d.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "863821706589cfc863c8b2d86b7591e7351c3495d0ce255b49dc138dbd3c7b50",
+   "fingerprint": "8e1dcef7e5edd323943551cdd4bb7563e26fb0fd0f5ae3bbbbaf2fa49598b1e7",
    "helpers": 1,
    "links": {
     "kf5-kconfig-devel": "5.116.0",
@@ -941,11 +941,11 @@
     "qt6-qtbase-private-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 6,
+   "n": 7,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "e227459b48a2064f3c215ea43c3123f7b7d795c83895e7e60452a1efb58d55b7",
+   "recipe": "be0425a15f8f9d41854029b9a52ddc09fecee85bf37b03a4ed1883d87dcfc072",
    "republish": {},
    "rpms": [
     [
@@ -967,21 +967,21 @@
   },
   "resources": {
    "assets": {
-    "resources-1.10.2-4.mink.fc45.x86_64.rpm": "resources-1.10.2-4.mink.fc45.x86_64.2fea3a39.rpm"
+    "resources-1.10.2-5.mink.fc45.x86_64.rpm": "resources-1.10.2-5.mink.fc45.x86_64.5ea61404.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "e6d42641f25c3f42bf3f20eae589732747e5914e3bff573a4a10f29321b24e2a",
+   "fingerprint": "d6f9be0e3ef8e11eae50d35ebe0e3bcc809e150be9656fee108473f3ce7827bb",
    "helpers": 1,
    "links": {
     "glib2-devel": "2.90.2",
     "gtk4-devel": "4.24.2",
     "libadwaita-devel": "1.10.0"
    },
-   "n": 4,
+   "n": 5,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "fb4f71c3c30c8b1a019fa06fb393143c4b13e1a57f8510c29f831f0c536fa12d",
+   "recipe": "98386e1ea54c0ff81f3c579d20e7d096fcd9707fc4636e17564fafd8aa29fc78",
    "republish": {},
    "rpms": [
     [
@@ -1064,19 +1064,19 @@
   },
   "ssh-tpm-agent": {
    "assets": {
-    "ssh-tpm-agent-0.9.0-4.mink.fc45.x86_64.rpm": "ssh-tpm-agent-0.9.0-4.mink.fc45.x86_64.017f1ef8.rpm"
+    "ssh-tpm-agent-0.9.0-5.mink.fc45.x86_64.rpm": "ssh-tpm-agent-0.9.0-5.mink.fc45.x86_64.2e1304ad.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "df3b302dc68eb86272e038658888e96f668a004d783244acf5bc032ab73e3f9f",
+   "fingerprint": "c5a91e98ca149712329bcc8c87e2e60be9ac9a9425787c743506e5c69ec7af10",
    "helpers": 1,
    "links": {
     "openssl-devel": "4.0.4"
    },
-   "n": 4,
+   "n": 5,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "66f8db90023efa87becf90c87178a9a7dd0c8bf01595a935ffc8459f8d7dae53",
+   "recipe": "510aead897b3da5a6261faa05acb25e7a25130530cd1be721d9a50f563df78ab",
    "republish": {},
    "rpms": [
     [
@@ -1127,17 +1127,17 @@
   },
   "try": {
    "assets": {
-    "try-1.10.1-5.mink.fc45.noarch.rpm": "try-1.10.1-5.mink.fc45.noarch.7b8ce394.rpm"
+    "try-1.10.1-6.mink.fc45.noarch.rpm": "try-1.10.1-6.mink.fc45.noarch.950b0100.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "8462013616fa862511b77350af14fb609004a86c660a918da5e251ccd4272ccc",
+   "fingerprint": "f5c0d0afa4b2785da4759465518012c4f49820ba5895f38049d9440f538108ae",
    "helpers": 1,
    "links": {},
-   "n": 5,
+   "n": 6,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "1b5fc43d3dbc39e50e1bcd64ef8eddd56df03ee7b377ea05f74999b62481cc2a",
+   "recipe": "105fa6afe3a90f204256da2057dc19058bedcb5795d0714930f59b6041e3c0b0",
    "republish": {},
    "rpms": [
     [
@@ -1174,17 +1174,17 @@
   },
   "usage": {
    "assets": {
-    "usage-7.6.0-4.mink.fc45.x86_64.rpm": "usage-7.6.0-4.mink.fc45.x86_64.dbbb1438.rpm"
+    "usage-7.6.0-5.mink.fc45.x86_64.rpm": "usage-7.6.0-5.mink.fc45.x86_64.35ff8ffd.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "92dfc2ab64b152a3b81c287342ef33339c3a01f9154204e66858d48be3709ba9",
+   "fingerprint": "edf38a79ee87ae8716760f9a4fae8faab6150f67d21d38c7162c55039e8692d6",
    "helpers": 1,
    "links": {},
-   "n": 4,
+   "n": 5,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "0ca53a2ef7e005e1ff899e12853c9cecc4f591810613461f20ea91a1bf8861f6",
+   "recipe": "ba74527d7b01d277cb0e4e5408e273ec548aac024cb79431cb935258e7b787f1",
    "republish": {},
    "rpms": [
     [
@@ -1237,11 +1237,11 @@
   },
   "whisper-cpp": {
    "assets": {
-    "whisper-cpp-1.9.6-1.mink.fc45.x86_64.rpm": "whisper-cpp-1.9.6-1.mink.fc45.x86_64.5996a746.rpm",
-    "whisper-cpp-nvidia-1.9.6-1.mink.fc45.x86_64.rpm": "whisper-cpp-nvidia-1.9.6-1.mink.fc45.x86_64.549d7fad.rpm"
+    "whisper-cpp-1.9.6-2.mink.fc45.x86_64.rpm": "whisper-cpp-1.9.6-2.mink.fc45.x86_64.0a2e5a51.rpm",
+    "whisper-cpp-nvidia-1.9.6-2.mink.fc45.x86_64.rpm": "whisper-cpp-nvidia-1.9.6-2.mink.fc45.x86_64.d55ceb3e.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "dece1ed86bf5cbc98edbb926db419a1cea5be465f303edca083df6a58ac7687d",
+   "fingerprint": "798005e9296d1e5d5b673179ea61e45031caf3aa3c3dd1ecef09017af2a3fb63",
    "helpers": 1,
    "links": {
     "cccl-devel": "13.3.5.0.6",
@@ -1256,11 +1256,11 @@
     "spirv-headers-devel": "1.5.5",
     "vulkan-loader-devel": "1.4.363.0"
    },
-   "n": 1,
+   "n": 2,
    "reasons": [
-    "new package"
+    "recipe changed"
    ],
-   "recipe": "aa558ce9c068b45dc35121c421206771e247e553b1773b773ae79bfa369b2903",
+   "recipe": "ecc5308bb7913bbb0de8452738494123c3d394e7321cbabdbb49fafba73daab3",
    "republish": {},
    "rpms": [
     [
@@ -1358,19 +1358,19 @@
   },
   "zutils-rs": {
    "assets": {
-    "otter-0.0.9-3.mink.fc45.x86_64.rpm": "otter-0.0.9-3.mink.fc45.x86_64.f672c53b.rpm",
-    "zfetch-2.9.0-3.mink.fc45.x86_64.rpm": "zfetch-2.9.0-3.mink.fc45.x86_64.21c056ad.rpm",
-    "zrun-1.2.1-3.mink.fc45.x86_64.rpm": "zrun-1.2.1-3.mink.fc45.x86_64.82bcac9c.rpm"
+    "otter-0.0.9-4.mink.fc45.x86_64.rpm": "otter-0.0.9-4.mink.fc45.x86_64.ef7f793e.rpm",
+    "zfetch-2.9.0-4.mink.fc45.x86_64.rpm": "zfetch-2.9.0-4.mink.fc45.x86_64.e1ba6431.rpm",
+    "zrun-1.2.1-4.mink.fc45.x86_64.rpm": "zrun-1.2.1-4.mink.fc45.x86_64.cedb88e5.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "f6632c3ad6570fcadd5b5543dab53562049217cfb39248de93e7419a0b3ba299",
+   "fingerprint": "a4b046f9c8a6082f6a38aea9ea92a7eb1e8379f5002b25c808b7a5b6a27fd92c",
    "helpers": 1,
    "links": {},
-   "n": 3,
+   "n": 4,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "7ed6e4d88dde8d5546425a829bac12acd473a8a150f6c6e47188dea8ecd09b77",
+   "recipe": "c26bcd17b74dc562bd89309ed9c7b28a495cfcd0148204a1e0e21caa3a52fc08",
    "republish": {},
    "rpms": [
     [
