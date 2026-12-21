@@ -31,28 +31,28 @@
   },
   "brew-helpers": {
    "assets": {
-    "brew-helpers-7.0.21-5.mink.fc45.x86_64.rpm": "brew-helpers-7.0.21-5.mink.fc45.x86_64.5c4936b0.rpm"
+    "brew-helpers-7.0.22-1.mink.fc45.x86_64.rpm": "brew-helpers-7.0.22-1.mink.fc45.x86_64.8eab36db.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "ce3ae8372c06453cf742fe73960c21e461fa1797692a2d04fa970662b6a386c7",
+   "fingerprint": "95e1b1c426e65bf4711c34ae778dffc951664da3f8048fa23ee8701de77044ea",
    "helpers": 1,
    "links": {},
-   "n": 5,
+   "n": 1,
    "reasons": [
-    "recipe changed"
+    "new upstream version: brew-helpers 7.0.21 \u2192 7.0.22"
    ],
    "recipe": "510068ea0876d0db636aacdce373bc2c884d1a86a0d8d8000e91c7e5203560e4",
    "republish": {},
    "rpms": [
     [
      "brew-helpers",
-     "7.0.21",
+     "7.0.22",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "git:https://github.com/Homebrew/brew.git@013bf00d550d9645bbbb3bc62071157d5069ec9f"
+    "git:https://github.com/Homebrew/brew.git@32a8866f741cf6a8768c5ce368005f2c52a9b1f0"
    ]
   },
   "burrow": {
@@ -122,16 +122,16 @@
   },
   "den": {
    "assets": {
-    "den-1.7.0-5.20261221gite040407.mink.fc45.x86_64.rpm": "den-1.7.0-5.20261221gite040407.mink.fc45.x86_64.1b100a77.rpm"
+    "den-1.7.0-6.20261221gitc3fb2e9.mink.fc45.x86_64.rpm": "den-1.7.0-6.20261221gitc3fb2e9.mink.fc45.x86_64.b06ec49d.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "d50c2846252e37682443cea05ace66ae98b98ea77574f3c4a946e73ce0e0c1a5",
+   "fingerprint": "b039fbab5c9d3f0b644eebd30d63d9817c05d1dd74a5d1d2432f076ec282479e",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 5,
+   "n": 6,
    "reasons": [
     "pin moved"
    ],
@@ -142,11 +142,11 @@
      "den",
      "1.7.0",
      "x86_64",
-     "20261221gite040407"
+     "20261221gitc3fb2e9"
     ]
    ],
    "source": [
-    "anarchy:den=7ffa988ab9a51f7f1cf33b943510e0fb405164d9"
+    "anarchy:den=ea79b40bf793e92fa5eb1c396408abe8972861f3"
    ]
   },
   "disktree": {
@@ -330,40 +330,39 @@
   },
   "gui-cli": {
    "assets": {
-    "bazaar-0.10.0-6.fc45.x86_64.rpm": "bazaar-0.10.0-6.fc45.x86_64.ccbcfc38.rpm",
-    "brave-keyring-1.19-1.noarch.rpm": "brave-keyring-1.19-1.noarch.54bd4800.rpm",
-    "brave-origin-1.101.67-1.x86_64.rpm": "brave-origin-1.101.67-1.x86_64.cc99f5a5.rpm",
-    "cardwire-0-0.12.4-1.fc45.x86_64.rpm": "cardwire-0-0.12.4-1.fc45.x86_64.dd0b7251.rpm",
-    "code-1.151.1-1797643298.el8.x86_64.rpm": "code-1.151.1-1797643298.el8.x86_64.1ef81f11.rpm",
-    "ghostty-1.4.0-2.fc45.x86_64.rpm": "ghostty-1.4.0-2.fc45.x86_64.6eb5e905.rpm",
-    "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.d903f821.rpm",
-    "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.rpm": "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.84d9c184.rpm",
-    "morewaita-icon-theme-49-1.fc44.x86_64.rpm": "morewaita-icon-theme-49-1.fc44.x86_64.a07ab24c.rpm",
-    "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.ea0397a6.rpm",
-    "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "noctalia-greeter-0-1.7.3-1.fc45.x86_64.4e491651.rpm",
-    "protonplus-0-0.6.10-1.fc45.x86_64.rpm": "protonplus-0-0.6.10-1.fc45.x86_64.d69253a0.rpm",
-    "scx-scheds-0-1.1.5-1.fc45.x86_64.rpm": "scx-scheds-0-1.1.5-1.fc45.x86_64.1550f170.rpm",
-    "scx-tools-0-1.2.0-1.fc45.x86_64.rpm": "scx-tools-0-1.2.0-1.fc45.x86_64.bf4f86e8.rpm",
-    "starship-0-1.28.1-1.fc45.x86_64.rpm": "starship-0-1.28.1-1.fc45.x86_64.556dc6fa.rpm",
-    "topgrade-18.0.0-latest.fc45.x86_64.rpm": "topgrade-18.0.0-latest.fc45.x86_64.f413b467.rpm",
-    "yazi-0-26.9.1-1.fc45.x86_64.rpm": "yazi-0-26.9.1-1.fc45.x86_64.2134ec89.rpm",
-    "zen-browser-0-1.27.1-1.fc45.x86_64.rpm": "zen-browser-0-1.27.1-1.fc45.x86_64.1766d8c7.rpm"
+    "bazaar-0.10.0-6.fc45.x86_64.rpm": "bazaar-0.10.0-6.fc45.x86_64.6ea6c693.rpm",
+    "brave-keyring-1.19-1.noarch.rpm": "brave-keyring-1.19-1.noarch.227e2631.rpm",
+    "brave-origin-1.101.67-1.x86_64.rpm": "brave-origin-1.101.67-1.x86_64.4052a074.rpm",
+    "cardwire-0-0.12.5-1.fc45.x86_64.rpm": "cardwire-0-0.12.5-1.fc45.x86_64.4ca87c51.rpm",
+    "code-1.151.1-1797643298.el8.x86_64.rpm": "code-1.151.1-1797643298.el8.x86_64.532c8b03.rpm",
+    "ghostty-1.4.0-2.fc45.x86_64.rpm": "ghostty-1.4.0-2.fc45.x86_64.292c8fbf.rpm",
+    "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.1f220848.rpm",
+    "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.rpm": "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.300190c6.rpm",
+    "morewaita-icon-theme-49-1.fc44.x86_64.rpm": "morewaita-icon-theme-49-1.fc44.x86_64.2b0c4d2d.rpm",
+    "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.6b597d82.rpm",
+    "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "noctalia-greeter-0-1.7.3-1.fc45.x86_64.03a3ed50.rpm",
+    "protonplus-0-0.6.10-1.fc45.x86_64.rpm": "protonplus-0-0.6.10-1.fc45.x86_64.bdfd385e.rpm",
+    "scx-scheds-0-1.1.5-1.fc45.x86_64.rpm": "scx-scheds-0-1.1.5-1.fc45.x86_64.462664c6.rpm",
+    "scx-tools-0-1.2.0-1.fc45.x86_64.rpm": "scx-tools-0-1.2.0-1.fc45.x86_64.0de5cfe3.rpm",
+    "starship-0-1.28.1-1.fc45.x86_64.rpm": "starship-0-1.28.1-1.fc45.x86_64.6ef05aad.rpm",
+    "topgrade-18.0.0-latest.fc45.x86_64.rpm": "topgrade-18.0.0-latest.fc45.x86_64.804f632c.rpm",
+    "yazi-0-26.9.1-1.fc45.x86_64.rpm": "yazi-0-26.9.1-1.fc45.x86_64.3d10beec.rpm",
+    "zen-browser-0-1.27.1-1.fc45.x86_64.rpm": "zen-browser-0-1.27.1-1.fc45.x86_64.7c3daba8.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "c3ed4076b71f700eede2e1652556769ee6243299fde22f179a41e6ef58a1cec1",
+   "fingerprint": "65a185dc69d0269b2e05df883e2fcf2199e0d66df60db75529da172ad74bd068",
    "helpers": 1,
    "links": {},
    "n": 0,
    "reasons": [
-    "new upstream version: cardwire-0-0.12.4-1.fc45.x86_64.rpm",
-    "recipe changed"
+    "new upstream version: cardwire-0-0.12.5-1.fc45.x86_64.rpm"
    ],
    "recipe": "4f5f37942650dd2949cea2fd45aa4b950ab88b9c17558219c5b41c0864d2f8a1",
    "republish": {
     "bazaar-0.10.0-6.fc45.x86_64.rpm": "b9e2494ce70b2a9e577918cf59b200770940c0b26ddf78c6970a4381dd7d4f65",
     "brave-keyring-1.19-1.noarch.rpm": "f416dcf7f3c0c6c26c2c3c915e733ba2a93ae0cf21686b1bfc18fcae8907256b",
     "brave-origin-1.101.67-1.x86_64.rpm": "d01685b7eed4cf8a75553109bb0fc9fd69f39d5216a544b385229f4b80b8c3cf",
-    "cardwire-0-0.12.4-1.fc45.x86_64.rpm": "b640605a5119f12fe7a310538d1709e8ebbe8b0f95cc0409bf72b14a32772468",
+    "cardwire-0-0.12.5-1.fc45.x86_64.rpm": "245c9d3837f8e9d95769278eecce04345245a69a5c24a2b3adca3c0904bc0db0",
     "code-1.151.1-1797643298.el8.x86_64.rpm": "0337178c493f81f19c1ceef210f48143367d5f81a1734f1cda08b866b03c2de8",
     "ghostty-1.4.0-2.fc45.x86_64.rpm": "f1a9667939c7aa0ed15bb109e7ad227be0ec4c6367312396e6c17ed3946810ef",
     "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "644602148a63ba92b5dd96bb2dabd370f1c1bf1478c4838a90f3ae21d5f5d63e",
