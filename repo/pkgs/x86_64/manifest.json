@@ -264,21 +264,21 @@
   },
   "gnome-shell-extensions": {
    "assets": {
-    "gnome-shell-extension-accent-directories-18-6.mink.fc45.noarch.rpm": "gnome-shell-extension-accent-directories-18-6.mink.fc45.noarch.146f2184.rpm",
-    "gnome-shell-extension-auto-accent-colour-21-6.mink.fc45.noarch.rpm": "gnome-shell-extension-auto-accent-colour-21-6.mink.fc45.noarch.e7801959.rpm",
-    "gnome-shell-extension-clipboard-indicator-74-6.mink.fc45.noarch.rpm": "gnome-shell-extension-clipboard-indicator-74-6.mink.fc45.noarch.4c00a36c.rpm",
-    "gnome-shell-extension-coverflow-alt-tab-92-6.mink.fc45.noarch.rpm": "gnome-shell-extension-coverflow-alt-tab-92-6.mink.fc45.noarch.74c3a2b8.rpm",
-    "gnome-shell-extension-mosaic-22-6.mink.fc45.noarch.rpm": "gnome-shell-extension-mosaic-22-6.mink.fc45.noarch.918a48ee.rpm",
-    "gnome-shell-extension-tiling-shell-78-6.mink.fc45.noarch.rpm": "gnome-shell-extension-tiling-shell-78-6.mink.fc45.noarch.e8c37a3c.rpm",
-    "gnome-shell-extension-vertical-workspaces-125-6.mink.fc45.noarch.rpm": "gnome-shell-extension-vertical-workspaces-125-6.mink.fc45.noarch.2bc671ae.rpm"
+    "gnome-shell-extension-accent-directories-18-7.mink.fc45.noarch.rpm": "gnome-shell-extension-accent-directories-18-7.mink.fc45.noarch.cbc5422e.rpm",
+    "gnome-shell-extension-auto-accent-colour-21-7.mink.fc45.noarch.rpm": "gnome-shell-extension-auto-accent-colour-21-7.mink.fc45.noarch.33121578.rpm",
+    "gnome-shell-extension-clipboard-indicator-74-7.mink.fc45.noarch.rpm": "gnome-shell-extension-clipboard-indicator-74-7.mink.fc45.noarch.84ec2a68.rpm",
+    "gnome-shell-extension-coverflow-alt-tab-93-7.mink.fc45.noarch.rpm": "gnome-shell-extension-coverflow-alt-tab-93-7.mink.fc45.noarch.da3d19fa.rpm",
+    "gnome-shell-extension-mosaic-22-7.mink.fc45.noarch.rpm": "gnome-shell-extension-mosaic-22-7.mink.fc45.noarch.6dc3ea32.rpm",
+    "gnome-shell-extension-tiling-shell-78-7.mink.fc45.noarch.rpm": "gnome-shell-extension-tiling-shell-78-7.mink.fc45.noarch.3bde442d.rpm",
+    "gnome-shell-extension-vertical-workspaces-125-7.mink.fc45.noarch.rpm": "gnome-shell-extension-vertical-workspaces-125-7.mink.fc45.noarch.ab271292.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "8146eddecdc5f1cf540c2248253b69a0242345a7de5aa469eca56dc6d28c7b86",
+   "fingerprint": "ad0550a744bcbea0123c543b5a44d25fa13e636a8ea133bec7c0d64d93b8acf9",
    "helpers": 1,
    "links": {},
-   "n": 6,
+   "n": 7,
    "reasons": [
-    "recipe changed"
+    "new upstream version: gnome-shell-extension-coverflow-alt-tab 92 \u2192 93"
    ],
    "recipe": "460a2c02fd6cf8c09a25202e21615bfc40276b1271a7789d866538dc2837200e",
    "republish": {},
@@ -303,7 +303,7 @@
     ],
     [
      "gnome-shell-extension-coverflow-alt-tab",
-     "92",
+     "93",
      "noarch",
      ""
     ],
@@ -330,32 +330,32 @@
   },
   "gui-cli": {
    "assets": {
-    "bazaar-0.10.0-6.fc45.x86_64.rpm": "bazaar-0.10.0-6.fc45.x86_64.6ea6c693.rpm",
-    "brave-keyring-1.19-1.noarch.rpm": "brave-keyring-1.19-1.noarch.227e2631.rpm",
-    "brave-origin-1.101.67-1.x86_64.rpm": "brave-origin-1.101.67-1.x86_64.4052a074.rpm",
-    "cardwire-0-0.12.5-1.fc45.x86_64.rpm": "cardwire-0-0.12.5-1.fc45.x86_64.4ca87c51.rpm",
-    "code-1.151.1-1797643298.el8.x86_64.rpm": "code-1.151.1-1797643298.el8.x86_64.532c8b03.rpm",
-    "ghostty-1.4.0-2.fc45.x86_64.rpm": "ghostty-1.4.0-2.fc45.x86_64.292c8fbf.rpm",
-    "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.1f220848.rpm",
-    "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.rpm": "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.300190c6.rpm",
-    "morewaita-icon-theme-49-1.fc44.x86_64.rpm": "morewaita-icon-theme-49-1.fc44.x86_64.2b0c4d2d.rpm",
-    "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.6b597d82.rpm",
-    "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "noctalia-greeter-0-1.7.3-1.fc45.x86_64.03a3ed50.rpm",
-    "protonplus-0-0.6.10-1.fc45.x86_64.rpm": "protonplus-0-0.6.10-1.fc45.x86_64.bdfd385e.rpm",
-    "scx-scheds-0-1.1.5-1.fc45.x86_64.rpm": "scx-scheds-0-1.1.5-1.fc45.x86_64.462664c6.rpm",
-    "scx-tools-0-1.2.0-1.fc45.x86_64.rpm": "scx-tools-0-1.2.0-1.fc45.x86_64.0de5cfe3.rpm",
-    "starship-0-1.28.1-1.fc45.x86_64.rpm": "starship-0-1.28.1-1.fc45.x86_64.6ef05aad.rpm",
-    "topgrade-18.0.0-latest.fc45.x86_64.rpm": "topgrade-18.0.0-latest.fc45.x86_64.804f632c.rpm",
-    "yazi-0-26.9.1-1.fc45.x86_64.rpm": "yazi-0-26.9.1-1.fc45.x86_64.3d10beec.rpm",
-    "zen-browser-0-1.27.1-1.fc45.x86_64.rpm": "zen-browser-0-1.27.1-1.fc45.x86_64.7c3daba8.rpm"
+    "bazaar-0.10.0-6.fc45.x86_64.rpm": "bazaar-0.10.0-6.fc45.x86_64.9f4ac9f9.rpm",
+    "brave-keyring-1.19-1.noarch.rpm": "brave-keyring-1.19-1.noarch.5e23b0a3.rpm",
+    "brave-origin-1.101.67-1.x86_64.rpm": "brave-origin-1.101.67-1.x86_64.1d29d23a.rpm",
+    "cardwire-0-0.12.5-1.fc45.x86_64.rpm": "cardwire-0-0.12.5-1.fc45.x86_64.f74169af.rpm",
+    "code-1.151.1-1797643298.el8.x86_64.rpm": "code-1.151.1-1797643298.el8.x86_64.b44ecc62.rpm",
+    "ghostty-1.4.0-2.fc45.x86_64.rpm": "ghostty-1.4.0-2.fc45.x86_64.c6dc629b.rpm",
+    "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.c2b03275.rpm",
+    "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.rpm": "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.ccf100f3.rpm",
+    "morewaita-icon-theme-49-1.fc44.x86_64.rpm": "morewaita-icon-theme-49-1.fc44.x86_64.03c940e3.rpm",
+    "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.5b37b314.rpm",
+    "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "noctalia-greeter-0-1.7.3-1.fc45.x86_64.668b151b.rpm",
+    "protonplus-0-0.6.10-1.fc45.x86_64.rpm": "protonplus-0-0.6.10-1.fc45.x86_64.dffcab70.rpm",
+    "scx-scheds-0-1.1.5-1.fc45.x86_64.rpm": "scx-scheds-0-1.1.5-1.fc45.x86_64.76a493d2.rpm",
+    "scx-tools-0-1.2.0-1.fc45.x86_64.rpm": "scx-tools-0-1.2.0-1.fc45.x86_64.701fdbb7.rpm",
+    "starship-0-1.28.1-1.fc45.x86_64.rpm": "starship-0-1.28.1-1.fc45.x86_64.7ca0a131.rpm",
+    "topgrade-18.0.0-latest.fc45.x86_64.rpm": "topgrade-18.0.0-latest.fc45.x86_64.1264c5c9.rpm",
+    "yazi-0-26.9.1-1.fc45.x86_64.rpm": "yazi-0-26.9.1-1.fc45.x86_64.1b867d21.rpm",
+    "zen-browser-0-1.27.1-1.fc45.x86_64.rpm": "zen-browser-0-1.27.1-1.fc45.x86_64.4a10bf49.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "65a185dc69d0269b2e05df883e2fcf2199e0d66df60db75529da172ad74bd068",
+   "fingerprint": "4e12a281ff2ade739868f3254a944deee8e079d8a3e8c6d443bbe6d19d272277",
    "helpers": 1,
    "links": {},
    "n": 0,
    "reasons": [
-    "new upstream version: cardwire-0-0.12.5-1.fc45.x86_64.rpm"
+    "upstream bytes changed: starship-0-1.28.1-1.fc45.x86_64.rpm"
    ],
    "recipe": "4f5f37942650dd2949cea2fd45aa4b950ab88b9c17558219c5b41c0864d2f8a1",
    "republish": {
@@ -373,7 +373,7 @@
     "protonplus-0-0.6.10-1.fc45.x86_64.rpm": "a05b07aad72fc66096ccfe12a988f5a94df874c5ccf4435bf33d205f40785981",
     "scx-scheds-0-1.1.5-1.fc45.x86_64.rpm": "62a81ff6ea85fe42e559bdfb1605b0e992fb32bc69f035721c142f63d08f5ffd",
     "scx-tools-0-1.2.0-1.fc45.x86_64.rpm": "7d0a35b703b57927fdee8f55837f22040e5465a8b7770fb11d4802d03f0e6953",
-    "starship-0-1.28.1-1.fc45.x86_64.rpm": "b5cae64e017bf8606b4bccc15d3f21f726966006c9b1777c62f35b70dc47f233",
+    "starship-0-1.28.1-1.fc45.x86_64.rpm": "2c1c6490ef2d67791aff0f7cf8eb12fc735534fd5d24f9da628f14ff2b54795b",
     "topgrade-18.0.0-latest.fc45.x86_64.rpm": "4b2f6c8993a3af3f61dfdd7c6efffc4e0dc20704857c5e458bc4487e508ea332",
     "yazi-0-26.9.1-1.fc45.x86_64.rpm": "87d4de845adb4242955e3d516cf8a630e5a28a8d1e05b5033552e3279aac3f5b",
     "zen-browser-0-1.27.1-1.fc45.x86_64.rpm": "86b0d60751765a83b6a4379b2f323e263f7df675e4a05147cfff24f84a7ff148"
@@ -1370,35 +1370,35 @@
   },
   "wm-hyprland": {
    "assets": {
-    "aquamarine-0.16.0-1.fc45.x86_64.rpm": "aquamarine-0.16.0-1.fc45.x86_64.ca09c662.rpm",
-    "gpu-screen-recorder-6.2.3-1.fc45.x86_64.rpm": "gpu-screen-recorder-6.2.3-1.fc45.x86_64.2720a4fe.rpm",
-    "hyprcursor-0.1.14-1.fc45.x86_64.rpm": "hyprcursor-0.1.14-1.fc45.x86_64.7d9ef233.rpm",
-    "hyprgraphics-0.8.0-1.fc45.x86_64.rpm": "hyprgraphics-0.8.0-1.fc45.x86_64.4db4b19d.rpm",
-    "hyprland-0.57.2-3.fc45.x86_64.rpm": "hyprland-0.57.2-3.fc45.x86_64.c7f80b0d.rpm",
-    "hyprland-guiutils-0.2.2-4.fc45.x86_64.rpm": "hyprland-guiutils-0.2.2-4.fc45.x86_64.76e31b9b.rpm",
-    "hyprlang-0.6.8-4.fc45.x86_64.rpm": "hyprlang-0.6.8-4.fc45.x86_64.e2977ee2.rpm",
-    "hyprpicker-0.4.8-1.fc45.x86_64.rpm": "hyprpicker-0.4.8-1.fc45.x86_64.62ad55c5.rpm",
-    "hyprsunset-0.4.0-2.fc45.x86_64.rpm": "hyprsunset-0.4.0-2.fc45.x86_64.e41349b8.rpm",
-    "hyprtoolkit-0.8.0-1.fc45.x86_64.rpm": "hyprtoolkit-0.8.0-1.fc45.x86_64.e64816e0.rpm",
-    "hyprutils-0.14.5-1.fc45.x86_64.rpm": "hyprutils-0.14.5-1.fc45.x86_64.b834c2c6.rpm",
-    "hyprwire-0.3.1-3.fc45.x86_64.rpm": "hyprwire-0.3.1-3.fc45.x86_64.8a35a0d9.rpm",
-    "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.058e1cb0.rpm",
-    "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.rpm": "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.e2d2f5f5.rpm",
-    "uwsm-0-0.27.3-1.fc45.noarch.rpm": "uwsm-0-0.27.3-1.fc45.noarch.477cd046.rpm",
-    "xdg-desktop-portal-hyprland-1.5.0-3.fc45.x86_64.rpm": "xdg-desktop-portal-hyprland-1.5.0-3.fc45.x86_64.af1d0344.rpm"
+    "aquamarine-0.16.0-1.fc45.x86_64.rpm": "aquamarine-0.16.0-1.fc45.x86_64.83ab239e.rpm",
+    "gpu-screen-recorder-6.2.4-1.fc45.x86_64.rpm": "gpu-screen-recorder-6.2.4-1.fc45.x86_64.19f44cf1.rpm",
+    "hyprcursor-0.1.14-1.fc45.x86_64.rpm": "hyprcursor-0.1.14-1.fc45.x86_64.ff9b6b77.rpm",
+    "hyprgraphics-0.8.0-1.fc45.x86_64.rpm": "hyprgraphics-0.8.0-1.fc45.x86_64.5cd8b739.rpm",
+    "hyprland-0.57.2-3.fc45.x86_64.rpm": "hyprland-0.57.2-3.fc45.x86_64.7aef1f8f.rpm",
+    "hyprland-guiutils-0.2.2-4.fc45.x86_64.rpm": "hyprland-guiutils-0.2.2-4.fc45.x86_64.f3c27608.rpm",
+    "hyprlang-0.6.8-4.fc45.x86_64.rpm": "hyprlang-0.6.8-4.fc45.x86_64.b77d9b20.rpm",
+    "hyprpicker-0.4.8-1.fc45.x86_64.rpm": "hyprpicker-0.4.8-1.fc45.x86_64.98f7a696.rpm",
+    "hyprsunset-0.4.0-2.fc45.x86_64.rpm": "hyprsunset-0.4.0-2.fc45.x86_64.200c32b0.rpm",
+    "hyprtoolkit-0.8.0-1.fc45.x86_64.rpm": "hyprtoolkit-0.8.0-1.fc45.x86_64.8d64eb87.rpm",
+    "hyprutils-0.14.5-1.fc45.x86_64.rpm": "hyprutils-0.14.5-1.fc45.x86_64.7975d57b.rpm",
+    "hyprwire-0.3.1-3.fc45.x86_64.rpm": "hyprwire-0.3.1-3.fc45.x86_64.22c14ec7.rpm",
+    "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.504aed18.rpm",
+    "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.rpm": "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.b48c6c7b.rpm",
+    "uwsm-0-0.27.3-1.fc45.noarch.rpm": "uwsm-0-0.27.3-1.fc45.noarch.348522b1.rpm",
+    "xdg-desktop-portal-hyprland-1.5.0-3.fc45.x86_64.rpm": "xdg-desktop-portal-hyprland-1.5.0-3.fc45.x86_64.f5b1d159.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "6195ba7c10493cb773c855345b9fa32d6cd882d9be1314bca006ab0825e3a9c9",
+   "fingerprint": "beeb4b078104e141f1b4777414bd0327d7c4d78d3786c04cd35aec1eb773cde4",
    "helpers": 1,
    "links": {},
    "n": 0,
    "reasons": [
-    "recipe changed"
+    "new upstream version: gpu-screen-recorder-6.2.4-1.fc45.x86_64.rpm"
    ],
    "recipe": "861e06f2f7cc26a6aed54645bfe57433d6b6ccbf9e9a32dad74d96e6f55bd2fd",
    "republish": {
     "aquamarine-0.16.0-1.fc45.x86_64.rpm": "ec35b2368d7579a2f471f8a89d4a0db672bb2ad22c8602044f63f4fb219eeacb",
-    "gpu-screen-recorder-6.2.3-1.fc45.x86_64.rpm": "ef37f488b42a851bede336367dfaa1a8867843b6cf58b41987551fff345ce793",
+    "gpu-screen-recorder-6.2.4-1.fc45.x86_64.rpm": "77e222a07e6b8da34bc640da26a890971c9153789069877c42655d4c069cb646",
     "hyprcursor-0.1.14-1.fc45.x86_64.rpm": "320503b5177f80aa22e407d385ef91799891771c36b1700fa2eb1f50b4320464",
     "hyprgraphics-0.8.0-1.fc45.x86_64.rpm": "b7ec4a83af9629ffec3eade2fc4ccd8adfb33df48e5e811c7802527eafca1244",
     "hyprland-0.57.2-3.fc45.x86_64.rpm": "d175c10b88d1280e0e39782190211f3ccd85136beb142646ebae5d3ddc0b57f9",
@@ -1447,17 +1447,17 @@
   },
   "zutils-rs": {
    "assets": {
-    "otter-0.0.9-8.mink.fc45.x86_64.rpm": "otter-0.0.9-8.mink.fc45.x86_64.d0fa3017.rpm",
-    "zfetch-3.0.1-8.mink.fc45.x86_64.rpm": "zfetch-3.0.1-8.mink.fc45.x86_64.9b2e3221.rpm",
-    "zrun-1.2.1-8.mink.fc45.x86_64.rpm": "zrun-1.2.1-8.mink.fc45.x86_64.552f20a3.rpm"
+    "otter-0.1.0-9.mink.fc45.x86_64.rpm": "otter-0.1.0-9.mink.fc45.x86_64.a7e24dd0.rpm",
+    "zfetch-3.0.1-9.mink.fc45.x86_64.rpm": "zfetch-3.0.1-9.mink.fc45.x86_64.d236eda8.rpm",
+    "zrun-1.2.1-9.mink.fc45.x86_64.rpm": "zrun-1.2.1-9.mink.fc45.x86_64.b68183b7.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "1ff46f6aafc853b20f70f928ede788e270422f2c3a7218be1724a11803cdfefe",
+   "fingerprint": "3f71621ec954a34c676cfa040b09f1c7fb604aa31d17a8137881ee13df42fd57",
    "helpers": 1,
    "links": {},
-   "n": 8,
+   "n": 9,
    "reasons": [
-    "new upstream version: zfetch 3.0.0 \u2192 3.0.1"
+    "new upstream version: otter 0.0.9 \u2192 0.1.0"
    ],
    "recipe": "c26bcd17b74dc562bd89309ed9c7b28a495cfcd0148204a1e0e21caa3a52fc08",
    "republish": {},
@@ -1476,7 +1476,7 @@
     ],
     [
      "otter",
-     "0.0.9",
+     "0.1.0",
      "x86_64",
      ""
     ]
@@ -1484,7 +1484,7 @@
    "source": [
     "tarball:https://github.com/zodium-project/zrun-rs/archive/refs/heads/stable.tar.gz@sha256:a82d4f30b33148c097231234b202a125c05af87a7d60e66e1d6775520b603ee3",
     "tarball:https://github.com/zodium-project/zfetch-rs/archive/refs/heads/stable.tar.gz@sha256:3c2d86369239446c45099b99b0266e3b5ce29d5069dc2790dce771da49948681",
-    "git:https://github.com/ferret-linux/otter.git@721c5cb20fb6f7d679b288fe53af672e63498ea0"
+    "git:https://github.com/ferret-linux/otter.git@3d7d64d405cf6dacd1d8c2f9e226dcecc48eb93c"
    ]
   }
  },
