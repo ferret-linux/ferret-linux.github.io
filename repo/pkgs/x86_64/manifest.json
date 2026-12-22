@@ -631,30 +631,30 @@
   },
   "mise": {
    "assets": {
-    "mise-2026.12.14-1.mink.fc45.x86_64.rpm": "mise-2026.12.14-1.mink.fc45.x86_64.49c49086.rpm"
+    "mise-2026.12.15-1.mink.fc45.x86_64.rpm": "mise-2026.12.15-1.mink.fc45.x86_64.e6a0bb4b.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "7ce2f74261c2824ac46d44c47229eeacf9e52f4bc0d861bf5328b0acf44d9d16",
+   "fingerprint": "4b491bfdb218134b11a20a611c944738206e0e31cb7ffef7215e46b7c81e146a",
    "helpers": 1,
    "links": {
     "openssl-devel": "4.0.4"
    },
    "n": 1,
    "reasons": [
-    "new upstream version: mise 2026.12.13 \u2192 2026.12.14"
+    "new upstream version: mise 2026.12.14 \u2192 2026.12.15"
    ],
    "recipe": "6bea06b6d8787ed5d86cca0e9da7508162cf0be6797a42c887f58a3deacdba61",
    "republish": {},
    "rpms": [
     [
      "mise",
-     "2026.12.14",
+     "2026.12.15",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "srpm:mise-2026.12.14-1.fc45.src.rpm@sha256:102cb31a2a7da855d9cb32c52d1c9d49bfc1b8d1883305a13c13431a7be7f5b8"
+    "srpm:mise-2026.12.15-1.fc45.src.rpm@sha256:bb75c87135d13fae0cf1c07b141396d1a9e861e093be39a3a1f5cbfa7595f2c3"
    ]
   },
   "nerdctl": {
