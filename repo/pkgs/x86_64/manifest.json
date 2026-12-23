@@ -122,16 +122,16 @@
   },
   "den": {
    "assets": {
-    "den-1.7.0-6.20261221gitc3fb2e9.mink.fc45.x86_64.rpm": "den-1.7.0-6.20261221gitc3fb2e9.mink.fc45.x86_64.b06ec49d.rpm"
+    "den-1.7.0-9.20261222git1ae4590.mink.fc45.x86_64.rpm": "den-1.7.0-9.20261222git1ae4590.mink.fc45.x86_64.ab9013e6.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "b039fbab5c9d3f0b644eebd30d63d9817c05d1dd74a5d1d2432f076ec282479e",
+   "fingerprint": "b92a8eba479495cbe4a70190ad310d1342a2911b9bd9163aea7b87840b2843bf",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 6,
+   "n": 9,
    "reasons": [
     "pin moved"
    ],
@@ -142,11 +142,11 @@
      "den",
      "1.7.0",
      "x86_64",
-     "20261221gitc3fb2e9"
+     "20261222git1ae4590"
     ]
    ],
    "source": [
-    "anarchy:den=ea79b40bf793e92fa5eb1c396408abe8972861f3"
+    "anarchy:den=96aff515c76a8c8764e4a0e6e05317a0cf94ff6c"
    ]
   },
   "disktree": {
@@ -330,37 +330,34 @@
   },
   "gui-cli": {
    "assets": {
-    "bazaar-0.10.0-6.fc45.x86_64.rpm": "bazaar-0.10.0-6.fc45.x86_64.996d5f9a.rpm",
-    "brave-keyring-1.19-1.noarch.rpm": "brave-keyring-1.19-1.noarch.127fb5f3.rpm",
-    "brave-origin-1.101.68-1.x86_64.rpm": "brave-origin-1.101.68-1.x86_64.0f467c90.rpm",
-    "cardwire-0-0.12.5-1.fc45.x86_64.rpm": "cardwire-0-0.12.5-1.fc45.x86_64.6606639e.rpm",
-    "code-1.151.1-1797643298.el8.x86_64.rpm": "code-1.151.1-1797643298.el8.x86_64.c8406e01.rpm",
-    "ghostty-1.4.0-2.fc45.x86_64.rpm": "ghostty-1.4.0-2.fc45.x86_64.ae0dcc18.rpm",
-    "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.7d25d1e5.rpm",
-    "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.rpm": "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.2e70ab43.rpm",
-    "luciole-0-1.3.0-1.fc45.x86_64.rpm": "luciole-0-1.3.0-1.fc45.x86_64.839731cf.rpm",
-    "morewaita-icon-theme-49-1.fc44.x86_64.rpm": "morewaita-icon-theme-49-1.fc44.x86_64.53df1172.rpm",
-    "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.a4d38a4e.rpm",
-    "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "noctalia-greeter-0-1.7.3-1.fc45.x86_64.66449281.rpm",
-    "protonplus-0-0.6.10-1.fc45.x86_64.rpm": "protonplus-0-0.6.10-1.fc45.x86_64.e4a8dade.rpm",
-    "scx-scheds-0-1.1.5-1.fc45.x86_64.rpm": "scx-scheds-0-1.1.5-1.fc45.x86_64.49339331.rpm",
-    "scx-tools-0-1.2.0-1.fc45.x86_64.rpm": "scx-tools-0-1.2.0-1.fc45.x86_64.b268269c.rpm",
-    "starship-0-1.28.1-1.fc45.x86_64.rpm": "starship-0-1.28.1-1.fc45.x86_64.c1d19009.rpm",
-    "topgrade-18.0.0-latest.fc45.x86_64.rpm": "topgrade-18.0.0-latest.fc45.x86_64.b7797d42.rpm",
-    "yazi-0-26.9.1-1.fc45.x86_64.rpm": "yazi-0-26.9.1-1.fc45.x86_64.7d620366.rpm",
-    "zen-browser-0-1.27.1-1.fc45.x86_64.rpm": "zen-browser-0-1.27.1-1.fc45.x86_64.ddd91c08.rpm"
+    "bazaar-0.10.0-6.fc45.x86_64.rpm": "bazaar-0.10.0-6.fc45.x86_64.c7e93337.rpm",
+    "brave-keyring-1.19-1.noarch.rpm": "brave-keyring-1.19-1.noarch.eda47668.rpm",
+    "brave-origin-1.101.68-1.x86_64.rpm": "brave-origin-1.101.68-1.x86_64.184cd70c.rpm",
+    "cardwire-0-0.12.5-1.fc45.x86_64.rpm": "cardwire-0-0.12.5-1.fc45.x86_64.65f5427e.rpm",
+    "code-1.151.1-1797643298.el8.x86_64.rpm": "code-1.151.1-1797643298.el8.x86_64.0aee65e5.rpm",
+    "ghostty-1.4.0-2.fc45.x86_64.rpm": "ghostty-1.4.0-2.fc45.x86_64.31926daa.rpm",
+    "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.67559afb.rpm",
+    "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.rpm": "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.4bc6baf3.rpm",
+    "luciole-0-1.3.0-1.fc45.x86_64.rpm": "luciole-0-1.3.0-1.fc45.x86_64.3c8b69a0.rpm",
+    "morewaita-icon-theme-49-1.fc44.x86_64.rpm": "morewaita-icon-theme-49-1.fc44.x86_64.923f79c4.rpm",
+    "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.b70aaabd.rpm",
+    "protonplus-0-0.6.10-1.fc45.x86_64.rpm": "protonplus-0-0.6.10-1.fc45.x86_64.28591dd3.rpm",
+    "scx-scheds-0-1.1.5-1.fc45.x86_64.rpm": "scx-scheds-0-1.1.5-1.fc45.x86_64.2b4da4d7.rpm",
+    "scx-tools-0-1.2.0-1.fc45.x86_64.rpm": "scx-tools-0-1.2.0-1.fc45.x86_64.5b9dcfd4.rpm",
+    "starship-0-1.28.1-1.fc45.x86_64.rpm": "starship-0-1.28.1-1.fc45.x86_64.e4e79215.rpm",
+    "topgrade-18.0.0-latest.fc45.x86_64.rpm": "topgrade-18.0.0-latest.fc45.x86_64.18e54d31.rpm",
+    "yazi-0-26.9.1-1.fc45.x86_64.rpm": "yazi-0-26.9.1-1.fc45.x86_64.dd498b0f.rpm",
+    "zen-browser-0-1.27.1-1.fc45.x86_64.rpm": "zen-browser-0-1.27.1-1.fc45.x86_64.0fb5f9ee.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "bcc463a51252d9c061ebc37b00f455210f69efb2b4d5d4a1d9e746699d76b693",
+   "fingerprint": "72da9e722af98de3cd70517ef8673c1e24efa52d31b87d4a7b722f437cb3943d",
    "helpers": 1,
    "links": {},
    "n": 0,
    "reasons": [
-    "new upstream version: brave-origin-1.101.68-1.x86_64.rpm",
-    "new upstream version: luciole-0-1.3.0-1.fc45.x86_64.rpm",
     "recipe changed"
    ],
-   "recipe": "76b411c4cd664e913d800343d30ea391006ebab84d45f0cdcddc2d0039b4f499",
+   "recipe": "7a845d1d73c76aa9b1e12a4aedeb932853171c81d1718136a4351ae6c8c88bfd",
    "republish": {
     "bazaar-0.10.0-6.fc45.x86_64.rpm": "b9e2494ce70b2a9e577918cf59b200770940c0b26ddf78c6970a4381dd7d4f65",
     "brave-keyring-1.19-1.noarch.rpm": "f416dcf7f3c0c6c26c2c3c915e733ba2a93ae0cf21686b1bfc18fcae8907256b",
@@ -373,7 +370,6 @@
     "luciole-0-1.3.0-1.fc45.x86_64.rpm": "1bf41a6486110650c5dd19200ff7865350d6b651844ca95df9fae399eb64be00",
     "morewaita-icon-theme-49-1.fc44.x86_64.rpm": "899dc4076a1cc364d49be8c64c94fc351c9077b68f78cd9dbef9445948991037",
     "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "b69f24e8fcf99c3e323e02ee3775a366c604864eb5b679cb68b606464f04339d",
-    "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "879c01415be634b4299c91c3798f6e8a4f438350468ef963d7ef1dd0185813d8",
     "protonplus-0-0.6.10-1.fc45.x86_64.rpm": "a05b07aad72fc66096ccfe12a988f5a94df874c5ccf4435bf33d205f40785981",
     "scx-scheds-0-1.1.5-1.fc45.x86_64.rpm": "62a81ff6ea85fe42e559bdfb1605b0e992fb32bc69f035721c142f63d08f5ffd",
     "scx-tools-0-1.2.0-1.fc45.x86_64.rpm": "7d0a35b703b57927fdee8f55837f22040e5465a8b7770fb11d4802d03f0e6953",
@@ -458,12 +454,12 @@
   },
   "kit": {
    "assets": {
-    "kit-background-0.1.0-4.20261216git2793162.mink.fc45.x86_64.rpm": "kit-background-0.1.0-4.20261216git2793162.mink.fc45.x86_64.f9960cc2.rpm",
-    "kit-launcher-0.1.2-4.20261216git2793162.mink.fc45.x86_64.rpm": "kit-launcher-0.1.2-4.20261216git2793162.mink.fc45.x86_64.869d9f7e.rpm",
-    "kit-status-0.1.2-4.20261216git2793162.mink.fc45.x86_64.rpm": "kit-status-0.1.2-4.20261216git2793162.mink.fc45.x86_64.baa82bab.rpm"
+    "kit-background-0.1.0-7.20261219git3f79303.mink.fc45.x86_64.rpm": "kit-background-0.1.0-7.20261219git3f79303.mink.fc45.x86_64.2bdcff6c.rpm",
+    "kit-launcher-0.1.2-7.20261219git3f79303.mink.fc45.x86_64.rpm": "kit-launcher-0.1.2-7.20261219git3f79303.mink.fc45.x86_64.01820f1c.rpm",
+    "kit-status-0.1.2-7.20261219git3f79303.mink.fc45.x86_64.rpm": "kit-status-0.1.2-7.20261219git3f79303.mink.fc45.x86_64.bc2be38c.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "f9a0e8f677a74a9f420274306950f00dbe545eb2a3be115c8fbbc8e0de591e2c",
+   "fingerprint": "8b31d165b8d874ab747a4fb0ef02042ea2deae4396c0577bab4e5aa000ecaf5e",
    "helpers": 1,
    "links": {
     "freetype-devel": "2.14.3",
@@ -472,9 +468,8 @@
     "wayland-devel": "1.26.0",
     "wayland-protocols-devel": "1.50"
    },
-   "n": 4,
+   "n": 7,
    "reasons": [
-    "recipe changed",
     "pin moved"
    ],
    "recipe": "c96bbd4cba1b428466e7eeffa042d2b882d42b3f880f7d17a886c9559ed42e93",
@@ -484,23 +479,23 @@
      "kit-background",
      "0.1.0",
      "x86_64",
-     "20261216git2793162"
+     "20261219git3f79303"
     ],
     [
      "kit-launcher",
      "0.1.2",
      "x86_64",
-     "20261216git2793162"
+     "20261219git3f79303"
     ],
     [
      "kit-status",
      "0.1.2",
      "x86_64",
-     "20261216git2793162"
+     "20261219git3f79303"
     ]
    ],
    "source": [
-    "anarchy:kit=3af62329bf1c59a06d5a79abb7e7b33c296d1d35"
+    "anarchy:kit=e309b860ef14162c6ff9a68e6354c928dc9e28a9"
    ]
   },
   "lazydocker": {
@@ -1043,10 +1038,10 @@
   },
   "rouse": {
    "assets": {
-    "rouse-0.1.2-6.20261216git2793162.mink.fc45.x86_64.rpm": "rouse-0.1.2-6.20261216git2793162.mink.fc45.x86_64.cf2effd1.rpm"
+    "rouse-0.1.2-9.20261223git329b230.mink.fc45.x86_64.rpm": "rouse-0.1.2-9.20261223git329b230.mink.fc45.x86_64.9ddeb841.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "b2664426daf3526f6d556ae124cfd8818129a726d3da6c493417135d015b0c82",
+   "fingerprint": "0d09b01ea9c47c0a670f91f62e9a11a3677a733fed0652ea5e50e672f8396b40",
    "helpers": 1,
    "links": {
     "freetype-devel": "2.14.3",
@@ -1055,9 +1050,9 @@
     "libxkbcommon-devel": "1.13.1",
     "systemd-devel": "262.2"
    },
-   "n": 6,
+   "n": 9,
    "reasons": [
-    "library moved: libinput-devel 1.32.0 \u2192 1.33.1"
+    "pin moved"
    ],
    "recipe": "c39aab6c2e9bafc9b4d087798e49a8fde666503d9f767a9c7959002bae7d23eb",
    "republish": {},
@@ -1066,11 +1061,11 @@
      "rouse",
      "0.1.2",
      "x86_64",
-     "20261216git2793162"
+     "20261223git329b230"
     ]
    ],
    "source": [
-    "anarchy:rouse=00f92c4704111bd7587bb2141509c458376e1d07"
+    "anarchy:rouse=a1cd0f8ce8e8b1399cf3d0e78714749b83a7e590"
    ]
   },
   "snare": {
@@ -1137,10 +1132,10 @@
   },
   "stash": {
    "assets": {
-    "stash-0.8.7-4.20261216git2793162.mink.fc45.x86_64.rpm": "stash-0.8.7-4.20261216git2793162.mink.fc45.x86_64.ea1a6b06.rpm"
+    "stash-0.8.7-7.20261222git1ae4590.mink.fc45.x86_64.rpm": "stash-0.8.7-7.20261222git1ae4590.mink.fc45.x86_64.18a60677.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "9a782723ef6e6b397dc4d850661ec71098c7bd077d2a847109a51add443822ab",
+   "fingerprint": "19105541fb260064dbfce75580971e2bf73845c5b6153d15993093d39d3e7792",
    "helpers": 1,
    "links": {
     "fontconfig-devel": "2.18.4",
@@ -1151,9 +1146,8 @@
     "wayland-devel": "1.26.0",
     "zlib-ng-compat-devel": "2.3.3"
    },
-   "n": 4,
+   "n": 7,
    "reasons": [
-    "recipe changed",
     "pin moved"
    ],
    "recipe": "4090ceef84ad22161b34a91969da6e870f0618acfc5c1bd1c3d876def4823bb1",
@@ -1163,11 +1157,11 @@
      "stash",
      "0.8.7",
      "x86_64",
-     "20261216git2793162"
+     "20261222git1ae4590"
     ]
    ],
    "source": [
-    "anarchy:stash=fcbc01c6edc9b713f94676be79a9af2c64d451a4"
+    "anarchy:stash=ccd34d84bb351b1867e2283d68ef90c3d0eb7449"
    ]
   },
   "try": {
@@ -1423,24 +1417,23 @@
   },
   "wm-noctalia": {
    "assets": {
-    "mangowm-0-0.19.19-1.fc45.x86_64.rpm": "mangowm-0-0.19.19-1.fc45.x86_64.e4c45db8.rpm",
-    "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "noctalia-greeter-0-1.7.3-1.fc45.x86_64.4e491651.rpm",
-    "nwg-look-0-1.2.1-1.fc45.x86_64.rpm": "nwg-look-0-1.2.1-1.fc45.x86_64.c35c9033.rpm",
-    "satty-0-0.23.1-1.fc45.x86_64.rpm": "satty-0-0.23.1-1.fc45.x86_64.31ff4be5.rpm",
-    "xcur2png-0.7.1-2.fc45.x86_64.rpm": "xcur2png-0.7.1-2.fc45.x86_64.4a3e9e54.rpm"
+    "mangowm-0-0.19.20-1.fc45.x86_64.rpm": "mangowm-0-0.19.20-1.fc45.x86_64.4a60d5c1.rpm",
+    "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "noctalia-greeter-0-1.7.3-1.fc45.x86_64.521eecef.rpm",
+    "nwg-look-0-1.2.1-1.fc45.x86_64.rpm": "nwg-look-0-1.2.1-1.fc45.x86_64.420c089e.rpm",
+    "satty-0-0.23.1-1.fc45.x86_64.rpm": "satty-0-0.23.1-1.fc45.x86_64.974d9333.rpm",
+    "xcur2png-0.7.1-2.fc45.x86_64.rpm": "xcur2png-0.7.1-2.fc45.x86_64.1a130344.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "613cfe0f6c896d52eb994592dd06bc1f2d6782772c00639033504704c4490d59",
+   "fingerprint": "fd8d2ccceebae3170d480f29cf3244b2308de6f963a40e0e529d2f4569a6afd7",
    "helpers": 1,
    "links": {},
    "n": 0,
    "reasons": [
-    "new upstream version: mangowm-0-0.19.19-1.fc45.x86_64.rpm",
-    "new upstream version: satty-0-0.23.1-1.fc45.x86_64.rpm"
+    "new upstream version: mangowm-0-0.19.20-1.fc45.x86_64.rpm"
    ],
    "recipe": "252f8ea785bdb5b503d1b92abc10ae7967fde878c1eb62cdb9ff721208948475",
    "republish": {
-    "mangowm-0-0.19.19-1.fc45.x86_64.rpm": "f9dc8198ccb5b5c187b66270344dcb003b1326be15e0de9c909c5d4f4e05d2ba",
+    "mangowm-0-0.19.20-1.fc45.x86_64.rpm": "03f86560b001aea030fa87462a619e1b3e993f42fda729cb6a2be9d4558c7feb",
     "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "879c01415be634b4299c91c3798f6e8a4f438350468ef963d7ef1dd0185813d8",
     "nwg-look-0-1.2.1-1.fc45.x86_64.rpm": "dde9bb19c838356352735e16f5788ba08c8e7409eaa092ef5cb035c78d5e7f72",
     "satty-0-0.23.1-1.fc45.x86_64.rpm": "1bdec70dcbaaab9852d9881e2b648833bc28c4787a46bb8087f85daca3d4b737",
