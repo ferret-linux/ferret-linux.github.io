@@ -87,13 +87,13 @@
   },
   "collar": {
    "assets": {
-    "collar-0.7.4-6.hypr0.57.2_3.20261216git2793162.mink.fc45.x86_64.rpm": "collar-0.7.4-6.hypr0.57.2_3.20261216git2793162.mink.fc45.x86_64.21342fff.rpm"
+    "collar-0.7.4-7.hypr0.57.2_4.20261216git2793162.mink.fc45.x86_64.rpm": "collar-0.7.4-7.hypr0.57.2_4.20261216git2793162.mink.fc45.x86_64.5ddf0eb7.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "8bb52adfd23c5df1afa4d35d2c4c2862dd3563481757b593eb3eb7b10d389808",
+   "fingerprint": "7a7ab914998148dcd7d4b1ae9b7705fcf5eef183dafd8abec6e389b3adba4981",
    "helpers": 1,
    "links": {
-    "hyprgraphics-devel": "0.8.0",
+    "hyprgraphics-devel": "0.9.0",
     "hyprland-devel": "0.57.2",
     "libdrm-devel": "2.4.134",
     "libinput-devel": "1.33.1",
@@ -102,9 +102,9 @@
     "systemd-devel": "262.2",
     "wayland-devel": "1.26.0"
    },
-   "n": 6,
+   "n": 7,
    "reasons": [
-    "library moved: libinput-devel 1.32.0 \u2192 1.33.1"
+    "library moved: hyprgraphics-devel 0.8.0 \u2192 0.9.0"
    ],
    "recipe": "33428324eb0cb57da6cb5605267459ceb098a9e6e9df7eae705baa4f9cd48a4d",
    "republish": {},
@@ -113,7 +113,7 @@
      "collar",
      "0.7.4",
      "x86_64",
-     "hypr0.57.2_3.20261216git2793162"
+     "hypr0.57.2_4.20261216git2793162"
     ]
    ],
    "source": [
@@ -658,28 +658,28 @@
   },
   "nerdctl": {
    "assets": {
-    "nerdctl-2.4.4-5.mink.fc45.x86_64.rpm": "nerdctl-2.4.4-5.mink.fc45.x86_64.d741e502.rpm"
+    "nerdctl-2.4.5-1.mink.fc45.x86_64.rpm": "nerdctl-2.4.5-1.mink.fc45.x86_64.c7e721ca.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "e4d4c5128c5dfe31ceb77a51f84d37bd31a04cb8410fd2bd03f5b89813fc67dc",
+   "fingerprint": "e8fea8cf8770f687edd289703dd78e2830f6be8f5e8b95c6ec621a1de785745b",
    "helpers": 1,
    "links": {},
-   "n": 5,
+   "n": 1,
    "reasons": [
-    "recipe changed"
+    "new upstream version: nerdctl 2.4.4 \u2192 2.4.5"
    ],
    "recipe": "70418f77f00403e155558df6ea7593a967b391595f913eb9ce92ed5b4a87762a",
    "republish": {},
    "rpms": [
     [
      "nerdctl",
-     "2.4.4",
+     "2.4.5",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "tarball:https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-amd64.tar.gz@sha256:750e8c8558143d5a234339eb5b803d5ce4f61a5a7d2c0497fb8a1b65f157c5b8"
+    "tarball:https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-amd64.tar.gz@sha256:95ca9df6e7f87f0ead6408a4394078bc15df10ac3c7dee694ff09fd36a8ea343"
    ]
   },
   "nvidia-container-toolkit": {
@@ -1368,43 +1368,45 @@
   },
   "wm-hyprland": {
    "assets": {
-    "aquamarine-0.16.0-1.fc45.x86_64.rpm": "aquamarine-0.16.0-1.fc45.x86_64.83ab239e.rpm",
-    "gpu-screen-recorder-6.2.4-1.fc45.x86_64.rpm": "gpu-screen-recorder-6.2.4-1.fc45.x86_64.19f44cf1.rpm",
-    "hyprcursor-0.1.14-1.fc45.x86_64.rpm": "hyprcursor-0.1.14-1.fc45.x86_64.ff9b6b77.rpm",
-    "hyprgraphics-0.8.0-1.fc45.x86_64.rpm": "hyprgraphics-0.8.0-1.fc45.x86_64.5cd8b739.rpm",
-    "hyprland-0.57.2-3.fc45.x86_64.rpm": "hyprland-0.57.2-3.fc45.x86_64.7aef1f8f.rpm",
-    "hyprland-guiutils-0.2.2-4.fc45.x86_64.rpm": "hyprland-guiutils-0.2.2-4.fc45.x86_64.f3c27608.rpm",
-    "hyprlang-0.6.8-4.fc45.x86_64.rpm": "hyprlang-0.6.8-4.fc45.x86_64.b77d9b20.rpm",
-    "hyprpicker-0.4.8-1.fc45.x86_64.rpm": "hyprpicker-0.4.8-1.fc45.x86_64.98f7a696.rpm",
-    "hyprsunset-0.4.0-2.fc45.x86_64.rpm": "hyprsunset-0.4.0-2.fc45.x86_64.200c32b0.rpm",
-    "hyprtoolkit-0.8.0-1.fc45.x86_64.rpm": "hyprtoolkit-0.8.0-1.fc45.x86_64.8d64eb87.rpm",
-    "hyprutils-0.14.5-1.fc45.x86_64.rpm": "hyprutils-0.14.5-1.fc45.x86_64.7975d57b.rpm",
-    "hyprwire-0.3.1-3.fc45.x86_64.rpm": "hyprwire-0.3.1-3.fc45.x86_64.22c14ec7.rpm",
-    "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.504aed18.rpm",
-    "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.rpm": "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.b48c6c7b.rpm",
-    "uwsm-0-0.27.3-1.fc45.noarch.rpm": "uwsm-0-0.27.3-1.fc45.noarch.348522b1.rpm",
-    "xdg-desktop-portal-hyprland-1.5.0-3.fc45.x86_64.rpm": "xdg-desktop-portal-hyprland-1.5.0-3.fc45.x86_64.f5b1d159.rpm"
+    "aquamarine-0.16.0-1.fc45.x86_64.rpm": "aquamarine-0.16.0-1.fc45.x86_64.f911bc70.rpm",
+    "gpu-screen-recorder-6.2.4-1.fc45.x86_64.rpm": "gpu-screen-recorder-6.2.4-1.fc45.x86_64.2dc91aaf.rpm",
+    "hyprcursor-0.1.14-1.fc45.x86_64.rpm": "hyprcursor-0.1.14-1.fc45.x86_64.5ceb9004.rpm",
+    "hyprgraphics-0.9.0-1.fc45.x86_64.rpm": "hyprgraphics-0.9.0-1.fc45.x86_64.5a52b648.rpm",
+    "hyprland-0.57.2-4.fc45.x86_64.rpm": "hyprland-0.57.2-4.fc45.x86_64.2fd81a76.rpm",
+    "hyprland-guiutils-0.2.2-4.fc45.x86_64.rpm": "hyprland-guiutils-0.2.2-4.fc45.x86_64.f2234fbb.rpm",
+    "hyprlang-0.6.8-4.fc45.x86_64.rpm": "hyprlang-0.6.8-4.fc45.x86_64.e160ccee.rpm",
+    "hyprpicker-0.4.8-1.fc45.x86_64.rpm": "hyprpicker-0.4.8-1.fc45.x86_64.a33fb091.rpm",
+    "hyprsunset-0.4.0-2.fc45.x86_64.rpm": "hyprsunset-0.4.0-2.fc45.x86_64.782a3df5.rpm",
+    "hyprtoolkit-0.8.0-2.fc45.x86_64.rpm": "hyprtoolkit-0.8.0-2.fc45.x86_64.237f84c9.rpm",
+    "hyprutils-0.14.5-1.fc45.x86_64.rpm": "hyprutils-0.14.5-1.fc45.x86_64.4e25d9e3.rpm",
+    "hyprwire-0.3.1-3.fc45.x86_64.rpm": "hyprwire-0.3.1-3.fc45.x86_64.3fcb13d0.rpm",
+    "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.513004bf.rpm",
+    "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.rpm": "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.30004614.rpm",
+    "uwsm-0-0.27.3-1.fc45.noarch.rpm": "uwsm-0-0.27.3-1.fc45.noarch.3c472ddf.rpm",
+    "xdg-desktop-portal-hyprland-1.5.0-3.fc45.x86_64.rpm": "xdg-desktop-portal-hyprland-1.5.0-3.fc45.x86_64.9920c8ba.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "beeb4b078104e141f1b4777414bd0327d7c4d78d3786c04cd35aec1eb773cde4",
+   "fingerprint": "716e03dfe142370df8e5badf01424e8df590bc76171d0ad6fce194cb2f979c43",
    "helpers": 1,
    "links": {},
    "n": 0,
    "reasons": [
-    "new upstream version: gpu-screen-recorder-6.2.4-1.fc45.x86_64.rpm"
+    "new upstream version: hyprgraphics-0.9.0-1.fc45.x86_64.rpm",
+    "new upstream version: hyprland-0.57.2-4.fc45.x86_64.rpm",
+    "new upstream version: hyprtoolkit-0.8.0-2.fc45.x86_64.rpm"
    ],
    "recipe": "861e06f2f7cc26a6aed54645bfe57433d6b6ccbf9e9a32dad74d96e6f55bd2fd",
    "republish": {
     "aquamarine-0.16.0-1.fc45.x86_64.rpm": "ec35b2368d7579a2f471f8a89d4a0db672bb2ad22c8602044f63f4fb219eeacb",
     "gpu-screen-recorder-6.2.4-1.fc45.x86_64.rpm": "77e222a07e6b8da34bc640da26a890971c9153789069877c42655d4c069cb646",
     "hyprcursor-0.1.14-1.fc45.x86_64.rpm": "320503b5177f80aa22e407d385ef91799891771c36b1700fa2eb1f50b4320464",
-    "hyprgraphics-0.8.0-1.fc45.x86_64.rpm": "b7ec4a83af9629ffec3eade2fc4ccd8adfb33df48e5e811c7802527eafca1244",
-    "hyprland-0.57.2-3.fc45.x86_64.rpm": "d175c10b88d1280e0e39782190211f3ccd85136beb142646ebae5d3ddc0b57f9",
+    "hyprgraphics-0.9.0-1.fc45.x86_64.rpm": "9f2c5677781a17a8e627c9c81083b9b84712727fbd5be7bf900c5b0d16ae679c",
+    "hyprland-0.57.2-4.fc45.x86_64.rpm": "3784e121e69755d947f0c83dbb041c7710c9bc3f00f5eb037aaacb1f0e1d9bb9",
     "hyprland-guiutils-0.2.2-4.fc45.x86_64.rpm": "562032ad2ecf60185efd0715e0830b10619904d0a25ff886b61262c0f70be7f4",
     "hyprlang-0.6.8-4.fc45.x86_64.rpm": "d9e76a7250c2a74e8864870e6ee2cff8b50e63dc860509e3d6f9236c40a00117",
     "hyprpicker-0.4.8-1.fc45.x86_64.rpm": "c51624a33684d4a8aef5bbd8ea3efaa580103ad86f5aec1621da277e8b1529d2",
     "hyprsunset-0.4.0-2.fc45.x86_64.rpm": "d3ebbb169f7e4772c14699e188e5ceeb2188704eee1ce85c0342f1898b37d6e7",
-    "hyprtoolkit-0.8.0-1.fc45.x86_64.rpm": "8612cb9e805d4ee246b9a008290b9d5af6d7595490188a698b029326af53a9c6",
+    "hyprtoolkit-0.8.0-2.fc45.x86_64.rpm": "aa47bd4ee74d2214f7c1f787e1320f1be0d5222dfb83446ce78b7a74217460e8",
     "hyprutils-0.14.5-1.fc45.x86_64.rpm": "e2cd07347acc0b2d46ec1555f204140747ed7b5bde06bedb178e84953e908fb1",
     "hyprwire-0.3.1-3.fc45.x86_64.rpm": "3c0597261a915e207d68da479a4c2bfebf5014aa2f49188e0ae4b3307a46a1a0",
     "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "652904122e21f5683580abacb30c17cc415c91e1887785c899bc6f9130c2380a",
