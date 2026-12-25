@@ -746,11 +746,11 @@
   },
   "ollama": {
    "assets": {
-    "ollama-0.40.25-1.mink.fc45.x86_64.rpm": "ollama-0.40.25-1.mink.fc45.x86_64.5f746627.rpm",
-    "ollama-nvidia-0.40.25-1.mink.fc45.x86_64.rpm": "ollama-nvidia-0.40.25-1.mink.fc45.x86_64.48ba479a.rpm"
+    "ollama-0.40.26-1.mink.fc45.x86_64.rpm": "ollama-0.40.26-1.mink.fc45.x86_64.b2f828b6.rpm",
+    "ollama-nvidia-0.40.26-1.mink.fc45.x86_64.rpm": "ollama-nvidia-0.40.26-1.mink.fc45.x86_64.52408f94.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "4c7a65c5d9d910914820cd9680e66129e1dbe42fcbd85adc9c4923cb0db74ba7",
+   "fingerprint": "b062cdecb1aa4c4c8a196dcd6e34b97679ab16d7bd304b9f5a7a4899a43411da",
    "helpers": 1,
    "links": {
     "cccl-devel": "13.3.5.0.6",
@@ -764,28 +764,28 @@
    },
    "n": 1,
    "reasons": [
-    "new upstream version: ollama 0.40.24 \u2192 0.40.25",
-    "new upstream version: ollama-nvidia 0.40.24 \u2192 0.40.25"
+    "new upstream version: ollama 0.40.25 \u2192 0.40.26",
+    "new upstream version: ollama-nvidia 0.40.25 \u2192 0.40.26"
    ],
    "recipe": "215cee35a3176c13061a3cf413b2402cb485d615aa7be10de4bfa46397a23e15",
    "republish": {},
    "rpms": [
     [
      "ollama",
-     "0.40.25",
+     "0.40.26",
      "x86_64",
      ""
     ],
     [
      "ollama-nvidia",
-     "0.40.25",
+     "0.40.26",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "tarball:https://github.com/ollama/ollama/archive/refs/tags/v0.40.25.tar.gz@sha256:33e9393f443f0fc3c0ce10441a4fe9b5988d61647266755dad2ff5abe6553e6d",
-    "tarball:https://github.com/ggml-org/llama.cpp/archive/b13494.tar.gz@sha256:b140e5aa0be6e789db3b44702c906e5e451ac04861d6c0e2fc2e716e01813a66"
+    "tarball:https://github.com/ollama/ollama/archive/refs/tags/v0.40.26.tar.gz@sha256:4d0cee7c8b811b9dba38cfc5363f0b981cb31a398894ab6daf8f2314b15c2386",
+    "tarball:https://github.com/ggml-org/llama.cpp/archive/b13665.tar.gz@sha256:9027122252ad2776cae16922313b1fb538e5f1ad364a173a1508e0ed20a18254"
    ]
   },
   "pelt": {
