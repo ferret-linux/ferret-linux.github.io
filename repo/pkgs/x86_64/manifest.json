@@ -457,6 +457,55 @@
     "tarball:https://github.com/herdrdev/herdr/archive/refs/tags/v0.9.5.tar.gz@sha256:a2486b09a8153630f6a19e72606ba1c961a6194bce13c09cba67ccce5e4252de"
    ]
   },
+  "incus": {
+   "assets": {
+    "incus-7.8.0-1.mink.fc45.x86_64.rpm": "incus-7.8.0-1.mink.fc45.x86_64.4cc1e33c.rpm",
+    "incus-client-7.8.0-1.mink.fc45.x86_64.rpm": "incus-client-7.8.0-1.mink.fc45.x86_64.bb14c772.rpm",
+    "incus-tools-7.8.0-1.mink.fc45.x86_64.rpm": "incus-tools-7.8.0-1.mink.fc45.x86_64.735aa3ef.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "d1580510d61c6d5fae83692e255d20351779a2fbc2c14ba2b0454e31ab821e9f",
+   "helpers": 1,
+   "links": {
+    "cowsql-devel": "1.15.9",
+    "libacl-devel": "2.4.0",
+    "libcap-devel": "2.78",
+    "libseccomp-devel": "2.6.1",
+    "lxc-devel": "7.0.0",
+    "raft-devel": "0.22.1",
+    "sqlite-devel": "3.54.1",
+    "systemd-devel": "262.2"
+   },
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "32c8f53c68e2fcb6f3fa394053bcf4b79f5818ede1d9411f0a3c5e387f84730d",
+   "republish": {},
+   "rpms": [
+    [
+     "incus",
+     "7.8.0",
+     "x86_64",
+     ""
+    ],
+    [
+     "incus-client",
+     "7.8.0",
+     "x86_64",
+     ""
+    ],
+    [
+     "incus-tools",
+     "7.8.0",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/lxc/incus/releases/download/v7.8.0/incus-7.8.0.tar.gz@sha256:b7606fcf21dc70c957e4e74564576257c4066533feb25a7247c966b76c1f4742"
+   ]
+  },
   "incus-ui": {
    "assets": {
     "incus-ui-0.23.1.3-1.mink.fc45.noarch.rpm": "incus-ui-0.23.1.3-1.mink.fc45.noarch.c974514f.rpm"
@@ -527,6 +576,58 @@
    ],
    "source": [
     "anarchy:kit=e309b860ef14162c6ff9a68e6354c928dc9e28a9"
+   ]
+  },
+  "kitty": {
+   "assets": {
+    "kitty-0.51.1-1.mink.fc45.x86_64.rpm": "kitty-0.51.1-1.mink.fc45.x86_64.01a8f47e.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "99868c4e7e1f1134f195cfdb6704b3b78254712bc4661d796bee81a6a1806f0c",
+   "helpers": 1,
+   "links": {
+    "cairo-devel": "1.18.6",
+    "dbus-devel": "1.16.6",
+    "fontconfig-devel": "2.18.4",
+    "harfbuzz-devel": "15.0.0",
+    "lcms2-devel": "2.16",
+    "libX11-devel": "1.8.13",
+    "libXcursor-devel": "1.2.3",
+    "libXi-devel": "1.8.4",
+    "libXinerama-devel": "1.1.5",
+    "libXrandr-devel": "1.5.4",
+    "libcanberra-devel": "0.30",
+    "libpng-devel": "1.6.59",
+    "libxkbcommon-devel": "1.13.1",
+    "libxkbcommon-x11-devel": "1.13.1",
+    "mesa-libGL-devel": "26.3.2",
+    "openssl-devel": "4.0.4",
+    "pixman-devel": "0.46.2",
+    "python3-devel": "3.15.3",
+    "simde-devel": "0.8.2",
+    "wayland-devel": "1.26.0",
+    "wayland-protocols-devel": "1.50",
+    "xxhash-devel": "0.8.4",
+    "zlib-ng-compat-devel": "2.3.3"
+   },
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "9676540eddee6e921d0d70a6c01f1a33f61c0110466971bed8a6f9eab37b79cf",
+   "republish": {},
+   "rpms": [
+    [
+     "kitty",
+     "0.51.1",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1.tar.xz@sha256:d10050949feed8bfa584eb28c2a458996aa6e96d9c6b199f8f03980e37c42312",
+    "tarball:https://github.com/ryanoasis/nerd-fonts/releases/latest/download/NerdFontsSymbolsOnly.tar.xz@sha256:01172f37db8543edb102e5cb5c64101c9f4686630804d49b419aa07b23a69996",
+    "tarball:https://github.com/shader-slang/slang/releases/download/v2026.14.1/slang-2026.14.1-linux-x86_64.tar.gz@sha256:21f2d7847385a770e569fb61b1507a7794d742d97850bce0432bff0032ca005f"
    ]
   },
   "lazydocker": {
@@ -711,6 +812,35 @@
     "tarball:https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-amd64.tar.gz@sha256:95ca9df6e7f87f0ead6408a4394078bc15df10ac3c7dee694ff09fd36a8ea343"
    ]
   },
+  "nushell": {
+   "assets": {
+    "nushell-0.118.0-1.mink.fc45.x86_64.rpm": "nushell-0.118.0-1.mink.fc45.x86_64.fa354a67.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "5085e6a140864bba488b4e7748e3f1204999b6ddbd75c2ccd5a0552f8145a56a",
+   "helpers": 1,
+   "links": {
+    "openssl-devel": "4.0.4",
+    "sqlite-devel": "3.54.1"
+   },
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "75f5a439191cee7e97a3fd8ff8f6b1d1e256af89e87d73fac95ab79663111062",
+   "republish": {},
+   "rpms": [
+    [
+     "nushell",
+     "0.118.0",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/nushell/nushell/archive/refs/tags/0.118.0.tar.gz@sha256:0f9513a044e75503b6b34302f12812886d95d260febd4e0c2bbff0060bfb544b"
+   ]
+  },
   "nvidia-container-toolkit": {
    "assets": {
     "libnvidia-container-tools-1.20.3-1.x86_64.rpm": "libnvidia-container-tools-1.20.3-1.x86_64.555a5523.rpm",
@@ -851,6 +981,32 @@
    ],
    "source": [
     "anarchy:pelt=198e78ec49c047fe8f323746031b092518795ed9"
+   ]
+  },
+  "pi-coding-agent": {
+   "assets": {
+    "pi-coding-agent-1.12.0-1.mink.fc45.x86_64.rpm": "pi-coding-agent-1.12.0-1.mink.fc45.x86_64.37a0644b.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "e440fa3c559f77cafb5dea714eda39026133b581b620a1c3cf1cfa55a839bdd9",
+   "helpers": 1,
+   "links": {},
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "f4f10d93a6375b1f46c5a1c8474a0e7b9521c257d32639af7894d32567a65c51",
+   "republish": {},
+   "rpms": [
+    [
+     "pi-coding-agent",
+     "1.12.0",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "npm:@earendil-works/pi-coding-agent@1.12.0"
    ]
   },
   "pika-backup": {
@@ -1266,12 +1422,12 @@
   },
   "voxtype": {
    "assets": {
-    "voxtype-1.3.2-3.mink.fc45.x86_64.rpm": "voxtype-1.3.2-3.mink.fc45.x86_64.03b6fc6b.rpm",
-    "voxtype-meetings-gtk4-1.3.2-3.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-1.3.2-3.mink.fc45.x86_64.d1e2f63a.rpm",
-    "voxtype-osd-gtk4-1.3.2-3.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-1.3.2-3.mink.fc45.x86_64.3c2be991.rpm"
+    "voxtype-1.4.0-1.mink.fc45.x86_64.rpm": "voxtype-1.4.0-1.mink.fc45.x86_64.9d014330.rpm",
+    "voxtype-meetings-gtk4-1.4.0-1.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-1.4.0-1.mink.fc45.x86_64.a34937c2.rpm",
+    "voxtype-osd-gtk4-1.4.0-1.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-1.4.0-1.mink.fc45.x86_64.b460e952.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "d348d40128fb20988602166d62800b95b3a0494c7e933b7802742281c9da44bd",
+   "fingerprint": "286b1b4940995b9935349e5ff4672d02d6dd59c1cbc99872c33501d5ed46c0da",
    "helpers": 1,
    "links": {
     "alsa-lib-devel": "1.2.16.1",
@@ -1281,34 +1437,37 @@
     "spirv-headers-devel": "1.5.5",
     "vulkan-loader-devel": "1.4.363.0"
    },
-   "n": 3,
+   "n": 1,
    "reasons": [
-    "library moved: clang-devel 23.1.6 \u2192 23.1.8"
+    "new upstream version: voxtype 1.3.2 \u2192 1.4.0",
+    "new upstream version: voxtype-osd-gtk4 1.3.2 \u2192 1.4.0",
+    "new upstream version: voxtype-meetings-gtk4 1.3.2 \u2192 1.4.0",
+    "recipe changed"
    ],
-   "recipe": "399dd3672e76a60e88c19cef75936408ccd81aa1129434d8821660aa06ebaa5e",
+   "recipe": "02962074ff1fb5ce6d05695fdab88e6f53f13b11fe087bde7b132644e9392b9d",
    "republish": {},
    "rpms": [
     [
      "voxtype",
-     "1.3.2",
+     "1.4.0",
      "x86_64",
      ""
     ],
     [
      "voxtype-osd-gtk4",
-     "1.3.2",
+     "1.4.0",
      "x86_64",
      ""
     ],
     [
      "voxtype-meetings-gtk4",
-     "1.3.2",
+     "1.4.0",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "tarball:https://github.com/peteonrails/voxtype/archive/refs/tags/v1.3.2.tar.gz@sha256:c98cd433872e30de57c3b48756ec1177404f07ebd7f65a4bd9116d7310240841"
+    "tarball:https://github.com/peteonrails/voxtype/archive/refs/tags/v1.4.0.tar.gz@sha256:a10aaf2259bf36078c45c90ef0ca6bfec7f59a7e4ee9c4c2e8215bccd0526f90"
    ]
   },
   "warren": {
@@ -1469,6 +1628,58 @@
    },
    "rpms": [],
    "source": []
+  },
+  "yt-dlp": {
+   "assets": {
+    "yt-dlp-2026.12.12-1.mink.fc45.noarch.rpm": "yt-dlp-2026.12.12-1.mink.fc45.noarch.74f1e50f.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "2bc342ef15c94a756cbdf8c6c51844f539c0010a5c91987d75f3aaaecc2d20c2",
+   "helpers": 1,
+   "links": {},
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "8267ebe45cb36662a2210d2c4d0b25a6376e73134b0bbf92e68546b6f34c53ce",
+   "republish": {},
+   "rpms": [
+    [
+     "yt-dlp",
+     "2026.12.12",
+     "noarch",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.tar.gz@sha256:8376e3b29d340851a8e17fe1d061dc78c9e9ff137f0e3bc21581105039acec25"
+   ]
+  },
+  "zoxide": {
+   "assets": {
+    "zoxide-0.11.0-1.mink.fc45.x86_64.rpm": "zoxide-0.11.0-1.mink.fc45.x86_64.4abe622b.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "9cdabbf725e1bc89f5c590d77362f52252bb19b7f7d10f561e9fcc865e4415cb",
+   "helpers": 1,
+   "links": {},
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "f2649915ec25386d347e6757598d6893e5659da294ac6a42bdd06b5bfa90438e",
+   "republish": {},
+   "rpms": [
+    [
+     "zoxide",
+     "0.11.0",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "tarball:https://github.com/ajeetdsouza/zoxide/archive/refs/tags/v0.11.0.tar.gz@sha256:86f29b85c02341f05d41407357bb061934ad0e9cb4c620cb14be39bf45a36508"
+   ]
   },
   "zutils-rs": {
    "assets": {
