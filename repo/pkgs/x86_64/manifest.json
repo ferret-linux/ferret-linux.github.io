@@ -122,16 +122,16 @@
   },
   "den": {
    "assets": {
-    "den-1.7.0-9.20261222git1ae4590.mink.fc45.x86_64.rpm": "den-1.7.0-9.20261222git1ae4590.mink.fc45.x86_64.ab9013e6.rpm"
+    "den-1.7.0-10.20261225git8ed7e56.mink.fc45.x86_64.rpm": "den-1.7.0-10.20261225git8ed7e56.mink.fc45.x86_64.c2a2232d.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "b92a8eba479495cbe4a70190ad310d1342a2911b9bd9163aea7b87840b2843bf",
+   "fingerprint": "8342100eb57f7b83bf199559b0cd6df2c09e53820cd392b5c05c3fd5e875b383",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 9,
+   "n": 10,
    "reasons": [
     "pin moved"
    ],
@@ -142,11 +142,11 @@
      "den",
      "1.7.0",
      "x86_64",
-     "20261222git1ae4590"
+     "20261225git8ed7e56"
     ]
    ],
    "source": [
-    "anarchy:den=96aff515c76a8c8764e4a0e6e05317a0cf94ff6c"
+    "anarchy:den=160ab08a1af8eacb8ce1f1ce9848651f9b205dc6"
    ]
   },
   "disktree": {
@@ -630,30 +630,30 @@
   },
   "mise": {
    "assets": {
-    "mise-2026.12.16-1.mink.fc45.x86_64.rpm": "mise-2026.12.16-1.mink.fc45.x86_64.2bfd983a.rpm"
+    "mise-2026.12.17-1.mink.fc45.x86_64.rpm": "mise-2026.12.17-1.mink.fc45.x86_64.3a07684d.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "af8250c1c101223156f3913cc6b4f53a96e9655efef5ffba3d1afcde1e09d7ae",
+   "fingerprint": "3f8daf48712a30efb0ef2bd5da4be05dcac75b7468aca7c012a25fe467de1046",
    "helpers": 1,
    "links": {
     "openssl-devel": "4.0.4"
    },
    "n": 1,
    "reasons": [
-    "new upstream version: mise 2026.12.15 \u2192 2026.12.16"
+    "new upstream version: mise 2026.12.16 \u2192 2026.12.17"
    ],
    "recipe": "6bea06b6d8787ed5d86cca0e9da7508162cf0be6797a42c887f58a3deacdba61",
    "republish": {},
    "rpms": [
     [
      "mise",
-     "2026.12.16",
+     "2026.12.17",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "srpm:mise-2026.12.16-1.fc45.src.rpm@sha256:47714618a4e2d6f7f18fd7b9867b68b1b644c5e7dcbcc11bab8d1fb5fc2adb78"
+    "srpm:mise-2026.12.17-1.fc45.src.rpm@sha256:77e884ec57f6ac65dda9738703d23b45eba84a17f59cf48e56ba835858484ee6"
    ]
   },
   "nerdctl": {
@@ -1132,10 +1132,10 @@
   },
   "stash": {
    "assets": {
-    "stash-0.8.7-7.20261222git1ae4590.mink.fc45.x86_64.rpm": "stash-0.8.7-7.20261222git1ae4590.mink.fc45.x86_64.18a60677.rpm"
+    "stash-0.8.7-8.20261225gite010705.mink.fc45.x86_64.rpm": "stash-0.8.7-8.20261225gite010705.mink.fc45.x86_64.50746a41.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "19105541fb260064dbfce75580971e2bf73845c5b6153d15993093d39d3e7792",
+   "fingerprint": "d22a1741da4446b586050c9e43c5b86a9f4ea6bf5c9059876fc71c8e20d79735",
    "helpers": 1,
    "links": {
     "fontconfig-devel": "2.18.4",
@@ -1146,7 +1146,7 @@
     "wayland-devel": "1.26.0",
     "zlib-ng-compat-devel": "2.3.3"
    },
-   "n": 7,
+   "n": 8,
    "reasons": [
     "pin moved"
    ],
@@ -1157,11 +1157,11 @@
      "stash",
      "0.8.7",
      "x86_64",
-     "20261222git1ae4590"
+     "20261225gite010705"
     ]
    ],
    "source": [
-    "anarchy:stash=ccd34d84bb351b1867e2283d68ef90c3d0eb7449"
+    "anarchy:stash=1ef3b8e635be98bb1d74d903a1b79294f895ec51"
    ]
   },
   "try": {
