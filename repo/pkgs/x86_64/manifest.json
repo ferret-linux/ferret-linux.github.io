@@ -1349,17 +1349,17 @@
   },
   "try": {
    "assets": {
-    "try-1.10.1-6.mink.fc45.noarch.rpm": "try-1.10.1-6.mink.fc45.noarch.950b0100.rpm"
+    "try-1.10.1-7.mink.fc45.noarch.rpm": "try-1.10.1-7.mink.fc45.noarch.1ccfeb93.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "f5c0d0afa4b2785da4759465518012c4f49820ba5895f38049d9440f538108ae",
+   "fingerprint": "312876702cfa1b4dab72b66e821210c681dd6be4cce063963ff1237e30bda3ab",
    "helpers": 1,
    "links": {},
-   "n": 6,
+   "n": 7,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "105fa6afe3a90f204256da2057dc19058bedcb5795d0714930f59b6041e3c0b0",
+   "recipe": "96dfc306ae93006c88b247a1dc6ca4a971352f4567be7e735b9e7e66fc979d49",
    "republish": {},
    "rpms": [
     [
@@ -1422,12 +1422,12 @@
   },
   "voxtype": {
    "assets": {
-    "voxtype-1.4.0-1.mink.fc45.x86_64.rpm": "voxtype-1.4.0-1.mink.fc45.x86_64.9d014330.rpm",
-    "voxtype-meetings-gtk4-1.4.0-1.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-1.4.0-1.mink.fc45.x86_64.a34937c2.rpm",
-    "voxtype-osd-gtk4-1.4.0-1.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-1.4.0-1.mink.fc45.x86_64.b460e952.rpm"
+    "voxtype-1.4.1-1.mink.fc45.x86_64.rpm": "voxtype-1.4.1-1.mink.fc45.x86_64.c9508c68.rpm",
+    "voxtype-meetings-gtk4-1.4.1-1.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-1.4.1-1.mink.fc45.x86_64.15aed4ce.rpm",
+    "voxtype-osd-gtk4-1.4.1-1.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-1.4.1-1.mink.fc45.x86_64.86f16d03.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "286b1b4940995b9935349e5ff4672d02d6dd59c1cbc99872c33501d5ed46c0da",
+   "fingerprint": "7e53ba6846bddd7d8a5d5414d1150b79100d580d91d9b5c476b6dcbe5be2fe60",
    "helpers": 1,
    "links": {
     "alsa-lib-devel": "1.2.16.1",
@@ -1439,35 +1439,34 @@
    },
    "n": 1,
    "reasons": [
-    "new upstream version: voxtype 1.3.2 \u2192 1.4.0",
-    "new upstream version: voxtype-osd-gtk4 1.3.2 \u2192 1.4.0",
-    "new upstream version: voxtype-meetings-gtk4 1.3.2 \u2192 1.4.0",
-    "recipe changed"
+    "new upstream version: voxtype 1.4.0 \u2192 1.4.1",
+    "new upstream version: voxtype-osd-gtk4 1.4.0 \u2192 1.4.1",
+    "new upstream version: voxtype-meetings-gtk4 1.4.0 \u2192 1.4.1"
    ],
    "recipe": "02962074ff1fb5ce6d05695fdab88e6f53f13b11fe087bde7b132644e9392b9d",
    "republish": {},
    "rpms": [
     [
      "voxtype",
-     "1.4.0",
+     "1.4.1",
      "x86_64",
      ""
     ],
     [
      "voxtype-osd-gtk4",
-     "1.4.0",
+     "1.4.1",
      "x86_64",
      ""
     ],
     [
      "voxtype-meetings-gtk4",
-     "1.4.0",
+     "1.4.1",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "tarball:https://github.com/peteonrails/voxtype/archive/refs/tags/v1.4.0.tar.gz@sha256:a10aaf2259bf36078c45c90ef0ca6bfec7f59a7e4ee9c4c2e8215bccd0526f90"
+    "tarball:https://github.com/peteonrails/voxtype/archive/refs/tags/v1.4.1.tar.gz@sha256:f14c2ac68dec1d191ddc0fc079935ff156d8479bee384c46c3037174536b3a7f"
    ]
   },
   "warren": {
