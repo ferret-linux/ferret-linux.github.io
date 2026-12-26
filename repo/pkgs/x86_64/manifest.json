@@ -153,18 +153,18 @@
   },
   "den": {
    "assets": {
-    "den-1.8.0-1.20261225git30c1381.mink.fc45.x86_64.rpm": "den-1.8.0-1.20261225git30c1381.mink.fc45.x86_64.9ef0e6d3.rpm"
+    "den-1.8.0-2.20261226git3e77e79.mink.fc45.x86_64.rpm": "den-1.8.0-2.20261226git3e77e79.mink.fc45.x86_64.74d23c40.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "42cd81bad0123a06922c8396eda732d0d70f7bf809fb31a71626a9b6564b5ed6",
+   "fingerprint": "192b9005b4e4df148a425ad98d81a83dcab0c33eec01a6713e37c5444bb8ae70",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 1,
+   "n": 2,
    "reasons": [
-    "new upstream version: den 1.7.0 \u2192 1.8.0"
+    "pin moved"
    ],
    "recipe": "f63aae20e8164983f2a7c237cfe1aedb13e5df2f805c7101d833c9d50a91f708",
    "republish": {},
@@ -173,11 +173,11 @@
      "den",
      "1.8.0",
      "x86_64",
-     "20261225git30c1381"
+     "20261226git3e77e79"
     ]
    ],
    "source": [
-    "anarchy:den=8dd11afa299ed444001bca3cc0c45543f0b0fd83"
+    "anarchy:den=daba8d2a47fc91fd20975e6740892c6845ce12e9"
    ]
   },
   "disktree": {
@@ -786,6 +786,53 @@
     "srpm:mise-2026.12.18-1.fc45.src.rpm@sha256:43de06dc06b99b851e3ac35626eed9f8e78fb6544504efa8b3ab035d4d386c46"
    ]
   },
+  "moult": {
+   "assets": {
+    "moult-0.2.4-1.20261226git661fa02.mink.fc45.x86_64.rpm": "moult-0.2.4-1.20261226git661fa02.mink.fc45.x86_64.00449aad.rpm",
+    "moult-qt5-0.2.4-1.20261226git661fa02.mink.fc45.x86_64.rpm": "moult-qt5-0.2.4-1.20261226git661fa02.mink.fc45.x86_64.8da0723f.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "aa1384c538c11fe0bfecc1ddadfde69f507f238e95b9fa3ed48dcbce2c8300a3",
+   "helpers": 1,
+   "links": {
+    "kf5-kconfig-devel": "5.116.0",
+    "kf5-kconfigwidgets-devel": "5.116.0",
+    "kf5-kiconthemes-devel": "5.116.0",
+    "kf6-kcolorscheme-devel": "6.33.0",
+    "kf6-kconfig-devel": "6.33.0",
+    "kf6-kiconthemes-devel": "6.33.0",
+    "qt5-qtbase-devel": "5.15.18",
+    "qt5-qtbase-private-devel": "5.15.18",
+    "qt5-qtbase-static": "5.15.18",
+    "qt5-qtquickcontrols2-devel": "5.15.18",
+    "qt6-qtbase-devel": "6.12.1",
+    "qt6-qtbase-private-devel": "6.12.1",
+    "qt6-qtdeclarative-devel": "6.12.1"
+   },
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "53e8ba5acaaaf0f1439fc75d08b537c0653a1360c627dfff0c70f9b497a98e28",
+   "republish": {},
+   "rpms": [
+    [
+     "moult",
+     "0.2.4",
+     "x86_64",
+     "20261226git661fa02"
+    ],
+    [
+     "moult-qt5",
+     "0.2.4",
+     "x86_64",
+     "20261226git661fa02"
+    ]
+   ],
+   "source": [
+    "anarchy:moult=1948c145d1407704d73e5687d68ecc295b1ad186"
+   ]
+  },
   "nerdctl": {
    "assets": {
     "nerdctl-2.4.5-1.mink.fc45.x86_64.rpm": "nerdctl-2.4.5-1.mink.fc45.x86_64.c7e721ca.rpm"
@@ -878,29 +925,29 @@
   },
   "nvim": {
    "assets": {
-    "anarchy-nvim-2026.12.16-2.git3914503.mink.fc45.x86_64.rpm": "anarchy-nvim-2026.12.16-2.git3914503.mink.fc45.x86_64.c6126fee.rpm"
+    "anarchy-nvim-2026.12.26-1.git842a3a7.mink.fc45.x86_64.rpm": "anarchy-nvim-2026.12.26-1.git842a3a7.mink.fc45.x86_64.d8ae3d82.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "c4b3cc0be9aaf3593322f8d999f2b0217134f8a23281ca52a73276c47eadab73",
+   "fingerprint": "5959d38ef618bfd6c3a6849fe9e3fbbbfb189b23b6d8c3d20c2935cd34d5d85a",
    "helpers": 1,
    "links": {},
-   "n": 2,
+   "n": 1,
    "reasons": [
-    "recipe changed",
-    "pin moved"
+    "new upstream version: anarchy-nvim 2026.12.16 \u2192 2026.12.26",
+    "recipe changed"
    ],
-   "recipe": "376396c69af6f5b3da83941fc19d9bf937b9e837a8e34d932accd6f53dfe476b",
+   "recipe": "32f2d9f0081795a218f848753e8b9b870f960e40671235bb6b1bf88e69d97c1e",
    "republish": {},
    "rpms": [
     [
      "anarchy-nvim",
-     "2026.12.16",
+     "2026.12.26",
      "x86_64",
-     "git3914503"
+     "git842a3a7"
     ]
    ],
    "source": [
-    "anarchy:nvim=5f6cf8e0d2e1db211204f0d4ef6ac30f8f8d5953"
+    "anarchy:nvim=9dceb11fedace75798f152d65feb8242395b1115"
    ]
   },
   "ollama": {
@@ -1143,53 +1190,6 @@
    "rpms": [],
    "source": []
   },
-  "qtengine": {
-   "assets": {
-    "qtengine-0.2.4-7.mink.fc45.x86_64.rpm": "qtengine-0.2.4-7.mink.fc45.x86_64.83f4c496.rpm",
-    "qtengine-qt5-0.2.4-7.mink.fc45.x86_64.rpm": "qtengine-qt5-0.2.4-7.mink.fc45.x86_64.a239943d.rpm"
-   },
-   "closure_ok": true,
-   "fingerprint": "8e1dcef7e5edd323943551cdd4bb7563e26fb0fd0f5ae3bbbbaf2fa49598b1e7",
-   "helpers": 1,
-   "links": {
-    "kf5-kconfig-devel": "5.116.0",
-    "kf5-kconfigwidgets-devel": "5.116.0",
-    "kf5-kiconthemes-devel": "5.116.0",
-    "kf6-kcolorscheme-devel": "6.33.0",
-    "kf6-kconfig-devel": "6.33.0",
-    "kf6-kiconthemes-devel": "6.33.0",
-    "qt5-qtbase-devel": "5.15.18",
-    "qt5-qtbase-private-devel": "5.15.18",
-    "qt5-qtbase-static": "5.15.18",
-    "qt5-qtquickcontrols2-devel": "5.15.18",
-    "qt6-qtbase-devel": "6.12.1",
-    "qt6-qtbase-private-devel": "6.12.1",
-    "qt6-qtdeclarative-devel": "6.12.1"
-   },
-   "n": 7,
-   "reasons": [
-    "recipe changed"
-   ],
-   "recipe": "be0425a15f8f9d41854029b9a52ddc09fecee85bf37b03a4ed1883d87dcfc072",
-   "republish": {},
-   "rpms": [
-    [
-     "qtengine",
-     "0.2.4",
-     "x86_64",
-     ""
-    ],
-    [
-     "qtengine-qt5",
-     "0.2.4",
-     "x86_64",
-     ""
-    ]
-   ],
-   "source": [
-    "tarball:https://github.com/kossLAN/qtengine/archive/refs/tags/0.2.4.tar.gz@sha256:8f70dd48c7c2d6d897a1cc023a5436574cfdc288be4f5c0648c6474dd0b4ce87"
-   ]
-  },
   "resources": {
    "assets": {
     "resources-1.10.2-5.mink.fc45.x86_64.rpm": "resources-1.10.2-5.mink.fc45.x86_64.5ea61404.rpm"
@@ -1315,10 +1315,10 @@
   },
   "stash": {
    "assets": {
-    "stash-0.8.7-9.20261225git6c071c1.mink.fc45.x86_64.rpm": "stash-0.8.7-9.20261225git6c071c1.mink.fc45.x86_64.43e7c264.rpm"
+    "stash-0.8.7-10.20261226git3e77e79.mink.fc45.x86_64.rpm": "stash-0.8.7-10.20261226git3e77e79.mink.fc45.x86_64.c370a233.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "833e476249d69636f3b8bea35983c2b9f7574668295138b4504e523cec1ac848",
+   "fingerprint": "d139f71ea7c9971c7faa369ee4a51325accb098c284f7356cbe4104f3693ee4f",
    "helpers": 1,
    "links": {
     "fontconfig-devel": "2.18.4",
@@ -1329,7 +1329,7 @@
     "wayland-devel": "1.26.0",
     "zlib-ng-compat-devel": "2.3.3"
    },
-   "n": 9,
+   "n": 10,
    "reasons": [
     "pin moved"
    ],
@@ -1340,11 +1340,11 @@
      "stash",
      "0.8.7",
      "x86_64",
-     "20261225git6c071c1"
+     "20261226git3e77e79"
     ]
    ],
    "source": [
-    "anarchy:stash=385c4926fd2498a6a2a0b8d1a6a0fb801dd73083"
+    "anarchy:stash=a6cf421a16c8e42682fe6cf4a1f065b1b5ed70ff"
    ]
   },
   "try": {
