@@ -153,16 +153,16 @@
   },
   "den": {
    "assets": {
-    "den-1.8.0-2.20261226git3e77e79.mink.fc45.x86_64.rpm": "den-1.8.0-2.20261226git3e77e79.mink.fc45.x86_64.74d23c40.rpm"
+    "den-1.8.0-3.20261226git6a2f2c5.mink.fc45.x86_64.rpm": "den-1.8.0-3.20261226git6a2f2c5.mink.fc45.x86_64.a0c339fb.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "192b9005b4e4df148a425ad98d81a83dcab0c33eec01a6713e37c5444bb8ae70",
+   "fingerprint": "5bab7420a1174913075b8ca67773bf2f975952e95d425d24874cb3d105ad9175",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 2,
+   "n": 3,
    "reasons": [
     "pin moved"
    ],
@@ -173,11 +173,11 @@
      "den",
      "1.8.0",
      "x86_64",
-     "20261226git3e77e79"
+     "20261226git6a2f2c5"
     ]
    ],
    "source": [
-    "anarchy:den=daba8d2a47fc91fd20975e6740892c6845ce12e9"
+    "anarchy:den=3eca6d96faa22333792484aaf75fb76b5f74f97e"
    ]
   },
   "disktree": {
@@ -760,30 +760,30 @@
   },
   "mise": {
    "assets": {
-    "mise-2026.12.18-1.mink.fc45.x86_64.rpm": "mise-2026.12.18-1.mink.fc45.x86_64.4edf9e7c.rpm"
+    "mise-2026.12.19-1.mink.fc45.x86_64.rpm": "mise-2026.12.19-1.mink.fc45.x86_64.779fe237.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "dad631d4a97187df6c9b650675f0e46a825b516a7a302c0488bcbfdf22f37228",
+   "fingerprint": "f32de34d13608add69c68fe0b3c38d7e1df39f437c1efaf5dd15facfc07d2bda",
    "helpers": 1,
    "links": {
     "openssl-devel": "4.0.4"
    },
    "n": 1,
    "reasons": [
-    "new upstream version: mise 2026.12.17 \u2192 2026.12.18"
+    "new upstream version: mise 2026.12.18 \u2192 2026.12.19"
    ],
    "recipe": "6bea06b6d8787ed5d86cca0e9da7508162cf0be6797a42c887f58a3deacdba61",
    "republish": {},
    "rpms": [
     [
      "mise",
-     "2026.12.18",
+     "2026.12.19",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "srpm:mise-2026.12.18-1.fc45.src.rpm@sha256:43de06dc06b99b851e3ac35626eed9f8e78fb6544504efa8b3ab035d4d386c46"
+    "srpm:mise-2026.12.19-1.fc45.src.rpm@sha256:8366d101b7504d00785adff826a41df106007e10f5f15e5e59de992783221bc3"
    ]
   },
   "moult": {
@@ -1345,6 +1345,35 @@
    ],
    "source": [
     "anarchy:stash=a6cf421a16c8e42682fe6cf4a1f065b1b5ed70ff"
+   ]
+  },
+  "trail": {
+   "assets": {
+    "trail-0.1.0-1.20261226git52b2571.mink.fc45.x86_64.rpm": "trail-0.1.0-1.20261226git52b2571.mink.fc45.x86_64.52725ebd.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "ed0eddef6218d72d5bf52ce9acad5104bc5aed9a8d6cee84fe8a8e91d74a662b",
+   "helpers": 1,
+   "links": {
+    "qt6-qtbase-devel": "6.12.1",
+    "qt6-qtdeclarative-devel": "6.12.1"
+   },
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "7a3387c75e721c4e5f800e5d8ba07b9a45cbe428a9095e1fde1731c985538fd1",
+   "republish": {},
+   "rpms": [
+    [
+     "trail",
+     "0.1.0",
+     "x86_64",
+     "20261226git52b2571"
+    ]
+   ],
+   "source": [
+    "anarchy:trail=76a743f2b56221ebd3d55c2c3b18e78dff64274c"
    ]
   },
   "try": {
