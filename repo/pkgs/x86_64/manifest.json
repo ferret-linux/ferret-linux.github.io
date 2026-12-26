@@ -1422,12 +1422,12 @@
   },
   "voxtype": {
    "assets": {
-    "voxtype-1.4.1-1.mink.fc45.x86_64.rpm": "voxtype-1.4.1-1.mink.fc45.x86_64.c9508c68.rpm",
-    "voxtype-meetings-gtk4-1.4.1-1.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-1.4.1-1.mink.fc45.x86_64.15aed4ce.rpm",
-    "voxtype-osd-gtk4-1.4.1-1.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-1.4.1-1.mink.fc45.x86_64.86f16d03.rpm"
+    "voxtype-1.4.1-2.mink.fc45.x86_64.rpm": "voxtype-1.4.1-2.mink.fc45.x86_64.41aeb0c3.rpm",
+    "voxtype-meetings-gtk4-1.4.1-2.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-1.4.1-2.mink.fc45.x86_64.82d0d2c5.rpm",
+    "voxtype-osd-gtk4-1.4.1-2.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-1.4.1-2.mink.fc45.x86_64.fef44b1e.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "7e53ba6846bddd7d8a5d5414d1150b79100d580d91d9b5c476b6dcbe5be2fe60",
+   "fingerprint": "5fd0678d121e78290145152df91d4b82ad2344672bdfe0dda41800d24ba177d8",
    "helpers": 1,
    "links": {
     "alsa-lib-devel": "1.2.16.1",
@@ -1437,13 +1437,11 @@
     "spirv-headers-devel": "1.5.5",
     "vulkan-loader-devel": "1.4.363.0"
    },
-   "n": 1,
+   "n": 2,
    "reasons": [
-    "new upstream version: voxtype 1.4.0 \u2192 1.4.1",
-    "new upstream version: voxtype-osd-gtk4 1.4.0 \u2192 1.4.1",
-    "new upstream version: voxtype-meetings-gtk4 1.4.0 \u2192 1.4.1"
+    "recipe changed"
    ],
-   "recipe": "02962074ff1fb5ce6d05695fdab88e6f53f13b11fe087bde7b132644e9392b9d",
+   "recipe": "1a1d01b5da6c2a9844c2989dab21909c8beef0c6140e836540b3270fe70899e5",
    "republish": {},
    "rpms": [
     [
