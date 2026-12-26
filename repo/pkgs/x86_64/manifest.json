@@ -2,23 +2,18 @@
  "packages": {
   "albino": {
    "assets": {
-    "albino-5.1.0-1.20261225gitbd74afc.mink.fc45.x86_64.rpm": "albino-5.1.0-1.20261225gitbd74afc.mink.fc45.x86_64.5ed8c27c.rpm"
+    "albino-5.1.0-2.20261226git349cc39.mink.fc45.x86_64.rpm": "albino-5.1.0-2.20261226git349cc39.mink.fc45.x86_64.a60c9d71.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "a8566c37f014d6433b25e219d69cc295e2a77cf70b36e489dedfcaeb391b295f",
+   "fingerprint": "21ce85451521f790eacb4b0d72c35db7f78657c3cd1d69bda605f621224a5555",
    "helpers": 1,
    "links": {
     "gtk4-devel": "4.24.2",
     "webkitgtk6.0-devel": "2.54.5"
    },
-   "n": 1,
+   "n": 2,
    "reasons": [
-    "new upstream version: albino 4.33.0 \u2192 5.1.0",
-    "library moved: gtk3-devel 3.24.52 \u2192 none",
-    "library moved: gtk4-devel none \u2192 4.24.2",
-    "library moved: webkit2gtk4.1-devel 2.54.5 \u2192 none",
-    "library moved: webkitgtk6.0-devel none \u2192 2.54.5",
-    "recipe changed"
+    "pin moved"
    ],
    "recipe": "e06998488a6d3a3d2093e5f0ae0d961faa2af476a30fa2cea6c484905480aa96",
    "republish": {},
@@ -27,11 +22,11 @@
      "albino",
      "5.1.0",
      "x86_64",
-     "20261225gitbd74afc"
+     "20261226git349cc39"
     ]
    ],
    "source": [
-    "anarchy:albino=a6b1b6455633638fc28117074f20fec5f8ac3bf5"
+    "anarchy:albino=8f6f581ee44f8d41ca18f8fd73f00a2b1b6623e0"
    ]
   },
   "asdcontrol": {
@@ -153,16 +148,16 @@
   },
   "den": {
    "assets": {
-    "den-1.8.0-3.20261226git6a2f2c5.mink.fc45.x86_64.rpm": "den-1.8.0-3.20261226git6a2f2c5.mink.fc45.x86_64.a0c339fb.rpm"
+    "den-1.8.0-4.20261226git5537a6c.mink.fc45.x86_64.rpm": "den-1.8.0-4.20261226git5537a6c.mink.fc45.x86_64.bd5f905b.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "5bab7420a1174913075b8ca67773bf2f975952e95d425d24874cb3d105ad9175",
+   "fingerprint": "252a36d10b6fe7c8b84e850b686b7f56fa19085aacb0586b8e6e4e5073740bd9",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
     "pin moved"
    ],
@@ -173,11 +168,11 @@
      "den",
      "1.8.0",
      "x86_64",
-     "20261226git6a2f2c5"
+     "20261226git5537a6c"
     ]
    ],
    "source": [
-    "anarchy:den=3eca6d96faa22333792484aaf75fb76b5f74f97e"
+    "anarchy:den=99f1d04def20263a98c446cdf4329c16690b31a6"
    ]
   },
   "disktree": {
@@ -1315,10 +1310,10 @@
   },
   "stash": {
    "assets": {
-    "stash-0.8.7-10.20261226git3e77e79.mink.fc45.x86_64.rpm": "stash-0.8.7-10.20261226git3e77e79.mink.fc45.x86_64.c370a233.rpm"
+    "stash-0.8.7-11.20261226gitb63dcdf.mink.fc45.x86_64.rpm": "stash-0.8.7-11.20261226gitb63dcdf.mink.fc45.x86_64.6d756a17.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "d139f71ea7c9971c7faa369ee4a51325accb098c284f7356cbe4104f3693ee4f",
+   "fingerprint": "23a5a6e404a728c04b4852152ff3c501de000f865393394674a44c1724626179",
    "helpers": 1,
    "links": {
     "fontconfig-devel": "2.18.4",
@@ -1329,7 +1324,7 @@
     "wayland-devel": "1.26.0",
     "zlib-ng-compat-devel": "2.3.3"
    },
-   "n": 10,
+   "n": 11,
    "reasons": [
     "pin moved"
    ],
@@ -1340,27 +1335,27 @@
      "stash",
      "0.8.7",
      "x86_64",
-     "20261226git3e77e79"
+     "20261226gitb63dcdf"
     ]
    ],
    "source": [
-    "anarchy:stash=a6cf421a16c8e42682fe6cf4a1f065b1b5ed70ff"
+    "anarchy:stash=9008f5a76542a1aff2159ea9fd80306f71a26324"
    ]
   },
   "trail": {
    "assets": {
-    "trail-0.1.0-1.20261226git52b2571.mink.fc45.x86_64.rpm": "trail-0.1.0-1.20261226git52b2571.mink.fc45.x86_64.52725ebd.rpm"
+    "trail-0.1.0-2.20261226gita3bec9d.mink.fc45.x86_64.rpm": "trail-0.1.0-2.20261226gita3bec9d.mink.fc45.x86_64.f3a11a95.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "ed0eddef6218d72d5bf52ce9acad5104bc5aed9a8d6cee84fe8a8e91d74a662b",
+   "fingerprint": "93f71599e874d884b1bc8d7710b76625836ca88a506188395bee5c1a91fca5bf",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 1,
+   "n": 2,
    "reasons": [
-    "new package"
+    "pin moved"
    ],
    "recipe": "7a3387c75e721c4e5f800e5d8ba07b9a45cbe428a9095e1fde1731c985538fd1",
    "republish": {},
@@ -1369,11 +1364,11 @@
      "trail",
      "0.1.0",
      "x86_64",
-     "20261226git52b2571"
+     "20261226gita3bec9d"
     ]
    ],
    "source": [
-    "anarchy:trail=76a743f2b56221ebd3d55c2c3b18e78dff64274c"
+    "anarchy:trail=7eb3eae6173ad099db7eeceb82acc242e15b2c5c"
    ]
   },
   "try": {
