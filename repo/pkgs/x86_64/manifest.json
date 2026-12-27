@@ -1446,12 +1446,12 @@
   },
   "voxtype": {
    "assets": {
-    "voxtype-1.4.1-2.mink.fc45.x86_64.rpm": "voxtype-1.4.1-2.mink.fc45.x86_64.41aeb0c3.rpm",
-    "voxtype-meetings-gtk4-1.4.1-2.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-1.4.1-2.mink.fc45.x86_64.82d0d2c5.rpm",
-    "voxtype-osd-gtk4-1.4.1-2.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-1.4.1-2.mink.fc45.x86_64.fef44b1e.rpm"
+    "voxtype-1.4.3-1.mink.fc45.x86_64.rpm": "voxtype-1.4.3-1.mink.fc45.x86_64.d1257c86.rpm",
+    "voxtype-meetings-gtk4-1.4.3-1.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-1.4.3-1.mink.fc45.x86_64.f72f6b99.rpm",
+    "voxtype-osd-gtk4-1.4.3-1.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-1.4.3-1.mink.fc45.x86_64.afaa8d60.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "5fd0678d121e78290145152df91d4b82ad2344672bdfe0dda41800d24ba177d8",
+   "fingerprint": "ee2851c2df6089a427d8aba365d28eec218484770ef7415566011e4a02739385",
    "helpers": 1,
    "links": {
     "alsa-lib-devel": "1.2.16.1",
@@ -1461,34 +1461,36 @@
     "spirv-headers-devel": "1.5.5",
     "vulkan-loader-devel": "1.4.363.0"
    },
-   "n": 2,
+   "n": 1,
    "reasons": [
-    "recipe changed"
+    "new upstream version: voxtype 1.4.1 \u2192 1.4.3",
+    "new upstream version: voxtype-osd-gtk4 1.4.1 \u2192 1.4.3",
+    "new upstream version: voxtype-meetings-gtk4 1.4.1 \u2192 1.4.3"
    ],
    "recipe": "1a1d01b5da6c2a9844c2989dab21909c8beef0c6140e836540b3270fe70899e5",
    "republish": {},
    "rpms": [
     [
      "voxtype",
-     "1.4.1",
+     "1.4.3",
      "x86_64",
      ""
     ],
     [
      "voxtype-osd-gtk4",
-     "1.4.1",
+     "1.4.3",
      "x86_64",
      ""
     ],
     [
      "voxtype-meetings-gtk4",
-     "1.4.1",
+     "1.4.3",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "tarball:https://github.com/peteonrails/voxtype/archive/refs/tags/v1.4.1.tar.gz@sha256:f14c2ac68dec1d191ddc0fc079935ff156d8479bee384c46c3037174536b3a7f"
+    "tarball:https://github.com/peteonrails/voxtype/archive/refs/tags/v1.4.3.tar.gz@sha256:afea4f9c50fe1488fb275112b8dec9ffdb00d7473842fc84d00a19765563e273"
    ]
   },
   "warren": {
