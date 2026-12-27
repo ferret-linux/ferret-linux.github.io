@@ -113,10 +113,10 @@
   },
   "collar": {
    "assets": {
-    "collar-0.7.4-8.hypr0.57.2_5.20261216git2793162.mink.fc45.x86_64.rpm": "collar-0.7.4-8.hypr0.57.2_5.20261216git2793162.mink.fc45.x86_64.078e6db2.rpm"
+    "collar-0.7.4-9.hypr0.57.2_5.20261226git9550383.mink.fc45.x86_64.rpm": "collar-0.7.4-9.hypr0.57.2_5.20261226git9550383.mink.fc45.x86_64.283da7e4.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "134f17917730f5ebdf74064cd72cace87b9332c35d0dbc1886fb7dbcbf90ed8e",
+   "fingerprint": "ac795270c7979a96c120d4f805f3fff3231f41d0aa52815be8b7d768f5f337f0",
    "helpers": 1,
    "links": {
     "hyprgraphics-devel": "0.9.0",
@@ -128,9 +128,9 @@
     "systemd-devel": "262.2",
     "wayland-devel": "1.26.0"
    },
-   "n": 8,
+   "n": 9,
    "reasons": [
-    "build inputs changed"
+    "pin moved"
    ],
    "recipe": "33428324eb0cb57da6cb5605267459ceb098a9e6e9df7eae705baa4f9cd48a4d",
    "republish": {},
@@ -139,25 +139,25 @@
      "collar",
      "0.7.4",
      "x86_64",
-     "hypr0.57.2_5.20261216git2793162"
+     "hypr0.57.2_5.20261226git9550383"
     ]
    ],
    "source": [
-    "anarchy:collar=56c11dff0293735364498dbe3063e318e2e78338"
+    "anarchy:collar=1aa5047edb5e9f992437c9bd93ead383c3e196e6"
    ]
   },
   "den": {
    "assets": {
-    "den-1.8.0-4.20261226git5537a6c.mink.fc45.x86_64.rpm": "den-1.8.0-4.20261226git5537a6c.mink.fc45.x86_64.bd5f905b.rpm"
+    "den-1.8.0-5.20261227git233c30e.mink.fc45.x86_64.rpm": "den-1.8.0-5.20261227git233c30e.mink.fc45.x86_64.7720cfbc.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "252a36d10b6fe7c8b84e850b686b7f56fa19085aacb0586b8e6e4e5073740bd9",
+   "fingerprint": "8c681c0b1eb6f696ac68c81ffb3b4c40824f3dd9217189b3fd6ae18c6cb84658",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 4,
+   "n": 5,
    "reasons": [
     "pin moved"
    ],
@@ -168,11 +168,11 @@
      "den",
      "1.8.0",
      "x86_64",
-     "20261226git5537a6c"
+     "20261227git233c30e"
     ]
    ],
    "source": [
-    "anarchy:den=99f1d04def20263a98c446cdf4329c16690b31a6"
+    "anarchy:den=4c2dbb599db6838b3e263a6c1d9eb008deab10d7"
    ]
   },
   "disktree": {
@@ -529,12 +529,12 @@
   },
   "kit": {
    "assets": {
-    "kit-background-0.1.0-7.20261219git3f79303.mink.fc45.x86_64.rpm": "kit-background-0.1.0-7.20261219git3f79303.mink.fc45.x86_64.2bdcff6c.rpm",
-    "kit-launcher-0.1.2-7.20261219git3f79303.mink.fc45.x86_64.rpm": "kit-launcher-0.1.2-7.20261219git3f79303.mink.fc45.x86_64.01820f1c.rpm",
-    "kit-status-0.1.2-7.20261219git3f79303.mink.fc45.x86_64.rpm": "kit-status-0.1.2-7.20261219git3f79303.mink.fc45.x86_64.bc2be38c.rpm"
+    "kit-background-0.1.0-8.20261226git5ab601d.mink.fc45.x86_64.rpm": "kit-background-0.1.0-8.20261226git5ab601d.mink.fc45.x86_64.1c929445.rpm",
+    "kit-launcher-0.1.2-8.20261226git5ab601d.mink.fc45.x86_64.rpm": "kit-launcher-0.1.2-8.20261226git5ab601d.mink.fc45.x86_64.b8062329.rpm",
+    "kit-status-0.1.2-8.20261226git5ab601d.mink.fc45.x86_64.rpm": "kit-status-0.1.2-8.20261226git5ab601d.mink.fc45.x86_64.bc58e0b0.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "8b31d165b8d874ab747a4fb0ef02042ea2deae4396c0577bab4e5aa000ecaf5e",
+   "fingerprint": "556d4886d4d911f22da6a746a6da9f93b53da17dce4d5ed2a70127dbb95fcbeb",
    "helpers": 1,
    "links": {
     "freetype-devel": "2.14.3",
@@ -543,7 +543,7 @@
     "wayland-devel": "1.26.0",
     "wayland-protocols-devel": "1.50"
    },
-   "n": 7,
+   "n": 8,
    "reasons": [
     "pin moved"
    ],
@@ -554,23 +554,23 @@
      "kit-background",
      "0.1.0",
      "x86_64",
-     "20261219git3f79303"
+     "20261226git5ab601d"
     ],
     [
      "kit-launcher",
      "0.1.2",
      "x86_64",
-     "20261219git3f79303"
+     "20261226git5ab601d"
     ],
     [
      "kit-status",
      "0.1.2",
      "x86_64",
-     "20261219git3f79303"
+     "20261226git5ab601d"
     ]
    ],
    "source": [
-    "anarchy:kit=e309b860ef14162c6ff9a68e6354c928dc9e28a9"
+    "anarchy:kit=2ffa352f962fbbfe370c77211f40fbbf6f50d066"
    ]
   },
   "kitty": {
@@ -1025,6 +1025,45 @@
     "anarchy:pelt=198e78ec49c047fe8f323746031b092518795ed9"
    ]
   },
+  "perk": {
+   "assets": {
+    "perk-0.1.0-1.hypr0.57.2_5.20261227git5205404.mink.fc45.x86_64.rpm": "perk-0.1.0-1.hypr0.57.2_5.20261227git5205404.mink.fc45.x86_64.f828c78b.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "2f40a34e918e2b9fccb5504be6d84feaf1047ae0db13ddcdb78c36c09cc30991",
+   "helpers": 1,
+   "links": {
+    "cairo-devel": "1.18.6",
+    "hyprcursor-devel": "0.1.14",
+    "hyprgraphics-devel": "0.9.0",
+    "hyprland-devel": "0.57.2",
+    "libXcursor-devel": "1.2.3",
+    "libdrm-devel": "2.4.134",
+    "libinput-devel": "1.33.1",
+    "librsvg2-devel": "2.63.4",
+    "libxkbcommon-devel": "1.13.1",
+    "pixman-devel": "0.46.2",
+    "systemd-devel": "262.2",
+    "wayland-devel": "1.26.0"
+   },
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "11ccdc2efa9fa733c7dbf7b51a51f7206adc8225c48317eec0801499fef20e12",
+   "republish": {},
+   "rpms": [
+    [
+     "perk",
+     "0.1.0",
+     "x86_64",
+     "hypr0.57.2_5.20261227git5205404"
+    ]
+   ],
+   "source": [
+    "anarchy:perk=9bf4d8eb2affbc5ef9703283859a9f8ccdb25a87"
+   ]
+  },
   "pi-coding-agent": {
    "assets": {
     "pi-coding-agent-1.12.0-1.mink.fc45.x86_64.rpm": "pi-coding-agent-1.12.0-1.mink.fc45.x86_64.37a0644b.rpm"
@@ -1217,10 +1256,10 @@
   },
   "rouse": {
    "assets": {
-    "rouse-0.1.2-10.20261225git754e4e9.mink.fc45.x86_64.rpm": "rouse-0.1.2-10.20261225git754e4e9.mink.fc45.x86_64.d5fad1b6.rpm"
+    "rouse-0.1.2-11.20261226git81f7696.mink.fc45.x86_64.rpm": "rouse-0.1.2-11.20261226git81f7696.mink.fc45.x86_64.f5fb24c8.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "3b1a8cf5b5834f90cce7a63a50d5e089dcaf17c5f309d633247d563789b9e522",
+   "fingerprint": "14bbae827fa506df62d841abe2ecb8fb28372b64a362f75c74b61d786026bfb3",
    "helpers": 1,
    "links": {
     "freetype-devel": "2.14.3",
@@ -1229,7 +1268,7 @@
     "libxkbcommon-devel": "1.13.1",
     "systemd-devel": "262.2"
    },
-   "n": 10,
+   "n": 11,
    "reasons": [
     "pin moved"
    ],
@@ -1240,11 +1279,11 @@
      "rouse",
      "0.1.2",
      "x86_64",
-     "20261225git754e4e9"
+     "20261226git81f7696"
     ]
    ],
    "source": [
-    "anarchy:rouse=5caf9a191667301ad5b95c56d596175428033863"
+    "anarchy:rouse=44e8a38d19783d4dd0fb830fed23af8ef003fc89"
    ]
   },
   "snare": {
