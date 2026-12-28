@@ -57,28 +57,28 @@
   },
   "brew-helpers": {
    "assets": {
-    "brew-helpers-7.0.22-1.mink.fc45.x86_64.rpm": "brew-helpers-7.0.22-1.mink.fc45.x86_64.8eab36db.rpm"
+    "brew-helpers-7.0.23-1.mink.fc45.x86_64.rpm": "brew-helpers-7.0.23-1.mink.fc45.x86_64.bd2724ae.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "95e1b1c426e65bf4711c34ae778dffc951664da3f8048fa23ee8701de77044ea",
+   "fingerprint": "aac0fa883fbd9e31a217ffbb346c413a0167b97532a8c8c1285a92a2fd44b411",
    "helpers": 1,
    "links": {},
    "n": 1,
    "reasons": [
-    "new upstream version: brew-helpers 7.0.21 \u2192 7.0.22"
+    "new upstream version: brew-helpers 7.0.22 \u2192 7.0.23"
    ],
    "recipe": "510068ea0876d0db636aacdce373bc2c884d1a86a0d8d8000e91c7e5203560e4",
    "republish": {},
    "rpms": [
     [
      "brew-helpers",
-     "7.0.22",
+     "7.0.23",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "git:https://github.com/Homebrew/brew.git@32a8866f741cf6a8768c5ce368005f2c52a9b1f0"
+    "git:https://github.com/Homebrew/brew.git@e6713d7a42fd22bcc85260a69b1cb77f6b415bdb"
    ]
   },
   "burrow": {
@@ -113,7 +113,7 @@
   },
   "collar": {
    "assets": {
-    "collar-0.7.4-10.hypr0.57.2_5.20261228git151095f.mink.fc45.x86_64.rpm": "collar-0.7.4-10.hypr0.57.2_5.20261228git151095f.mink.fc45.x86_64.44a418d6.rpm"
+    "collar-0.7.4-10.hypr0.57.2_5.20261228git151095f.mink.fc45.x86_64.rpm": "collar-0.7.4-10.hypr0.57.2_5.20261228git151095f.mink.fc45.x86_64.7b57245b.rpm"
    },
    "closure_ok": true,
    "fingerprint": "e6bec62ab8f285f75a17818fdcba194d784c184b4e25240656c859d173d768a3",
@@ -148,7 +148,7 @@
   },
   "den": {
    "assets": {
-    "den-1.8.0-8.20261228git74b1554.mink.fc45.x86_64.rpm": "den-1.8.0-8.20261228git74b1554.mink.fc45.x86_64.5968fa32.rpm"
+    "den-1.8.0-8.20261228git74b1554.mink.fc45.x86_64.rpm": "den-1.8.0-8.20261228git74b1554.mink.fc45.x86_64.ed7068d1.rpm"
    },
    "closure_ok": true,
    "fingerprint": "916ce17afddc9c0074c0924b4363db953f612b2c9f8aa173aac1aa809fd9f411",
@@ -557,9 +557,9 @@
   },
   "kit": {
    "assets": {
-    "kit-background-0.1.0-9.20261228gitc101f88.mink.fc45.x86_64.rpm": "kit-background-0.1.0-9.20261228gitc101f88.mink.fc45.x86_64.15af6140.rpm",
-    "kit-launcher-0.1.2-9.20261228gitc101f88.mink.fc45.x86_64.rpm": "kit-launcher-0.1.2-9.20261228gitc101f88.mink.fc45.x86_64.e55ab8d9.rpm",
-    "kit-status-0.1.2-9.20261228gitc101f88.mink.fc45.x86_64.rpm": "kit-status-0.1.2-9.20261228gitc101f88.mink.fc45.x86_64.38fedc73.rpm"
+    "kit-background-0.1.0-9.20261228gitc101f88.mink.fc45.x86_64.rpm": "kit-background-0.1.0-9.20261228gitc101f88.mink.fc45.x86_64.ba6915eb.rpm",
+    "kit-launcher-0.1.2-9.20261228gitc101f88.mink.fc45.x86_64.rpm": "kit-launcher-0.1.2-9.20261228gitc101f88.mink.fc45.x86_64.9e382cd9.rpm",
+    "kit-status-0.1.2-9.20261228gitc101f88.mink.fc45.x86_64.rpm": "kit-status-0.1.2-9.20261228gitc101f88.mink.fc45.x86_64.c5934fdd.rpm"
    },
    "closure_ok": true,
    "fingerprint": "198cebca916d0c159acd09b65cd8a1f051fea840d41e3230493643b0954a6387",
@@ -783,7 +783,7 @@
   },
   "mise": {
    "assets": {
-    "mise-2026.12.21-1.mink.fc45.x86_64.rpm": "mise-2026.12.21-1.mink.fc45.x86_64.b88df855.rpm"
+    "mise-2026.12.21-1.mink.fc45.x86_64.rpm": "mise-2026.12.21-1.mink.fc45.x86_64.e60bfb65.rpm"
    },
    "closure_ok": true,
    "fingerprint": "8a9d6b0201886ce86651b92614d87dea10db79a9b8b903311f0e0f46458f7f51",
@@ -1284,7 +1284,7 @@
   },
   "roam": {
    "assets": {
-    "roam-0.1.0-1.hypr0.57.2_5.20261228gitd6d5491.mink.fc45.x86_64.rpm": "roam-0.1.0-1.hypr0.57.2_5.20261228gitd6d5491.mink.fc45.x86_64.030a964f.rpm"
+    "roam-0.1.0-1.hypr0.57.2_5.20261228gitd6d5491.mink.fc45.x86_64.rpm": "roam-0.1.0-1.hypr0.57.2_5.20261228gitd6d5491.mink.fc45.x86_64.53a01729.rpm"
    },
    "closure_ok": true,
    "fingerprint": "dfb102fbe1bd59d4246baa0c5e34aac0c9f760ecee35ebf48067e2d12fab6f30",
