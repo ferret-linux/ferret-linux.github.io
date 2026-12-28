@@ -148,16 +148,16 @@
   },
   "den": {
    "assets": {
-    "den-1.8.0-6.20261227gitc19dfa5.mink.fc45.x86_64.rpm": "den-1.8.0-6.20261227gitc19dfa5.mink.fc45.x86_64.57ff48ac.rpm"
+    "den-1.8.0-7.20261228gitd59a7ac.mink.fc45.x86_64.rpm": "den-1.8.0-7.20261228gitd59a7ac.mink.fc45.x86_64.2224adf6.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "63e827eb175bbc168a2e33548d012d74ee667da2a4e4a606180489ed7ec25959",
+   "fingerprint": "ce4e30842000e4d9fa3d7a43f9457633e9e19a4b50d3036eb4a9c8974d6cb3c3",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 6,
+   "n": 7,
    "reasons": [
     "pin moved"
    ],
@@ -168,11 +168,11 @@
      "den",
      "1.8.0",
      "x86_64",
-     "20261227gitc19dfa5"
+     "20261228gitd59a7ac"
     ]
    ],
    "source": [
-    "anarchy:den=6d5773f142ad77f6db1df1fe943b032ff856c526"
+    "anarchy:den=b8f3bb0fb2320715f782653aabe4f9ca8ae4e4fd"
    ]
   },
   "disktree": {
@@ -525,6 +525,34 @@
    ],
    "source": [
     "git:https://github.com/zabbly/incus-ui-canonical.git@2ac4a0a6f4a9c9d02ae2424b49fa5258d011902e"
+   ]
+  },
+  "jill": {
+   "assets": {
+    "jill-0.1.0-1.20261228gite0ecad2.mink.fc45.x86_64.rpm": "jill-0.1.0-1.20261228gite0ecad2.mink.fc45.x86_64.9a7616a6.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "0e5956096e6ba1e176eb3c7c6da30ecae87ec82ee3eb2f1516df2910103dbc86",
+   "helpers": 1,
+   "links": {
+    "sqlite-devel": "3.54.1"
+   },
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "48ad20f6788ac694d990ef23a80ce022edee11b2a26706f662e195faa4b5b78a",
+   "republish": {},
+   "rpms": [
+    [
+     "jill",
+     "0.1.0",
+     "x86_64",
+     "20261228gite0ecad2"
+    ]
+   ],
+   "source": [
+    "anarchy:jill=40a360bb689f97be9cf106327309737aabfd350e"
    ]
   },
   "kit": {
@@ -1615,33 +1643,30 @@
   },
   "wm-hyprland": {
    "assets": {
-    "aquamarine-0.16.0-1.fc45.x86_64.rpm": "aquamarine-0.16.0-1.fc45.x86_64.3356c490.rpm",
-    "gpu-screen-recorder-6.2.4-1.fc45.x86_64.rpm": "gpu-screen-recorder-6.2.4-1.fc45.x86_64.ce078541.rpm",
-    "hyprcursor-0.1.14-1.fc45.x86_64.rpm": "hyprcursor-0.1.14-1.fc45.x86_64.7ae551e9.rpm",
-    "hyprgraphics-0.9.0-1.fc45.x86_64.rpm": "hyprgraphics-0.9.0-1.fc45.x86_64.d48d039c.rpm",
-    "hyprland-0.57.2-5.fc45.x86_64.rpm": "hyprland-0.57.2-5.fc45.x86_64.714ca3a6.rpm",
-    "hyprland-guiutils-0.2.2-5.fc45.x86_64.rpm": "hyprland-guiutils-0.2.2-5.fc45.x86_64.a07cd126.rpm",
-    "hyprlang-0.6.8-4.fc45.x86_64.rpm": "hyprlang-0.6.8-4.fc45.x86_64.e50194b0.rpm",
-    "hyprpicker-0.4.8-1.fc45.x86_64.rpm": "hyprpicker-0.4.8-1.fc45.x86_64.1f71808c.rpm",
-    "hyprsunset-0.4.0-2.fc45.x86_64.rpm": "hyprsunset-0.4.0-2.fc45.x86_64.34560754.rpm",
-    "hyprtoolkit-0.9.0-1.fc45.x86_64.rpm": "hyprtoolkit-0.9.0-1.fc45.x86_64.f20a3edf.rpm",
-    "hyprutils-0.14.5-1.fc45.x86_64.rpm": "hyprutils-0.14.5-1.fc45.x86_64.33811723.rpm",
-    "hyprwire-0.3.1-3.fc45.x86_64.rpm": "hyprwire-0.3.1-3.fc45.x86_64.9ae2604e.rpm",
-    "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.3d477f9a.rpm",
-    "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.rpm": "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.ff7e81ad.rpm",
-    "uwsm-0-0.27.3-1.fc45.noarch.rpm": "uwsm-0-0.27.3-1.fc45.noarch.96df937d.rpm",
-    "xdg-desktop-portal-hyprland-1.5.0-4.fc45.x86_64.rpm": "xdg-desktop-portal-hyprland-1.5.0-4.fc45.x86_64.5fc230e2.rpm"
+    "aquamarine-0.16.0-1.fc45.x86_64.rpm": "aquamarine-0.16.0-1.fc45.x86_64.ea37a4ee.rpm",
+    "gpu-screen-recorder-6.2.4-1.fc45.x86_64.rpm": "gpu-screen-recorder-6.2.4-1.fc45.x86_64.f0cfe4b2.rpm",
+    "hyprcursor-0.1.14-1.fc45.x86_64.rpm": "hyprcursor-0.1.14-1.fc45.x86_64.810995a6.rpm",
+    "hyprgraphics-0.9.0-1.fc45.x86_64.rpm": "hyprgraphics-0.9.0-1.fc45.x86_64.bd4b62e5.rpm",
+    "hyprland-0.57.2-5.fc45.x86_64.rpm": "hyprland-0.57.2-5.fc45.x86_64.53a75cd0.rpm",
+    "hyprland-guiutils-0.2.2-5.fc45.x86_64.rpm": "hyprland-guiutils-0.2.2-5.fc45.x86_64.78d1590e.rpm",
+    "hyprlang-0.6.8-4.fc45.x86_64.rpm": "hyprlang-0.6.8-4.fc45.x86_64.77e89d45.rpm",
+    "hyprpicker-0.4.8-1.fc45.x86_64.rpm": "hyprpicker-0.4.8-1.fc45.x86_64.07987bce.rpm",
+    "hyprsunset-0.4.0-2.fc45.x86_64.rpm": "hyprsunset-0.4.0-2.fc45.x86_64.d687101b.rpm",
+    "hyprtoolkit-0.9.0-1.fc45.x86_64.rpm": "hyprtoolkit-0.9.0-1.fc45.x86_64.6b4bcfc4.rpm",
+    "hyprutils-0.14.5-1.fc45.x86_64.rpm": "hyprutils-0.14.5-1.fc45.x86_64.c2562404.rpm",
+    "hyprwire-0.3.1-3.fc45.x86_64.rpm": "hyprwire-0.3.1-3.fc45.x86_64.3fd8cb47.rpm",
+    "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.c57745f2.rpm",
+    "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.rpm": "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.b3ac878b.rpm",
+    "uwsm-0-0.28.0-1.fc45.noarch.rpm": "uwsm-0-0.28.0-1.fc45.noarch.dba923c4.rpm",
+    "xdg-desktop-portal-hyprland-1.5.0-4.fc45.x86_64.rpm": "xdg-desktop-portal-hyprland-1.5.0-4.fc45.x86_64.c6270134.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "c4b149c311340cfbfa09d3d41d77df7c25582613a0d62bc3fec5e61aa2c0c5ac",
+   "fingerprint": "74f5702c0fafd23abb9f741a32983b6d128249e46f78fc06eaecabdb81348b92",
    "helpers": 1,
    "links": {},
    "n": 0,
    "reasons": [
-    "new upstream version: hyprland-0.57.2-5.fc45.x86_64.rpm",
-    "new upstream version: hyprland-guiutils-0.2.2-5.fc45.x86_64.rpm",
-    "new upstream version: hyprtoolkit-0.9.0-1.fc45.x86_64.rpm",
-    "new upstream version: xdg-desktop-portal-hyprland-1.5.0-4.fc45.x86_64.rpm"
+    "new upstream version: uwsm-0-0.28.0-1.fc45.noarch.rpm"
    ],
    "recipe": "861e06f2f7cc26a6aed54645bfe57433d6b6ccbf9e9a32dad74d96e6f55bd2fd",
    "republish": {
@@ -1659,7 +1684,7 @@
     "hyprwire-0.3.1-3.fc45.x86_64.rpm": "3c0597261a915e207d68da479a4c2bfebf5014aa2f49188e0ae4b3307a46a1a0",
     "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "652904122e21f5683580abacb30c17cc415c91e1887785c899bc6f9130c2380a",
     "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.rpm": "9d28ce8fa8041b82ad495c2235785716c5e27c9e42873f03f3b4fd693ba477bc",
-    "uwsm-0-0.27.3-1.fc45.noarch.rpm": "3f018f533836ba710c92958ad0ce4d3f3d6f94f26110d3619f1aabbecb415f5d",
+    "uwsm-0-0.28.0-1.fc45.noarch.rpm": "4c03e10e6772c926e1d5bd1972c2107232dec54f116f219a147f2683590400fe",
     "xdg-desktop-portal-hyprland-1.5.0-4.fc45.x86_64.rpm": "2d25fb697ed3b87951d0285f15500209bf355498ceeb9dc15c85279468798703"
    },
    "rpms": [],
