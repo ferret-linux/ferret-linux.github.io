@@ -113,10 +113,10 @@
   },
   "collar": {
    "assets": {
-    "collar-0.7.4-9.hypr0.57.2_5.20261226git9550383.mink.fc45.x86_64.rpm": "collar-0.7.4-9.hypr0.57.2_5.20261226git9550383.mink.fc45.x86_64.283da7e4.rpm"
+    "collar-0.7.4-10.hypr0.57.2_5.20261228git151095f.mink.fc45.x86_64.rpm": "collar-0.7.4-10.hypr0.57.2_5.20261228git151095f.mink.fc45.x86_64.44a418d6.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "ac795270c7979a96c120d4f805f3fff3231f41d0aa52815be8b7d768f5f337f0",
+   "fingerprint": "e6bec62ab8f285f75a17818fdcba194d784c184b4e25240656c859d173d768a3",
    "helpers": 1,
    "links": {
     "hyprgraphics-devel": "0.9.0",
@@ -128,7 +128,7 @@
     "systemd-devel": "262.2",
     "wayland-devel": "1.26.0"
    },
-   "n": 9,
+   "n": 10,
    "reasons": [
     "pin moved"
    ],
@@ -139,25 +139,25 @@
      "collar",
      "0.7.4",
      "x86_64",
-     "hypr0.57.2_5.20261226git9550383"
+     "hypr0.57.2_5.20261228git151095f"
     ]
    ],
    "source": [
-    "anarchy:collar=1aa5047edb5e9f992437c9bd93ead383c3e196e6"
+    "anarchy:collar=f9a40d84323e453b2ef1d1b10611e324eec0884f"
    ]
   },
   "den": {
    "assets": {
-    "den-1.8.0-7.20261228gitd59a7ac.mink.fc45.x86_64.rpm": "den-1.8.0-7.20261228gitd59a7ac.mink.fc45.x86_64.2224adf6.rpm"
+    "den-1.8.0-8.20261228git74b1554.mink.fc45.x86_64.rpm": "den-1.8.0-8.20261228git74b1554.mink.fc45.x86_64.5968fa32.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "ce4e30842000e4d9fa3d7a43f9457633e9e19a4b50d3036eb4a9c8974d6cb3c3",
+   "fingerprint": "916ce17afddc9c0074c0924b4363db953f612b2c9f8aa173aac1aa809fd9f411",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 7,
+   "n": 8,
    "reasons": [
     "pin moved"
    ],
@@ -168,11 +168,11 @@
      "den",
      "1.8.0",
      "x86_64",
-     "20261228gitd59a7ac"
+     "20261228git74b1554"
     ]
    ],
    "source": [
-    "anarchy:den=b8f3bb0fb2320715f782653aabe4f9ca8ae4e4fd"
+    "anarchy:den=c539928adf112486e6c432110ae66b443af74118"
    ]
   },
   "disktree": {
@@ -557,12 +557,12 @@
   },
   "kit": {
    "assets": {
-    "kit-background-0.1.0-8.20261226git5ab601d.mink.fc45.x86_64.rpm": "kit-background-0.1.0-8.20261226git5ab601d.mink.fc45.x86_64.1c929445.rpm",
-    "kit-launcher-0.1.2-8.20261226git5ab601d.mink.fc45.x86_64.rpm": "kit-launcher-0.1.2-8.20261226git5ab601d.mink.fc45.x86_64.b8062329.rpm",
-    "kit-status-0.1.2-8.20261226git5ab601d.mink.fc45.x86_64.rpm": "kit-status-0.1.2-8.20261226git5ab601d.mink.fc45.x86_64.bc58e0b0.rpm"
+    "kit-background-0.1.0-9.20261228gitc101f88.mink.fc45.x86_64.rpm": "kit-background-0.1.0-9.20261228gitc101f88.mink.fc45.x86_64.15af6140.rpm",
+    "kit-launcher-0.1.2-9.20261228gitc101f88.mink.fc45.x86_64.rpm": "kit-launcher-0.1.2-9.20261228gitc101f88.mink.fc45.x86_64.e55ab8d9.rpm",
+    "kit-status-0.1.2-9.20261228gitc101f88.mink.fc45.x86_64.rpm": "kit-status-0.1.2-9.20261228gitc101f88.mink.fc45.x86_64.38fedc73.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "556d4886d4d911f22da6a746a6da9f93b53da17dce4d5ed2a70127dbb95fcbeb",
+   "fingerprint": "198cebca916d0c159acd09b65cd8a1f051fea840d41e3230493643b0954a6387",
    "helpers": 1,
    "links": {
     "freetype-devel": "2.14.3",
@@ -571,7 +571,7 @@
     "wayland-devel": "1.26.0",
     "wayland-protocols-devel": "1.50"
    },
-   "n": 8,
+   "n": 9,
    "reasons": [
     "pin moved"
    ],
@@ -582,23 +582,23 @@
      "kit-background",
      "0.1.0",
      "x86_64",
-     "20261226git5ab601d"
+     "20261228gitc101f88"
     ],
     [
      "kit-launcher",
      "0.1.2",
      "x86_64",
-     "20261226git5ab601d"
+     "20261228gitc101f88"
     ],
     [
      "kit-status",
      "0.1.2",
      "x86_64",
-     "20261226git5ab601d"
+     "20261228gitc101f88"
     ]
    ],
    "source": [
-    "anarchy:kit=2ffa352f962fbbfe370c77211f40fbbf6f50d066"
+    "anarchy:kit=7b360fcb7e752562d83a610bd1ce6fd01333fa29"
    ]
   },
   "kitty": {
@@ -783,30 +783,30 @@
   },
   "mise": {
    "assets": {
-    "mise-2026.12.20-1.mink.fc45.x86_64.rpm": "mise-2026.12.20-1.mink.fc45.x86_64.1fe9395a.rpm"
+    "mise-2026.12.21-1.mink.fc45.x86_64.rpm": "mise-2026.12.21-1.mink.fc45.x86_64.b88df855.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "53846ee2c79d93f2977d520edc1ce9fcd31e4fd6f4a40f626252c1096b1f6288",
+   "fingerprint": "8a9d6b0201886ce86651b92614d87dea10db79a9b8b903311f0e0f46458f7f51",
    "helpers": 1,
    "links": {
     "openssl-devel": "4.0.4"
    },
    "n": 1,
    "reasons": [
-    "new upstream version: mise 2026.12.19 \u2192 2026.12.20"
+    "new upstream version: mise 2026.12.20 \u2192 2026.12.21"
    ],
    "recipe": "6bea06b6d8787ed5d86cca0e9da7508162cf0be6797a42c887f58a3deacdba61",
    "republish": {},
    "rpms": [
     [
      "mise",
-     "2026.12.20",
+     "2026.12.21",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "srpm:mise-2026.12.20-1.fc45.src.rpm@sha256:3e4cf4b433bc0febc3d80275e2832355a31525ffac09b06337a5f9c88400e8cc"
+    "srpm:mise-2026.12.21-1.fc45.src.rpm@sha256:c6ab25aa6f1838dd84ede8b77931254bf9a084d769c1bd3f7dcdbfbcc84eccd9"
    ]
   },
   "moult": {
@@ -1280,6 +1280,45 @@
    ],
    "source": [
     "git:https://github.com/nokyan/resources.git@b99edbf8c5151ab04fe26862e8496f112c181d88"
+   ]
+  },
+  "roam": {
+   "assets": {
+    "roam-0.1.0-1.hypr0.57.2_5.20261228gitd6d5491.mink.fc45.x86_64.rpm": "roam-0.1.0-1.hypr0.57.2_5.20261228gitd6d5491.mink.fc45.x86_64.030a964f.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "dfb102fbe1bd59d4246baa0c5e34aac0c9f760ecee35ebf48067e2d12fab6f30",
+   "helpers": 1,
+   "links": {
+    "cairo-devel": "1.18.6",
+    "hyprcursor-devel": "0.1.14",
+    "hyprgraphics-devel": "0.9.0",
+    "hyprland-devel": "0.57.2",
+    "libXcursor-devel": "1.2.3",
+    "libdrm-devel": "2.4.134",
+    "libinput-devel": "1.33.1",
+    "librsvg2-devel": "2.63.4",
+    "libxkbcommon-devel": "1.13.1",
+    "pixman-devel": "0.46.2",
+    "systemd-devel": "262.2",
+    "wayland-devel": "1.26.0"
+   },
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "32c41d4b8616a1da75680b802c6b7d51f6f5c2ba7bcd5d449ab73109c3adc398",
+   "republish": {},
+   "rpms": [
+    [
+     "roam",
+     "0.1.0",
+     "x86_64",
+     "hypr0.57.2_5.20261228gitd6d5491"
+    ]
+   ],
+   "source": [
+    "anarchy:roam=de303524b183c051e9ef811883be3011eb8c79b4"
    ]
   },
   "rouse": {
