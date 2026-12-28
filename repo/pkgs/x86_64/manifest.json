@@ -177,28 +177,28 @@
   },
   "disktree": {
    "assets": {
-    "disktree-0.11.0-6.mink.fc45.x86_64.rpm": "disktree-0.11.0-6.mink.fc45.x86_64.586058f1.rpm"
+    "disktree-1.6.0-1.mink.fc45.x86_64.rpm": "disktree-1.6.0-1.mink.fc45.x86_64.64299919.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "8357cfaf6f3369a0fc8d0493d032ff5358c4063fdbada514f2c6d31cf4b1b107",
+   "fingerprint": "e3a48df18429e05aa2f0c3601e8fc607192ff21a4f16a246300d32d73764db14",
    "helpers": 1,
    "links": {},
-   "n": 6,
+   "n": 1,
    "reasons": [
-    "recipe changed"
+    "new upstream version: disktree 0.11.0 \u2192 1.6.0"
    ],
    "recipe": "ee213765caabb7aa4deb7af0321f60abcf318c7f3c7c8c9c249fa288fd5705a4",
    "republish": {},
    "rpms": [
     [
      "disktree",
-     "0.11.0",
+     "1.6.0",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "tarball:https://github.com/tobi/disktree/releases/download/v0.11.0/disktree-0.11.0-x86_64-linux.tar.gz@sha256:7e75afa2283c8b4f9290d52eadbfc00d9f14c13aed2d224ccdf0f7826fcc05b2"
+    "tarball:https://github.com/tobi/disktree/releases/download/v1.6.0/disktree-1.6.0-x86_64-linux.tar.gz@sha256:f5e4e74f7a8ac90973dc12418bff0648803290b90f5b31a8d523315e21b23f48"
    ]
   },
   "docker-ce": {
