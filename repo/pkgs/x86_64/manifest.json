@@ -529,17 +529,17 @@
   },
   "jill": {
    "assets": {
-    "jill-0.1.0-1.20261228gite0ecad2.mink.fc45.x86_64.rpm": "jill-0.1.0-1.20261228gite0ecad2.mink.fc45.x86_64.9a7616a6.rpm"
+    "jill-0.1.0-2.20261228gitff1e053.mink.fc45.x86_64.rpm": "jill-0.1.0-2.20261228gitff1e053.mink.fc45.x86_64.97f23876.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "0e5956096e6ba1e176eb3c7c6da30ecae87ec82ee3eb2f1516df2910103dbc86",
+   "fingerprint": "1cb871fffab15a6355f55e7ae6908ba5280fdeb1d0e2459ad24decfbd64df906",
    "helpers": 1,
    "links": {
     "sqlite-devel": "3.54.1"
    },
-   "n": 1,
+   "n": 2,
    "reasons": [
-    "new package"
+    "pin moved"
    ],
    "recipe": "48ad20f6788ac694d990ef23a80ce022edee11b2a26706f662e195faa4b5b78a",
    "republish": {},
@@ -548,11 +548,11 @@
      "jill",
      "0.1.0",
      "x86_64",
-     "20261228gite0ecad2"
+     "20261228gitff1e053"
     ]
    ],
    "source": [
-    "anarchy:jill=40a360bb689f97be9cf106327309737aabfd350e"
+    "anarchy:jill=07e6b4db6e822052a58943c475f3e79ca05f7132"
    ]
   },
   "kit": {
