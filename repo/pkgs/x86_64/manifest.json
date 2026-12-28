@@ -148,16 +148,16 @@
   },
   "den": {
    "assets": {
-    "den-1.8.0-5.20261227git233c30e.mink.fc45.x86_64.rpm": "den-1.8.0-5.20261227git233c30e.mink.fc45.x86_64.7720cfbc.rpm"
+    "den-1.8.0-6.20261227gitc19dfa5.mink.fc45.x86_64.rpm": "den-1.8.0-6.20261227gitc19dfa5.mink.fc45.x86_64.57ff48ac.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "8c681c0b1eb6f696ac68c81ffb3b4c40824f3dd9217189b3fd6ae18c6cb84658",
+   "fingerprint": "63e827eb175bbc168a2e33548d012d74ee667da2a4e4a606180489ed7ec25959",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 5,
+   "n": 6,
    "reasons": [
     "pin moved"
    ],
@@ -168,11 +168,11 @@
      "den",
      "1.8.0",
      "x86_64",
-     "20261227git233c30e"
+     "20261227gitc19dfa5"
     ]
    ],
    "source": [
-    "anarchy:den=4c2dbb599db6838b3e263a6c1d9eb008deab10d7"
+    "anarchy:den=6d5773f142ad77f6db1df1fe943b032ff856c526"
    ]
   },
   "disktree": {
@@ -755,30 +755,30 @@
   },
   "mise": {
    "assets": {
-    "mise-2026.12.19-1.mink.fc45.x86_64.rpm": "mise-2026.12.19-1.mink.fc45.x86_64.779fe237.rpm"
+    "mise-2026.12.20-1.mink.fc45.x86_64.rpm": "mise-2026.12.20-1.mink.fc45.x86_64.1fe9395a.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "f32de34d13608add69c68fe0b3c38d7e1df39f437c1efaf5dd15facfc07d2bda",
+   "fingerprint": "53846ee2c79d93f2977d520edc1ce9fcd31e4fd6f4a40f626252c1096b1f6288",
    "helpers": 1,
    "links": {
     "openssl-devel": "4.0.4"
    },
    "n": 1,
    "reasons": [
-    "new upstream version: mise 2026.12.18 \u2192 2026.12.19"
+    "new upstream version: mise 2026.12.19 \u2192 2026.12.20"
    ],
    "recipe": "6bea06b6d8787ed5d86cca0e9da7508162cf0be6797a42c887f58a3deacdba61",
    "republish": {},
    "rpms": [
     [
      "mise",
-     "2026.12.19",
+     "2026.12.20",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "srpm:mise-2026.12.19-1.fc45.src.rpm@sha256:8366d101b7504d00785adff826a41df106007e10f5f15e5e59de992783221bc3"
+    "srpm:mise-2026.12.20-1.fc45.src.rpm@sha256:3e4cf4b433bc0febc3d80275e2832355a31525ffac09b06337a5f9c88400e8cc"
    ]
   },
   "moult": {
@@ -1459,38 +1459,38 @@
   },
   "usage": {
    "assets": {
-    "usage-7.7.0-3.mink.fc45.x86_64.rpm": "usage-7.7.0-3.mink.fc45.x86_64.f791db49.rpm"
+    "usage-7.8.0-1.mink.fc45.x86_64.rpm": "usage-7.8.0-1.mink.fc45.x86_64.2ef27ad3.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "74928f0dca438604ea9106dd96a36f8d1c8ccee1752357e40b4af7cd855864ac",
+   "fingerprint": "2147a4867f3ee26e82653378daef31449600ed58e0541bdcae529ad85916b78f",
    "helpers": 1,
    "links": {},
-   "n": 3,
+   "n": 1,
    "reasons": [
-    "new upstream version: usage 7.6.1 \u2192 7.7.0"
+    "new upstream version: usage 7.7.0 \u2192 7.8.0"
    ],
    "recipe": "ba74527d7b01d277cb0e4e5408e273ec548aac024cb79431cb935258e7b787f1",
    "republish": {},
    "rpms": [
     [
      "usage",
-     "7.7.0",
+     "7.8.0",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "tarball:https://github.com/jdx/usage/archive/refs/tags/v7.7.0.tar.gz@sha256:8a9155355d227a772d281b3e2680a88c8e74fd0da429b3b2f06dcc0d0f9f38f4"
+    "tarball:https://github.com/jdx/usage/archive/refs/tags/v7.8.0.tar.gz@sha256:e254be10e24f10ba9b34540a967fc12955e831a0908653b7ea9502d54de0d959"
    ]
   },
   "voxtype": {
    "assets": {
-    "voxtype-1.4.3-1.mink.fc45.x86_64.rpm": "voxtype-1.4.3-1.mink.fc45.x86_64.d1257c86.rpm",
-    "voxtype-meetings-gtk4-1.4.3-1.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-1.4.3-1.mink.fc45.x86_64.f72f6b99.rpm",
-    "voxtype-osd-gtk4-1.4.3-1.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-1.4.3-1.mink.fc45.x86_64.afaa8d60.rpm"
+    "voxtype-1.4.5-1.mink.fc45.x86_64.rpm": "voxtype-1.4.5-1.mink.fc45.x86_64.911bf47e.rpm",
+    "voxtype-meetings-gtk4-1.4.5-1.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-1.4.5-1.mink.fc45.x86_64.06f87ed8.rpm",
+    "voxtype-osd-gtk4-1.4.5-1.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-1.4.5-1.mink.fc45.x86_64.91b34dcf.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "ee2851c2df6089a427d8aba365d28eec218484770ef7415566011e4a02739385",
+   "fingerprint": "51759e8ba16dd3955be9d79b07a878256503c3e820b68915a84ba50ae053af74",
    "helpers": 1,
    "links": {
     "alsa-lib-devel": "1.2.16.1",
@@ -1502,34 +1502,34 @@
    },
    "n": 1,
    "reasons": [
-    "new upstream version: voxtype 1.4.1 \u2192 1.4.3",
-    "new upstream version: voxtype-osd-gtk4 1.4.1 \u2192 1.4.3",
-    "new upstream version: voxtype-meetings-gtk4 1.4.1 \u2192 1.4.3"
+    "new upstream version: voxtype 1.4.3 \u2192 1.4.5",
+    "new upstream version: voxtype-osd-gtk4 1.4.3 \u2192 1.4.5",
+    "new upstream version: voxtype-meetings-gtk4 1.4.3 \u2192 1.4.5"
    ],
    "recipe": "1a1d01b5da6c2a9844c2989dab21909c8beef0c6140e836540b3270fe70899e5",
    "republish": {},
    "rpms": [
     [
      "voxtype",
-     "1.4.3",
+     "1.4.5",
      "x86_64",
      ""
     ],
     [
      "voxtype-osd-gtk4",
-     "1.4.3",
+     "1.4.5",
      "x86_64",
      ""
     ],
     [
      "voxtype-meetings-gtk4",
-     "1.4.3",
+     "1.4.5",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "tarball:https://github.com/peteonrails/voxtype/archive/refs/tags/v1.4.3.tar.gz@sha256:afea4f9c50fe1488fb275112b8dec9ffdb00d7473842fc84d00a19765563e273"
+    "tarball:https://github.com/peteonrails/voxtype/archive/refs/tags/v1.4.5.tar.gz@sha256:c76f2032f0a7af089a52ba966b91667297552f61eaf07b49e19ba30a09627e4d"
    ]
   },
   "warren": {
