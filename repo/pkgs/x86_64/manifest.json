@@ -113,10 +113,10 @@
   },
   "collar": {
    "assets": {
-    "collar-0.7.4-12.hypr0.57.2_5.20261229git64f1c1c.mink.fc45.x86_64.rpm": "collar-0.7.4-12.hypr0.57.2_5.20261229git64f1c1c.mink.fc45.x86_64.a17dee71.rpm"
+    "collar-0.7.4-13.hypr0.57.2_5.20261230git465a170.mink.fc45.x86_64.rpm": "collar-0.7.4-13.hypr0.57.2_5.20261230git465a170.mink.fc45.x86_64.f38394d9.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "bff4334cb8b4bfa7a1175cf4e3baec7abc38c2503afb01135f8e70f2343d454d",
+   "fingerprint": "4c35ff185ea22e5644ed6a90243cc247137d589355527709dc4eb3fc00f8c6e2",
    "helpers": 1,
    "links": {
     "hyprgraphics-devel": "0.9.0",
@@ -128,7 +128,7 @@
     "systemd-devel": "262.2",
     "wayland-devel": "1.26.0"
    },
-   "n": 12,
+   "n": 13,
    "reasons": [
     "pin moved"
    ],
@@ -139,25 +139,25 @@
      "collar",
      "0.7.4",
      "x86_64",
-     "hypr0.57.2_5.20261229git64f1c1c"
+     "hypr0.57.2_5.20261230git465a170"
     ]
    ],
    "source": [
-    "anarchy:collar=6b26d35556637e9c80f4bf23c6605703b5920c12"
+    "anarchy:collar=5b0f5cb4585bbdc4583cb42faac19ab4cc5eab18"
    ]
   },
   "den": {
    "assets": {
-    "den-1.8.0-9.20261229git25382df.mink.fc45.x86_64.rpm": "den-1.8.0-9.20261229git25382df.mink.fc45.x86_64.eac797e4.rpm"
+    "den-1.8.0-10.20261230git518d161.mink.fc45.x86_64.rpm": "den-1.8.0-10.20261230git518d161.mink.fc45.x86_64.124f9765.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "53104b55a7efbdab1a224855b72e3ab865972553d043225b6d81d4c3726f9c8e",
+   "fingerprint": "6de029208445d1918d2adeef5eeb2f105e7a391ab88e903aebaeae55a0fda646",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 9,
+   "n": 10,
    "reasons": [
     "pin moved"
    ],
@@ -168,11 +168,11 @@
      "den",
      "1.8.0",
      "x86_64",
-     "20261229git25382df"
+     "20261230git518d161"
     ]
    ],
    "source": [
-    "anarchy:den=368d74791dd1a4752b570eff68c40c25bee6c821"
+    "anarchy:den=f9a9a703b5aae37201b2304041059b33d0501094"
    ]
   },
   "disktree": {
@@ -1019,13 +1019,13 @@
   },
   "pelt": {
    "assets": {
-    "pelt-0.2.22-1.20261225gite4ea50d.mink.fc45.x86_64.rpm": "pelt-0.2.22-1.20261225gite4ea50d.mink.fc45.x86_64.99a78e39.rpm"
+    "pelt-0.2.22-2.20261225gite4ea50d.mink.fc45.x86_64.rpm": "pelt-0.2.22-2.20261225gite4ea50d.mink.fc45.x86_64.a3f114d2.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "4ac6d627505c5c12b905a4ed8ec8b3f6879fd8f8c05a9fd3a6afb30825517919",
+   "fingerprint": "f4065a522316fcf88e3491d890a9dd14fb29760ed6134c743f8e8b51c6a3bac1",
    "helpers": 1,
    "links": {
-    "ffmpeg-devel": "9.0.3",
+    "ffmpeg-devel": "9.1",
     "libepoxy-devel": "1.5.10",
     "libglvnd-devel": "1.7.0",
     "mesa-libEGL-devel": "26.3.3",
@@ -1035,9 +1035,9 @@
     "wayland-devel": "1.26.0",
     "wayland-protocols-devel": "1.50"
    },
-   "n": 1,
+   "n": 2,
    "reasons": [
-    "new upstream version: pelt 0.2.21 \u2192 0.2.22"
+    "library moved: ffmpeg-devel 9.0.3 \u2192 9.1"
    ],
    "recipe": "3e97638d8846c67fc966fcb379fc8bb318f2ee79ff57f07cd4d5d3c8f90f65ff",
    "republish": {},
@@ -1055,10 +1055,10 @@
   },
   "perk": {
    "assets": {
-    "perk-0.1.0-3.hypr0.57.2_5.20261230git262a6c7.mink.fc45.x86_64.rpm": "perk-0.1.0-3.hypr0.57.2_5.20261230git262a6c7.mink.fc45.x86_64.ca693f39.rpm"
+    "perk-0.1.0-4.hypr0.57.2_5.20261230gitba9bc79.mink.fc45.x86_64.rpm": "perk-0.1.0-4.hypr0.57.2_5.20261230gitba9bc79.mink.fc45.x86_64.9084613d.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "63a1182f6f59127c43de651ebeae22ef77a959fe0d3b7a67e35dbd90b609bb90",
+   "fingerprint": "b2b41f5daceb6cf923d3734ba4b2266474fff79b4e76ee0d5086107a6b9b77d4",
    "helpers": 1,
    "links": {
     "cairo-devel": "1.18.6",
@@ -1074,7 +1074,7 @@
     "systemd-devel": "262.2",
     "wayland-devel": "1.26.0"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
     "pin moved"
    ],
@@ -1085,11 +1085,11 @@
      "perk",
      "0.1.0",
      "x86_64",
-     "hypr0.57.2_5.20261230git262a6c7"
+     "hypr0.57.2_5.20261230gitba9bc79"
     ]
    ],
    "source": [
-    "anarchy:perk=2ecc144f4d93915ba540e9b3bcedc4c2fab96917"
+    "anarchy:perk=9bf279758621f7e689593397198872c1875a43e0"
    ]
   },
   "pi-coding-agent": {
@@ -1552,49 +1552,52 @@
   },
   "voxtype": {
    "assets": {
-    "voxtype-1.4.5-2.mink.fc45.x86_64.rpm": "voxtype-1.4.5-2.mink.fc45.x86_64.cafc9ab3.rpm",
-    "voxtype-meetings-gtk4-1.4.5-2.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-1.4.5-2.mink.fc45.x86_64.ab41a3a5.rpm",
-    "voxtype-osd-gtk4-1.4.5-2.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-1.4.5-2.mink.fc45.x86_64.5cd55b87.rpm"
+    "voxtype-2.0.0-1.mink.fc45.x86_64.rpm": "voxtype-2.0.0-1.mink.fc45.x86_64.8b760154.rpm",
+    "voxtype-meetings-gtk4-2.0.0-1.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-2.0.0-1.mink.fc45.x86_64.aa691e45.rpm",
+    "voxtype-osd-gtk4-2.0.0-1.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-2.0.0-1.mink.fc45.x86_64.42c7ea45.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "3d524859a3a129c12a1067dfb272cec519881bdd62e086b42aa7d88dccc82ff8",
+   "fingerprint": "16d0a142d159a90da93e3e0e53350897db26a2e3351c987b1a358d999ddfd0e7",
    "helpers": 1,
    "links": {
     "alsa-lib-devel": "1.2.16.1",
     "clang-devel": "23.1.8",
     "gtk4-devel": "4.24.2",
-    "gtk4-layer-shell-devel": "1.3.0",
-    "spirv-headers-devel": "1.5.5",
-    "vulkan-loader-devel": "1.4.363.0"
+    "gtk4-layer-shell-devel": "1.3.0"
    },
-   "n": 2,
+   "n": 1,
    "reasons": [
+    "new upstream version: voxtype 1.4.5 \u2192 2.0.0",
+    "new upstream version: voxtype-osd-gtk4 1.4.5 \u2192 2.0.0",
+    "new upstream version: voxtype-meetings-gtk4 1.4.5 \u2192 2.0.0",
+    "library moved: spirv-headers-devel 1.5.5 \u2192 none",
+    "library moved: vulkan-loader-devel 1.4.363.0 \u2192 none",
     "recipe changed"
    ],
-   "recipe": "32b450a09d917b4ebc9df6d2120bf36811f049e4d72be9ed7b8d50c145d0bafb",
+   "recipe": "09fdfe22783dfa68bc4f62e54da7f75b615a3cf155d1db83e635fa16ab95cbf3",
    "republish": {},
    "rpms": [
     [
      "voxtype",
-     "1.4.5",
+     "2.0.0",
      "x86_64",
      ""
     ],
     [
      "voxtype-osd-gtk4",
-     "1.4.5",
+     "2.0.0",
      "x86_64",
      ""
     ],
     [
      "voxtype-meetings-gtk4",
-     "1.4.5",
+     "2.0.0",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "tarball:https://github.com/peteonrails/voxtype/archive/refs/tags/v1.4.5.tar.gz@sha256:c76f2032f0a7af089a52ba966b91667297552f61eaf07b49e19ba30a09627e4d"
+    "tarball:https://github.com/peteonrails/voxtype/archive/refs/tags/v2.0.0.tar.gz@sha256:9362ca5f6870f6ce2dc68041c471ebce458007f065f69a03e0f3d331e9c5c677"
    ]
   },
   "warren": {
@@ -1635,18 +1638,18 @@
   },
   "whisper-cpp": {
    "assets": {
-    "whisper-cpp-1.9.6-3.mink.fc45.x86_64.rpm": "whisper-cpp-1.9.6-3.mink.fc45.x86_64.1ac12e34.rpm",
-    "whisper-cpp-nvidia-1.9.6-3.mink.fc45.x86_64.rpm": "whisper-cpp-nvidia-1.9.6-3.mink.fc45.x86_64.b3252f74.rpm"
+    "whisper-cpp-1.9.6-4.mink.fc45.x86_64.rpm": "whisper-cpp-1.9.6-4.mink.fc45.x86_64.0f17ce19.rpm",
+    "whisper-cpp-nvidia-1.9.6-4.mink.fc45.x86_64.rpm": "whisper-cpp-nvidia-1.9.6-4.mink.fc45.x86_64.f73876ff.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "5b88b7cc76dbb74e0129f67cece9b0b677f3c3640cdbcd17fda5d3c8977c15e3",
+   "fingerprint": "0e834fde49fb9fee23873da0c8f5f063c33b1404417313189853e386fa6f35fe",
    "helpers": 1,
    "links": {
     "cccl-devel": "13.3.5.0.6",
     "cuda-cudart-devel": "13.5.76",
     "cuda-cudart-static": "13.5.76",
     "cuda-nvml-devel": "13.5.79",
-    "ffmpeg-devel": "9.0.3",
+    "ffmpeg-devel": "9.1",
     "libcublas-devel": "13.11.0.59",
     "libcurl-devel": "8.21.0",
     "libnvvm-devel": "13.5.79",
@@ -1654,9 +1657,9 @@
     "spirv-headers-devel": "1.5.5",
     "vulkan-loader-devel": "1.4.363.0"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
-    "recipe changed"
+    "library moved: ffmpeg-devel 9.0.3 \u2192 9.1"
    ],
    "recipe": "5fc9b94ce9af42065f4caa53a2a7c12bbc249eea216c2f01b877be48178be272",
    "republish": {},
