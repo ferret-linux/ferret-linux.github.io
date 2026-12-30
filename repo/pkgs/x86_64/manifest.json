@@ -55,6 +55,32 @@
     "tarball:https://github.com/nikosdion-archive/asdcontrol/archive/0ee8bd576d4e93513027d713e688988cb0d827ef.tar.gz@sha256:1381ba2e048ec73aa0f8c32e47370460efd31b31f7558a7b922a3c4ebef00ebc"
    ]
   },
+  "backstage": {
+   "assets": {
+    "backstage-0.1.0-1.20261230gitcd7d306.mink.fc45.x86_64.rpm": "backstage-0.1.0-1.20261230gitcd7d306.mink.fc45.x86_64.f1712d97.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "bdc61ef04ac877df44ee14694e1816215584b181b0a0b826d3f8c69ed646fb25",
+   "helpers": 1,
+   "links": {},
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "9d1653fe4c5fe29b11216f3be1b06095487fd63ef25d284efcd074c387846f6f",
+   "republish": {},
+   "rpms": [
+    [
+     "backstage",
+     "0.1.0",
+     "x86_64",
+     "20261230gitcd7d306"
+    ]
+   ],
+   "source": [
+    "anarchy:backstage=ff3c3d8b07b685673e214e674ac72243ff1751f4"
+   ]
+  },
   "brew-helpers": {
    "assets": {
     "brew-helpers-7.0.24-1.mink.fc45.x86_64.rpm": "brew-helpers-7.0.24-1.mink.fc45.x86_64.6dd3d0fc.rpm"
@@ -148,16 +174,16 @@
   },
   "den": {
    "assets": {
-    "den-1.8.0-10.20261230git518d161.mink.fc45.x86_64.rpm": "den-1.8.0-10.20261230git518d161.mink.fc45.x86_64.124f9765.rpm"
+    "den-1.8.0-11.20261230git02a9038.mink.fc45.x86_64.rpm": "den-1.8.0-11.20261230git02a9038.mink.fc45.x86_64.304c2941.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "6de029208445d1918d2adeef5eeb2f105e7a391ab88e903aebaeae55a0fda646",
+   "fingerprint": "a21644ec9b1c9910582683fccfdfe48ab5ac3be588396f36fd0da7ab0fe06fcb",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 10,
+   "n": 11,
    "reasons": [
     "pin moved"
    ],
@@ -168,11 +194,11 @@
      "den",
      "1.8.0",
      "x86_64",
-     "20261230git518d161"
+     "20261230git02a9038"
     ]
    ],
    "source": [
-    "anarchy:den=f9a9a703b5aae37201b2304041059b33d0501094"
+    "anarchy:den=80980ae35f7b2224cffb033bf670f184676fa31d"
    ]
   },
   "disktree": {
@@ -783,30 +809,30 @@
   },
   "mise": {
    "assets": {
-    "mise-2026.12.21-1.mink.fc45.x86_64.rpm": "mise-2026.12.21-1.mink.fc45.x86_64.e60bfb65.rpm"
+    "mise-2026.12.22-1.mink.fc45.x86_64.rpm": "mise-2026.12.22-1.mink.fc45.x86_64.a9782ce2.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "8a9d6b0201886ce86651b92614d87dea10db79a9b8b903311f0e0f46458f7f51",
+   "fingerprint": "db4d708cfba156831d726e342141e3274a732fa6f0c007c074ae0c4c1e54b5be",
    "helpers": 1,
    "links": {
     "openssl-devel": "4.0.4"
    },
    "n": 1,
    "reasons": [
-    "new upstream version: mise 2026.12.20 \u2192 2026.12.21"
+    "new upstream version: mise 2026.12.21 \u2192 2026.12.22"
    ],
    "recipe": "6bea06b6d8787ed5d86cca0e9da7508162cf0be6797a42c887f58a3deacdba61",
    "republish": {},
    "rpms": [
     [
      "mise",
-     "2026.12.21",
+     "2026.12.22",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "srpm:mise-2026.12.21-1.fc45.src.rpm@sha256:c6ab25aa6f1838dd84ede8b77931254bf9a084d769c1bd3f7dcdbfbcc84eccd9"
+    "srpm:mise-2026.12.22-1.fc45.src.rpm@sha256:e73da22a80df70d604d830a5f8c4ee03c43c6f2b06eeb6cae30eaaa9a8496e1f"
    ]
   },
   "moult": {
@@ -1284,10 +1310,10 @@
   },
   "roam": {
    "assets": {
-    "roam-0.1.0-3.hypr0.57.2_5.20261229git70f9079.mink.fc45.x86_64.rpm": "roam-0.1.0-3.hypr0.57.2_5.20261229git70f9079.mink.fc45.x86_64.a94a1c8f.rpm"
+    "roam-0.1.0-4.hypr0.57.2_5.20261230gitf106fec.mink.fc45.x86_64.rpm": "roam-0.1.0-4.hypr0.57.2_5.20261230gitf106fec.mink.fc45.x86_64.c5423204.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "7db20621369e67603d43b1ffb09be5a86b5dda1d3e7edc48e3dba70a68b86c85",
+   "fingerprint": "91192c2e7a9edcdacb8dc4170c7060a533bac3b82c07c0c20142a226ee1d1435",
    "helpers": 1,
    "links": {
     "cairo-devel": "1.18.6",
@@ -1303,7 +1329,7 @@
     "systemd-devel": "262.2",
     "wayland-devel": "1.26.0"
    },
-   "n": 3,
+   "n": 4,
    "reasons": [
     "pin moved"
    ],
@@ -1314,11 +1340,11 @@
      "roam",
      "0.1.0",
      "x86_64",
-     "hypr0.57.2_5.20261229git70f9079"
+     "hypr0.57.2_5.20261230gitf106fec"
     ]
    ],
    "source": [
-    "anarchy:roam=de4dcf8999c26c70d34f3d7049b64eb4be29da4d"
+    "anarchy:roam=83be2e21f2265df113a9ae3fbe19e33c3fa42bbd"
    ]
   },
   "rouse": {
