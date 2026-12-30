@@ -1055,10 +1055,10 @@
   },
   "perk": {
    "assets": {
-    "perk-0.1.0-1.hypr0.57.2_5.20261227git5205404.mink.fc45.x86_64.rpm": "perk-0.1.0-1.hypr0.57.2_5.20261227git5205404.mink.fc45.x86_64.f828c78b.rpm"
+    "perk-0.1.0-3.hypr0.57.2_5.20261230git262a6c7.mink.fc45.x86_64.rpm": "perk-0.1.0-3.hypr0.57.2_5.20261230git262a6c7.mink.fc45.x86_64.ca693f39.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "2f40a34e918e2b9fccb5504be6d84feaf1047ae0db13ddcdb78c36c09cc30991",
+   "fingerprint": "63a1182f6f59127c43de651ebeae22ef77a959fe0d3b7a67e35dbd90b609bb90",
    "helpers": 1,
    "links": {
     "cairo-devel": "1.18.6",
@@ -1074,9 +1074,9 @@
     "systemd-devel": "262.2",
     "wayland-devel": "1.26.0"
    },
-   "n": 1,
+   "n": 3,
    "reasons": [
-    "new package"
+    "pin moved"
    ],
    "recipe": "11ccdc2efa9fa733c7dbf7b51a51f7206adc8225c48317eec0801499fef20e12",
    "republish": {},
@@ -1085,11 +1085,11 @@
      "perk",
      "0.1.0",
      "x86_64",
-     "hypr0.57.2_5.20261227git5205404"
+     "hypr0.57.2_5.20261230git262a6c7"
     ]
    ],
    "source": [
-    "anarchy:perk=9bf4d8eb2affbc5ef9703283859a9f8ccdb25a87"
+    "anarchy:perk=2ecc144f4d93915ba540e9b3bcedc4c2fab96917"
    ]
   },
   "pi-coding-agent": {
@@ -1552,12 +1552,12 @@
   },
   "voxtype": {
    "assets": {
-    "voxtype-1.4.5-1.mink.fc45.x86_64.rpm": "voxtype-1.4.5-1.mink.fc45.x86_64.911bf47e.rpm",
-    "voxtype-meetings-gtk4-1.4.5-1.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-1.4.5-1.mink.fc45.x86_64.06f87ed8.rpm",
-    "voxtype-osd-gtk4-1.4.5-1.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-1.4.5-1.mink.fc45.x86_64.91b34dcf.rpm"
+    "voxtype-1.4.5-2.mink.fc45.x86_64.rpm": "voxtype-1.4.5-2.mink.fc45.x86_64.cafc9ab3.rpm",
+    "voxtype-meetings-gtk4-1.4.5-2.mink.fc45.x86_64.rpm": "voxtype-meetings-gtk4-1.4.5-2.mink.fc45.x86_64.ab41a3a5.rpm",
+    "voxtype-osd-gtk4-1.4.5-2.mink.fc45.x86_64.rpm": "voxtype-osd-gtk4-1.4.5-2.mink.fc45.x86_64.5cd55b87.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "51759e8ba16dd3955be9d79b07a878256503c3e820b68915a84ba50ae053af74",
+   "fingerprint": "3d524859a3a129c12a1067dfb272cec519881bdd62e086b42aa7d88dccc82ff8",
    "helpers": 1,
    "links": {
     "alsa-lib-devel": "1.2.16.1",
@@ -1567,13 +1567,11 @@
     "spirv-headers-devel": "1.5.5",
     "vulkan-loader-devel": "1.4.363.0"
    },
-   "n": 1,
+   "n": 2,
    "reasons": [
-    "new upstream version: voxtype 1.4.3 \u2192 1.4.5",
-    "new upstream version: voxtype-osd-gtk4 1.4.3 \u2192 1.4.5",
-    "new upstream version: voxtype-meetings-gtk4 1.4.3 \u2192 1.4.5"
+    "recipe changed"
    ],
-   "recipe": "1a1d01b5da6c2a9844c2989dab21909c8beef0c6140e836540b3270fe70899e5",
+   "recipe": "32b450a09d917b4ebc9df6d2120bf36811f049e4d72be9ed7b8d50c145d0bafb",
    "republish": {},
    "rpms": [
     [
