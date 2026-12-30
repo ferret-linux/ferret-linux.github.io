@@ -113,10 +113,10 @@
   },
   "collar": {
    "assets": {
-    "collar-0.7.4-11.hypr0.57.2_5.20261229git18a9710.mink.fc45.x86_64.rpm": "collar-0.7.4-11.hypr0.57.2_5.20261229git18a9710.mink.fc45.x86_64.fed66141.rpm"
+    "collar-0.7.4-12.hypr0.57.2_5.20261229git64f1c1c.mink.fc45.x86_64.rpm": "collar-0.7.4-12.hypr0.57.2_5.20261229git64f1c1c.mink.fc45.x86_64.a17dee71.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "3285e24b3c807f6e4e8a030a2685969e7e7a8079b6c88d85466cd5177936e824",
+   "fingerprint": "bff4334cb8b4bfa7a1175cf4e3baec7abc38c2503afb01135f8e70f2343d454d",
    "helpers": 1,
    "links": {
     "hyprgraphics-devel": "0.9.0",
@@ -128,7 +128,7 @@
     "systemd-devel": "262.2",
     "wayland-devel": "1.26.0"
    },
-   "n": 11,
+   "n": 12,
    "reasons": [
     "pin moved"
    ],
@@ -139,11 +139,11 @@
      "collar",
      "0.7.4",
      "x86_64",
-     "hypr0.57.2_5.20261229git18a9710"
+     "hypr0.57.2_5.20261229git64f1c1c"
     ]
    ],
    "source": [
-    "anarchy:collar=a0ef63b5c3ddd78c2778a0443a734f70f4fa1eeb"
+    "anarchy:collar=6b26d35556637e9c80f4bf23c6605703b5920c12"
    ]
   },
   "den": {
@@ -603,10 +603,10 @@
   },
   "kitty": {
    "assets": {
-    "kitty-0.51.1-1.mink.fc45.x86_64.rpm": "kitty-0.51.1-1.mink.fc45.x86_64.01a8f47e.rpm"
+    "kitty-0.51.1-2.mink.fc45.x86_64.rpm": "kitty-0.51.1-2.mink.fc45.x86_64.4d891cce.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "99868c4e7e1f1134f195cfdb6704b3b78254712bc4661d796bee81a6a1806f0c",
+   "fingerprint": "5fe5284f7f0f8d280d4f51878743cefd374bc9e263abaaa34d93af4bdbea2a2e",
    "helpers": 1,
    "links": {
     "cairo-devel": "1.18.6",
@@ -623,7 +623,7 @@
     "libpng-devel": "1.6.59",
     "libxkbcommon-devel": "1.13.1",
     "libxkbcommon-x11-devel": "1.13.1",
-    "mesa-libGL-devel": "26.3.2",
+    "mesa-libGL-devel": "26.3.3",
     "openssl-devel": "4.0.4",
     "pixman-devel": "0.46.2",
     "python3-devel": "3.15.3",
@@ -633,9 +633,9 @@
     "xxhash-devel": "0.8.4",
     "zlib-ng-compat-devel": "2.3.3"
    },
-   "n": 1,
+   "n": 2,
    "reasons": [
-    "new package"
+    "library moved: mesa-libGL-devel 26.3.2 \u2192 26.3.3"
    ],
    "recipe": "9676540eddee6e921d0d70a6c01f1a33f61c0110466971bed8a6f9eab37b79cf",
    "republish": {},
@@ -1284,10 +1284,10 @@
   },
   "roam": {
    "assets": {
-    "roam-0.1.0-2.hypr0.57.2_5.20261229git360976a.mink.fc45.x86_64.rpm": "roam-0.1.0-2.hypr0.57.2_5.20261229git360976a.mink.fc45.x86_64.10dd58b2.rpm"
+    "roam-0.1.0-3.hypr0.57.2_5.20261229git70f9079.mink.fc45.x86_64.rpm": "roam-0.1.0-3.hypr0.57.2_5.20261229git70f9079.mink.fc45.x86_64.a94a1c8f.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "275ba40a39ee3b6ef9a21efa2801d2d5dc5dbde01090e3f4da75ab91c746eb8f",
+   "fingerprint": "7db20621369e67603d43b1ffb09be5a86b5dda1d3e7edc48e3dba70a68b86c85",
    "helpers": 1,
    "links": {
     "cairo-devel": "1.18.6",
@@ -1303,7 +1303,7 @@
     "systemd-devel": "262.2",
     "wayland-devel": "1.26.0"
    },
-   "n": 2,
+   "n": 3,
    "reasons": [
     "pin moved"
    ],
@@ -1314,11 +1314,11 @@
      "roam",
      "0.1.0",
      "x86_64",
-     "hypr0.57.2_5.20261229git360976a"
+     "hypr0.57.2_5.20261229git70f9079"
     ]
    ],
    "source": [
-    "anarchy:roam=bf23b0d052b8c3a3d5ab499f12af7ebf364dab23"
+    "anarchy:roam=de4dcf8999c26c70d34f3d7049b64eb4be29da4d"
    ]
   },
   "rouse": {
@@ -1526,28 +1526,28 @@
   },
   "usage": {
    "assets": {
-    "usage-7.8.0-1.mink.fc45.x86_64.rpm": "usage-7.8.0-1.mink.fc45.x86_64.2ef27ad3.rpm"
+    "usage-8.0.0-1.mink.fc45.x86_64.rpm": "usage-8.0.0-1.mink.fc45.x86_64.8eb95a37.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "2147a4867f3ee26e82653378daef31449600ed58e0541bdcae529ad85916b78f",
+   "fingerprint": "87f0867ff83efc4e1df8ef34b75578c6da957becf3422bd1c5f68a34ba799cd9",
    "helpers": 1,
    "links": {},
    "n": 1,
    "reasons": [
-    "new upstream version: usage 7.7.0 \u2192 7.8.0"
+    "new upstream version: usage 7.8.0 \u2192 8.0.0"
    ],
    "recipe": "ba74527d7b01d277cb0e4e5408e273ec548aac024cb79431cb935258e7b787f1",
    "republish": {},
    "rpms": [
     [
      "usage",
-     "7.8.0",
+     "8.0.0",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "tarball:https://github.com/jdx/usage/archive/refs/tags/v7.8.0.tar.gz@sha256:e254be10e24f10ba9b34540a967fc12955e831a0908653b7ea9502d54de0d959"
+    "tarball:https://github.com/jdx/usage/archive/refs/tags/v8.0.0.tar.gz@sha256:6d1ff8b1b75ae522388d2db31a6cb0e108cdc798a7fb6b3c854d20b82f4ebb9b"
    ]
   },
   "voxtype": {
@@ -1601,10 +1601,10 @@
   },
   "warren": {
    "assets": {
-    "warren-0.5.2-1.20261225gite4ea50d.mink.fc45.x86_64.rpm": "warren-0.5.2-1.20261225gite4ea50d.mink.fc45.x86_64.f7293a09.rpm"
+    "warren-0.5.2-2.20261225gite4ea50d.mink.fc45.x86_64.rpm": "warren-0.5.2-2.20261225gite4ea50d.mink.fc45.x86_64.d2bb35d6.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "d88e3ad0aab6e0ef701bc426991166bda267dbf89d9dbcb82405fac5c27762a4",
+   "fingerprint": "7ef799fbb9b452a504a78f502a12bd0deff9169bc8faee0639db005ce587f0cf",
    "helpers": 1,
    "links": {
     "dbus-devel": "1.16.6",
@@ -1613,13 +1613,13 @@
     "libdrm-devel": "2.4.134",
     "libva-devel": "2.24.1",
     "libxkbcommon-devel": "1.13.1",
-    "mesa-libgbm-devel": "26.3.2",
+    "mesa-libgbm-devel": "26.3.3",
     "vulkan-loader-devel": "1.4.363.0",
     "wayland-devel": "1.26.0"
    },
-   "n": 1,
+   "n": 2,
    "reasons": [
-    "new upstream version: warren 0.5.1 \u2192 0.5.2"
+    "library moved: mesa-libgbm-devel 26.3.2 \u2192 26.3.3"
    ],
    "recipe": "01ea1b0e4192ce809ffe5a1faa1f07573dd70a31edfbfb371738a43b1e153bec",
    "republish": {},
