@@ -83,32 +83,6 @@
     "anarchy:backstage=2b635b9aa44087570c96aeb7aac026b1fad84432"
    ]
   },
-  "brew-helpers": {
-   "assets": {
-    "brew-helpers-7.0.24-1.mink.fc45.x86_64.rpm": "brew-helpers-7.0.24-1.mink.fc45.x86_64.6dd3d0fc.rpm"
-   },
-   "closure_ok": true,
-   "fingerprint": "4b503429c3c681421183dc7fe63c6d48aed896f5fb8cbbb5cb26f0053aca826d",
-   "helpers": 1,
-   "links": {},
-   "n": 1,
-   "reasons": [
-    "new upstream version: brew-helpers 7.0.23 \u2192 7.0.24"
-   ],
-   "recipe": "eab00ccb73dd5f60bf1f4a6458926ea5f203aaca3974261a0845f9e1e7814268",
-   "republish": {},
-   "rpms": [
-    [
-     "brew-helpers",
-     "7.0.24",
-     "x86_64",
-     ""
-    ]
-   ],
-   "source": [
-    "git:https://github.com/Homebrew/brew.git@d6042f0e8dd1094cda2685bdfca8d202c6043e5a"
-   ]
-  },
   "burrow": {
    "assets": {
     "burrow-1.3.1-7.20261230gitf9229db.mink.fc45.x86_64.rpm": "burrow-1.3.1-7.20261230gitf9229db.mink.fc45.x86_64.f4b1ae0f.rpm"
@@ -178,18 +152,17 @@
   },
   "den": {
    "assets": {
-    "den-1.8.0-12.20261230git98e4785.mink.fc45.x86_64.rpm": "den-1.8.0-12.20261230git98e4785.mink.fc45.x86_64.9e5a1d52.rpm"
+    "den-1.8.0-13.20261231git6f8cf6e.mink.fc45.x86_64.rpm": "den-1.8.0-13.20261231git6f8cf6e.mink.fc45.x86_64.667ac497.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "4dd6952395572e70cd01a0354b67473a05dc5a69c8c3f40bc175e7b943fa7a25",
+   "fingerprint": "874acc39e4af47b0997125618d2b4f4011554e3de54fdafa47924ea1a3c86026",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 12,
+   "n": 13,
    "reasons": [
-    "recipe changed",
     "pin moved"
    ],
    "recipe": "7456dbb5b8509f53371e2846f3b01f346b776df078c6132904c03c459dc5bf9c",
@@ -199,11 +172,11 @@
      "den",
      "1.8.0",
      "x86_64",
-     "20261230git98e4785"
+     "20261231git6f8cf6e"
     ]
    ],
    "source": [
-    "anarchy:den=9e161cdb013494f779daa3120f3bcb1c380260b7"
+    "anarchy:den=a6b30b041fce070453331d07bba4e7d11e66592e"
    ]
   },
   "disktree": {
@@ -481,6 +454,32 @@
    ],
    "source": [
     "tarball:https://github.com/herdrdev/herdr/archive/refs/tags/v0.9.5.tar.gz@sha256:a2486b09a8153630f6a19e72606ba1c961a6194bce13c09cba67ccce5e4252de"
+   ]
+  },
+  "homebrew": {
+   "assets": {
+    "homebrew-7.0.24-1.mink.fc45.x86_64.rpm": "homebrew-7.0.24-1.mink.fc45.x86_64.a47f240c.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "98d4566bc583f9df8b834a6a7dab405739287098f91cf3bb588b1fc6782f48ae",
+   "helpers": 1,
+   "links": {},
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "b4b39202289724d22b5d474e5d08c225a7217f4f7806a3294bcf3ec0b8bea0d1",
+   "republish": {},
+   "rpms": [
+    [
+     "homebrew",
+     "7.0.24",
+     "x86_64",
+     ""
+    ]
+   ],
+   "source": [
+    "git:https://github.com/Homebrew/brew.git@d6042f0e8dd1094cda2685bdfca8d202c6043e5a"
    ]
   },
   "incus": {
@@ -813,6 +812,32 @@
    ],
    "source": [
     "anarchy:lure=d378ac6102806efef3370f5e258a3c96b9cd4b66"
+   ]
+  },
+  "mask": {
+   "assets": {
+    "mask-0.1.0-1.20261231git9c4ff97.mink.fc45.x86_64.rpm": "mask-0.1.0-1.20261231git9c4ff97.mink.fc45.x86_64.4758c2ab.rpm"
+   },
+   "closure_ok": true,
+   "fingerprint": "fdd7ee6c70bd37652bbf96fdbdee64a397a031cc5c6670a715ace310a1a6e7dd",
+   "helpers": 1,
+   "links": {},
+   "n": 1,
+   "reasons": [
+    "new package"
+   ],
+   "recipe": "c8679e19a7f7d04b53d9074b49eb445e3acc07d1a68a83ff1833b6c9d8851850",
+   "republish": {},
+   "rpms": [
+    [
+     "mask",
+     "0.1.0",
+     "x86_64",
+     "20261231git9c4ff97"
+    ]
+   ],
+   "source": [
+    "anarchy:mask=33374cc573f552d89573c1802d52d5f34eb784a5"
    ]
   },
   "mise": {
