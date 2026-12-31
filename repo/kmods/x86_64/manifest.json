@@ -3,13 +3,13 @@
   "evdi": [
    {
     "assets": {
-     "displaylink-6.4.0-2.fc45.x86_64.rpm": "displaylink-6.4.0-2.fc45.x86_64.4ce1cfec.rpm",
-     "kmod-evdi-7.3.11-300.fc45.x86_64-1.15.1-1.fc45.x86_64.rpm": "kmod-evdi-7.3.11-300.fc45.x86_64-1.15.1-1.fc45.x86_64.d3528ccb.rpm",
-     "libevdi-1.15.1-3.fc45.x86_64.rpm": "libevdi-1.15.1-3.fc45.x86_64.addc8dea.rpm"
+     "displaylink-6.4.0-2.fc45.x86_64.rpm": "displaylink-6.4.0-2.fc45.x86_64.d7a737a5.rpm",
+     "kmod-evdi-7.3.11-300.fc45.x86_64-1.15.1-1.fc45.x86_64.rpm": "kmod-evdi-7.3.11-300.fc45.x86_64-1.15.1-1.fc45.x86_64.47bf1f9c.rpm",
+     "libevdi-1.15.1-3.fc45.x86_64.rpm": "libevdi-1.15.1-3.fc45.x86_64.882fe4e3.rpm"
     },
-    "fingerprint": "4f2849865b94423307a94f9027fc94eaf70cab5b476dedca0c2a0250beb6ab3c",
+    "fingerprint": "849439ff9fb9d8ad676c7c48fe1ebeed84d1d6ca407c02a1c28327f3b01f8476",
     "kernel": "7.3.11-300.fc45.x86_64",
-    "recipe": "106f9d33aecf86e6f83b665f42f4493921718968652cf7f4e2f87440f19a3cf7",
+    "recipe": "73b8b1f7edb37727fdb648e0b404dd7cf3d910494522ccaaf0cdb4715dd13e5b",
     "source": [
      "dnf:akmod-evdi-1.15.1-1.fc45.x86_64.rpm",
      "dnf:displaylink-6.4.0-2.fc45.x86_64.rpm",
@@ -20,13 +20,13 @@
   "hid-fanatecff": [
    {
     "assets": {
-     "hid-fanatecff-0.3.2-1.fc45.noarch.rpm": "hid-fanatecff-0.3.2-1.fc45.noarch.b5d6bd56.rpm",
-     "hid-fanatecff-akmod-modules-0.3.2-1.fc45.noarch.rpm": "hid-fanatecff-akmod-modules-0.3.2-1.fc45.noarch.acf164c6.rpm",
-     "kmod-hid-fanatecff-7.3.11-300.fc45.x86_64-0.3.2-1.fc45.x86_64.rpm": "kmod-hid-fanatecff-7.3.11-300.fc45.x86_64-0.3.2-1.fc45.x86_64.03d0d127.rpm"
+     "hid-fanatecff-0.3.2-1.fc45.noarch.rpm": "hid-fanatecff-0.3.2-1.fc45.noarch.1656f83c.rpm",
+     "hid-fanatecff-akmod-modules-0.3.2-1.fc45.noarch.rpm": "hid-fanatecff-akmod-modules-0.3.2-1.fc45.noarch.863a2b12.rpm",
+     "kmod-hid-fanatecff-7.3.11-300.fc45.x86_64-0.3.2-1.fc45.x86_64.rpm": "kmod-hid-fanatecff-7.3.11-300.fc45.x86_64-0.3.2-1.fc45.x86_64.37edb0d0.rpm"
     },
-    "fingerprint": "7f4296bdac928c906291cc2df1143cd4e33cf87ead8c7efc078b0333f9a6b6d7",
+    "fingerprint": "a27ee0d70749ea8f513ae5e09f58bd9a397ce0f4344efcb888af9ef18b6ec86c",
     "kernel": "7.3.11-300.fc45.x86_64",
-    "recipe": "148cd05e6e9f012e52a72ddfdec66edee119efbcd3d14fd31709295c2b1c510e",
+    "recipe": "688e6b0a7e848b0f4e39249d858caac4bdcfb3e131cb51460c7a6cd12eb79bcb",
     "source": [
      "git:https://github.com/gotzl/hid-fanatecff.git 0.3.2 426b20fa841d959645ebe8cb2b90f1df1357541d"
     ]
@@ -35,13 +35,13 @@
   "hid-tmff2": [
    {
     "assets": {
-     "hid-tmff2-0.83^20261222git.431d0b6-1.fc45.noarch.rpm": "hid-tmff2-0.83-20261222git.431d0b6-1.fc45.noarch.ace13425.rpm",
-     "hid-tmff2-akmod-modules-0.83^20261222git.431d0b6-1.fc45.noarch.rpm": "hid-tmff2-akmod-modules-0.83-20261222git.431d0b6-1.fc45.noarch.b706e24d.rpm",
-     "kmod-hid-tmff2-7.3.11-300.fc45.x86_64-0.83^20261222git.431d0b6-1.fc45.x86_64.rpm": "kmod-hid-tmff2-7.3.11-300.fc45.x86_64-0.83-20261222git.431d0b6-1.fc45.x86_64.110720d0.rpm"
+     "hid-tmff2-0.83^20261222git.431d0b6-1.fc45.noarch.rpm": "hid-tmff2-0.83-20261222git.431d0b6-1.fc45.noarch.323eefae.rpm",
+     "hid-tmff2-akmod-modules-0.83^20261222git.431d0b6-1.fc45.noarch.rpm": "hid-tmff2-akmod-modules-0.83-20261222git.431d0b6-1.fc45.noarch.7adc13f4.rpm",
+     "kmod-hid-tmff2-7.3.11-300.fc45.x86_64-0.83^20261222git.431d0b6-1.fc45.x86_64.rpm": "kmod-hid-tmff2-7.3.11-300.fc45.x86_64-0.83-20261222git.431d0b6-1.fc45.x86_64.c9c21109.rpm"
     },
-    "fingerprint": "ea925b30f3cc1e801e2cab0647fb5786117deb50a0b5463bbfdce42d55b78f9d",
+    "fingerprint": "4ba8c01a81d66baaf0beeb462dc568d4fa8d3a0dcb97bb9c016af48830bd7286",
     "kernel": "7.3.11-300.fc45.x86_64",
-    "recipe": "5f645c1b2e9b7ae364f5af6bac6f58b2ba98423c053af55c7a1ece5a6a317b48",
+    "recipe": "ae04ce0ea75201e4a8ab83e2d33aceea3adbb8bbee9f9923a62a7a2a0932a1b2",
     "source": [
      "git:https://github.com/Kimplul/hid-tmff2.git 431d0b63e2b7bbd51251f07a5a65adb67b980564"
     ]
@@ -50,13 +50,13 @@
   "kvmfr": [
    {
     "assets": {
-     "kmod-kvmfr-7.3.11-300.fc45.x86_64-8~rc1-1.fc45.x86_64.rpm": "kmod-kvmfr-7.3.11-300.fc45.x86_64-8.rc1-1.fc45.x86_64.b2945e5a.rpm",
-     "kvmfr-kmod-common-8~rc1-1.fc45.x86_64.rpm": "kvmfr-kmod-common-8.rc1-1.fc45.x86_64.e2d13bf3.rpm",
-     "looking-glass-client-8~rc1-1.fc45.x86_64.rpm": "looking-glass-client-8.rc1-1.fc45.x86_64.24ba3175.rpm"
+     "kmod-kvmfr-7.3.11-300.fc45.x86_64-8~rc1-1.fc45.x86_64.rpm": "kmod-kvmfr-7.3.11-300.fc45.x86_64-8.rc1-1.fc45.x86_64.7f8d71d7.rpm",
+     "kvmfr-kmod-common-8~rc1-1.fc45.x86_64.rpm": "kvmfr-kmod-common-8.rc1-1.fc45.x86_64.ecb42b5e.rpm",
+     "looking-glass-client-8~rc1-1.fc45.x86_64.rpm": "looking-glass-client-8.rc1-1.fc45.x86_64.2c71a748.rpm"
     },
-    "fingerprint": "542439c6e0758554833d47b5a6e776ac100811e9e72609649a23665456e0b439",
+    "fingerprint": "65659ea0882ccf6890598667bbfe892919c9f9c1764f0ad5f0b3cce060aeec4e",
     "kernel": "7.3.11-300.fc45.x86_64",
-    "recipe": "8e26717f34fc795f79c7c2600eb32c9ff20287e1676e2e5e617b022325076098",
+    "recipe": "df12ec7fc71db39623ee2f6f330cb96be026dceffd7980c3f7121e5504a077c9",
     "source": [
      "git:https://github.com/gnif/LookingGlass.git B8-rc1 1b485305d9267207701d01adbe7907e90bfd6990",
      "lib:elfutils-devel-0.197",
@@ -88,13 +88,13 @@
   "new-lg4ff": [
    {
     "assets": {
-     "kmod-new-lg4ff-7.3.11-300.fc45.x86_64-0.5.0^20250528git.2092db1-1.fc45.x86_64.rpm": "kmod-new-lg4ff-7.3.11-300.fc45.x86_64-0.5.0-20250528git.2092db1-1.fc45.x86_64.e07f389c.rpm",
-     "new-lg4ff-0.5.0^20250528git.2092db1-1.fc45.noarch.rpm": "new-lg4ff-0.5.0-20250528git.2092db1-1.fc45.noarch.07ece685.rpm",
-     "new-lg4ff-akmod-modules-0.5.0^20250528git.2092db1-1.fc45.noarch.rpm": "new-lg4ff-akmod-modules-0.5.0-20250528git.2092db1-1.fc45.noarch.1fe5f5ec.rpm"
+     "kmod-new-lg4ff-7.3.11-300.fc45.x86_64-0.5.0^20250528git.2092db1-1.fc45.x86_64.rpm": "kmod-new-lg4ff-7.3.11-300.fc45.x86_64-0.5.0-20250528git.2092db1-1.fc45.x86_64.e1a425cd.rpm",
+     "new-lg4ff-0.5.0^20250528git.2092db1-1.fc45.noarch.rpm": "new-lg4ff-0.5.0-20250528git.2092db1-1.fc45.noarch.ec58cb0d.rpm",
+     "new-lg4ff-akmod-modules-0.5.0^20250528git.2092db1-1.fc45.noarch.rpm": "new-lg4ff-akmod-modules-0.5.0-20250528git.2092db1-1.fc45.noarch.c931905b.rpm"
     },
-    "fingerprint": "ed35328cec0f932e06003e3ef5547fb7f67899df384c60f82e81cc7ba14473a3",
+    "fingerprint": "27fe6f3b95e56e5307a0062d08b4855029670af03eb81fc2610c95f6af77e77e",
     "kernel": "7.3.11-300.fc45.x86_64",
-    "recipe": "31f28a53e8b0c63bab96248545a51c03641f5c4573cb7eb1fcb997703f1a5b63",
+    "recipe": "438dea2257d59dae6a3a83d6bed41145fd0b75c6df104dc6207773bd1c147348",
     "source": [
      "git:https://github.com/berarma/new-lg4ff.git 2092db19f7b40854e0427a1b2e39eda9f8d0c3cd"
     ]
@@ -103,12 +103,12 @@
   "nvidia": [
    {
     "assets": {
-     "kmod-nvidia-7.3.11-300.fc45.x86_64-620.85.02-3.fc45.x86_64.rpm": "kmod-nvidia-7.3.11-300.fc45.x86_64-620.85.02-3.fc45.x86_64.5f4858c6.rpm",
-     "nvidia-kmod-common-620.85.02-1.fc45.noarch.rpm": "nvidia-kmod-common-620.85.02-1.fc45.noarch.479b200b.rpm"
+     "kmod-nvidia-7.3.11-300.fc45.x86_64-620.85.02-3.fc45.x86_64.rpm": "kmod-nvidia-7.3.11-300.fc45.x86_64-620.85.02-3.fc45.x86_64.e60464cd.rpm",
+     "nvidia-kmod-common-620.85.02-1.fc45.noarch.rpm": "nvidia-kmod-common-620.85.02-1.fc45.noarch.6492ee7b.rpm"
     },
-    "fingerprint": "4bacd7c409c797c26d979a86398d3ab6c15efe77f6caead639ed025d924888a7",
+    "fingerprint": "d3e8781dce59aab4da70be0837d507dcce6729adea62798288134d17ff7df5ae",
     "kernel": "7.3.11-300.fc45.x86_64",
-    "recipe": "abd776ba1febaa3b4faf257d2b3c191e8ed3de7f287bddde9bbeb14e12e077c8",
+    "recipe": "71ab70d006ab851bd98a12f1b7179fefca8bcf4d0d689c49113121161ae6f816",
     "source": [
      "dnf:akmod-nvidia-620.85.02-3.fc45.x86_64.rpm",
      "dnf:nvidia-kmod-common-620.85.02-1.fc45.noarch.rpm"
@@ -118,12 +118,12 @@
   "openrazer": [
    {
     "assets": {
-     "kmod-openrazer-7.3.11-300.fc45.x86_64-3.12.5-1.fc45.x86_64.rpm": "kmod-openrazer-7.3.11-300.fc45.x86_64-3.12.5-1.fc45.x86_64.91a82efe.rpm",
-     "openrazer-kmod-common-3.12.5-1.fc45.x86_64.rpm": "openrazer-kmod-common-3.12.5-1.fc45.x86_64.4f569347.rpm"
+     "kmod-openrazer-7.3.11-300.fc45.x86_64-3.12.5-1.fc45.x86_64.rpm": "kmod-openrazer-7.3.11-300.fc45.x86_64-3.12.5-1.fc45.x86_64.b30e207e.rpm",
+     "openrazer-kmod-common-3.12.5-1.fc45.x86_64.rpm": "openrazer-kmod-common-3.12.5-1.fc45.x86_64.86498d1b.rpm"
     },
-    "fingerprint": "15a867b2bdf3ae3c2afc32878a12b230bee8062a95d4c3913ad30348cca29f45",
+    "fingerprint": "8860de4421b55f00cb6fb52b7500f57fd8ef59239512bc628180bea3c18e3737",
     "kernel": "7.3.11-300.fc45.x86_64",
-    "recipe": "b6a0963769ab0e0ab8d589bd91f7e2f0c33b7f2ff67ddd3f4fc98066a0042c73",
+    "recipe": "1e4913b4d306d7c5b92233dbe58e9aba4ede831e9352a9ba19ebba818e94c2d6",
     "source": [
      "git:https://github.com/openrazer/openrazer.git v3.12.5 f7626d0003e03a43f7ea8b449140c81426dc3eb2",
      "lib:python3-devel-3.15.3"
@@ -133,19 +133,19 @@
   "openzfs": [
    {
     "assets": {
-     "kmod-zfs-7.3.11-300.fc45.x86_64-2.4.5-1.fc45.x86_64.rpm": "kmod-zfs-7.3.11-300.fc45.x86_64-2.4.5-1.fc45.x86_64.ce92bf1b.rpm",
-     "libnvpair3-2.4.5-1.fc45.x86_64.rpm": "libnvpair3-2.4.5-1.fc45.x86_64.2252de3a.rpm",
-     "libuutil3-2.4.5-1.fc45.x86_64.rpm": "libuutil3-2.4.5-1.fc45.x86_64.c3e81971.rpm",
-     "libzfs7-2.4.5-1.fc45.x86_64.rpm": "libzfs7-2.4.5-1.fc45.x86_64.5d696c37.rpm",
-     "libzpool7-2.4.5-1.fc45.x86_64.rpm": "libzpool7-2.4.5-1.fc45.x86_64.f08ad384.rpm",
-     "python3-pyzfs-2.4.5-1.fc45.noarch.rpm": "python3-pyzfs-2.4.5-1.fc45.noarch.f1cd7677.rpm",
-     "zfs-2.4.5-1.fc45.x86_64.rpm": "zfs-2.4.5-1.fc45.x86_64.6c59f7c5.rpm",
-     "zfs-dracut-2.4.5-1.fc45.noarch.rpm": "zfs-dracut-2.4.5-1.fc45.noarch.159d59f8.rpm",
-     "zfs-kmod-common-2.4.5-1.fc45.noarch.rpm": "zfs-kmod-common-2.4.5-1.fc45.noarch.65b33662.rpm"
+     "kmod-zfs-7.3.11-300.fc45.x86_64-2.4.5-1.fc45.x86_64.rpm": "kmod-zfs-7.3.11-300.fc45.x86_64-2.4.5-1.fc45.x86_64.3fc58bb3.rpm",
+     "libnvpair3-2.4.5-1.fc45.x86_64.rpm": "libnvpair3-2.4.5-1.fc45.x86_64.ff0de5fd.rpm",
+     "libuutil3-2.4.5-1.fc45.x86_64.rpm": "libuutil3-2.4.5-1.fc45.x86_64.2bcd393f.rpm",
+     "libzfs7-2.4.5-1.fc45.x86_64.rpm": "libzfs7-2.4.5-1.fc45.x86_64.9ba4b309.rpm",
+     "libzpool7-2.4.5-1.fc45.x86_64.rpm": "libzpool7-2.4.5-1.fc45.x86_64.289a391c.rpm",
+     "python3-pyzfs-2.4.5-1.fc45.noarch.rpm": "python3-pyzfs-2.4.5-1.fc45.noarch.02fe3c99.rpm",
+     "zfs-2.4.5-1.fc45.x86_64.rpm": "zfs-2.4.5-1.fc45.x86_64.f90eaaf5.rpm",
+     "zfs-dracut-2.4.5-1.fc45.noarch.rpm": "zfs-dracut-2.4.5-1.fc45.noarch.69d7ce69.rpm",
+     "zfs-kmod-common-2.4.5-1.fc45.noarch.rpm": "zfs-kmod-common-2.4.5-1.fc45.noarch.280c13c9.rpm"
     },
-    "fingerprint": "ee8f1d96b01ad5bdc822ad4c04b90128f93df83117768f23f0928256eda2bd93",
+    "fingerprint": "5515a93988f5526c57238f03c269bd01e413170b2960c4436298f0b714cf4ac7",
     "kernel": "7.3.11-300.fc45.x86_64",
-    "recipe": "5ff9da9d13bfb189670e7fc9b99978df4f8897a6d79a59283189c3688a5ef7fd",
+    "recipe": "9a623086dc0fd8cf7dd3b7ed6560bf96c5c1a3e19ff6b4d431bf41ce39241f84",
     "source": [
      "git:https://github.com/openzfs/zfs.git zfs-2.4.5 443d76f01410fe4e9365039b6950292a6a1d6119",
      "lib:elfutils-libelf-devel-0.197",
@@ -167,12 +167,12 @@
   "sc0710": [
    {
     "assets": {
-     "kmod-sc0710-7.3.11-300.fc45.x86_64-0^20261223git.f41a279-1.fc45.x86_64.rpm": "kmod-sc0710-7.3.11-300.fc45.x86_64-0-20261223git.f41a279-1.fc45.x86_64.281e9354.rpm",
-     "sc0710-0^20261223git.f41a279-1.fc45.noarch.rpm": "sc0710-0-20261223git.f41a279-1.fc45.noarch.1ce303cc.rpm"
+     "kmod-sc0710-7.3.11-300.fc45.x86_64-0^20261223git.f41a279-1.fc45.x86_64.rpm": "kmod-sc0710-7.3.11-300.fc45.x86_64-0-20261223git.f41a279-1.fc45.x86_64.84c7bee4.rpm",
+     "sc0710-0^20261223git.f41a279-1.fc45.noarch.rpm": "sc0710-0-20261223git.f41a279-1.fc45.noarch.61090251.rpm"
     },
-    "fingerprint": "c88444b5791a1343b09778ce970491e317045949a53920753b0e43b66d84004e",
+    "fingerprint": "71b302c4352958f112536f6557099fb89fff09fa68e23c87e3942c35cd2cfc81",
     "kernel": "7.3.11-300.fc45.x86_64",
-    "recipe": "85d2953a488a81b9936fd615f38295d736946ae3a4a0a90fa5bc8436ba6f28e1",
+    "recipe": "4ffb56098f7c2ac79b98498d9cde8339bec1f42e4a67a18df625622c1817874b",
     "source": [
      "git:https://github.com/Nakildias/sc0710.git f41a279f8abf7029a43662025e75172dfc4ac7d6"
     ]
@@ -181,13 +181,13 @@
   "v4l2loopback": [
    {
     "assets": {
-     "kmod-v4l2loopback-7.3.11-300.fc45.x86_64-0.15.4-1.fc45.x86_64.rpm": "kmod-v4l2loopback-7.3.11-300.fc45.x86_64-0.15.4-1.fc45.x86_64.315a56a5.rpm",
-     "v4l2loopback-0.15.4-1.fc45.x86_64.rpm": "v4l2loopback-0.15.4-1.fc45.x86_64.c0fc1a1c.rpm",
-     "v4l2loopback-akmod-modules-0.15.4-1.fc45.noarch.rpm": "v4l2loopback-akmod-modules-0.15.4-1.fc45.noarch.ac38e078.rpm"
+     "kmod-v4l2loopback-7.3.11-300.fc45.x86_64-0.15.4-1.fc45.x86_64.rpm": "kmod-v4l2loopback-7.3.11-300.fc45.x86_64-0.15.4-1.fc45.x86_64.2aa33573.rpm",
+     "v4l2loopback-0.15.4-1.fc45.x86_64.rpm": "v4l2loopback-0.15.4-1.fc45.x86_64.d0bd1492.rpm",
+     "v4l2loopback-akmod-modules-0.15.4-1.fc45.noarch.rpm": "v4l2loopback-akmod-modules-0.15.4-1.fc45.noarch.a3afb737.rpm"
     },
-    "fingerprint": "87fca9a739b2413e3526d6c400d0d3e81e5c20b09c09cec1ed9e683e4d6ae5b0",
+    "fingerprint": "305353e8d7d9d44cfc560cefc66f3ddb8da0a74ae1b7c9da6ef657ad6a276d3b",
     "kernel": "7.3.11-300.fc45.x86_64",
-    "recipe": "21110c7c62ea578aadc5b0a270631f8c1f3c890fb3b2d9468fd7728d0e0ba857",
+    "recipe": "decf2ea74b9cba76ab347b4f2dfc783e856b6323e4e6bca038f3417090703f99",
     "source": [
      "git:https://github.com/v4l2loopback/v4l2loopback.git v0.15.4 0f9ee86760b7f2bea174b7e3e7a1d38845da0ab4"
     ]
@@ -196,12 +196,12 @@
   "wl": [
    {
     "assets": {
-     "broadcom-wl-6.30.223.271-1.fc45.noarch.rpm": "broadcom-wl-6.30.223.271-1.fc45.noarch.6991d17b.rpm",
-     "kmod-wl-7.3.11-300.fc45.x86_64-6.30.223.271-1.fc45.x86_64.rpm": "kmod-wl-7.3.11-300.fc45.x86_64-6.30.223.271-1.fc45.x86_64.83468265.rpm"
+     "broadcom-wl-6.30.223.271-1.fc45.noarch.rpm": "broadcom-wl-6.30.223.271-1.fc45.noarch.898494f6.rpm",
+     "kmod-wl-7.3.11-300.fc45.x86_64-6.30.223.271-1.fc45.x86_64.rpm": "kmod-wl-7.3.11-300.fc45.x86_64-6.30.223.271-1.fc45.x86_64.9821163c.rpm"
     },
-    "fingerprint": "1bcaebdcef74e7ada8b25d0fd5dcb72878158da527b97e2357df7b9280eccb02",
+    "fingerprint": "c73eb349eaa911dc14635bd608b5bcd384a00c829c5fafff254eeb612934d551",
     "kernel": "7.3.11-300.fc45.x86_64",
-    "recipe": "4c73f81650a7dc5a41f3f6854c0974ef5dc44497978a72839782e579446e234d",
+    "recipe": "baddb1b1669625b1c4b70871770c51c6c541b6b31c34c9359e424c3d86776431",
     "source": [
      "git:https://github.com/rpmfusion/broadcom-wl.git e5ca63ae46a9da7fe0f15804cbf23f936888f170",
      "git:https://github.com/rpmfusion/wl-kmod.git 9cbf5bf8d48fcdd05b46e777a0f66e54500ea2be",
@@ -212,14 +212,14 @@
   "xpad": [
    {
     "assets": {
-     "kmod-xone-7.3.11-300.fc45.x86_64-0.6.2-1.fc45.x86_64.rpm": "kmod-xone-7.3.11-300.fc45.x86_64-0.6.2-1.fc45.x86_64.74cb72ba.rpm",
-     "kmod-xpad-noone-7.3.11-300.fc45.x86_64-0^20261218gitcce7da6-1.fc45.x86_64.rpm": "kmod-xpad-noone-7.3.11-300.fc45.x86_64-0-20261218gitcce7da6-1.fc45.x86_64.e2291e46.rpm",
-     "kmod-xpadneo-7.3.11-300.fc45.x86_64-0.10.6-1.fc45.x86_64.rpm": "kmod-xpadneo-7.3.11-300.fc45.x86_64-0.10.6-1.fc45.x86_64.31e5e1a8.rpm",
-     "xpad-kmod-common-1.0-3.fc45.noarch.rpm": "xpad-kmod-common-1.0-3.fc45.noarch.88582daa.rpm"
+     "kmod-xone-7.3.11-300.fc45.x86_64-0.6.2-1.fc45.x86_64.rpm": "kmod-xone-7.3.11-300.fc45.x86_64-0.6.2-1.fc45.x86_64.710c2743.rpm",
+     "kmod-xpad-noone-7.3.11-300.fc45.x86_64-0^20261218gitcce7da6-1.fc45.x86_64.rpm": "kmod-xpad-noone-7.3.11-300.fc45.x86_64-0-20261218gitcce7da6-1.fc45.x86_64.e5bc18e6.rpm",
+     "kmod-xpadneo-7.3.11-300.fc45.x86_64-0.10.6-1.fc45.x86_64.rpm": "kmod-xpadneo-7.3.11-300.fc45.x86_64-0.10.6-1.fc45.x86_64.1080de6b.rpm",
+     "xpad-kmod-common-1.0-3.fc45.noarch.rpm": "xpad-kmod-common-1.0-3.fc45.noarch.36e2147a.rpm"
     },
-    "fingerprint": "ee00f94fd9031ed9b14364e638703c8f732af8114c0fb446fc80152e33680b73",
+    "fingerprint": "e5ceb871f15d453c7449881e22374c40322a2d64d83e08852b73f16d231645d9",
     "kernel": "7.3.11-300.fc45.x86_64",
-    "recipe": "7456b54ed8cfc04bc34e215d3e56911fca49fb754c6d79286f758530d4a2e5e1",
+    "recipe": "655d2b793b259bce846cd2d82d4c75033ee987d0968eff1fcbf360cef3dbc954",
     "source": [
      "dnf:akmod-xone-0.6.2-1.fc45.x86_64.rpm",
      "dnf:akmod-xpad-noone-0^20261218gitcce7da6-1.fc45.x86_64.rpm",
@@ -231,19 +231,62 @@
   "zenergy": [
    {
     "assets": {
-     "kmod-zenergy-7.3.11-300.fc45.x86_64-1.0^20261115git.2a40d24-1.fc45.x86_64.rpm": "kmod-zenergy-7.3.11-300.fc45.x86_64-1.0-20261115git.2a40d24-1.fc45.x86_64.45489b78.rpm",
-     "zenergy-1.0^20261115git.2a40d24-1.fc45.noarch.rpm": "zenergy-1.0-20261115git.2a40d24-1.fc45.noarch.0b2478d8.rpm",
-     "zenergy-akmod-modules-1.0^20261115git.2a40d24-1.fc45.noarch.rpm": "zenergy-akmod-modules-1.0-20261115git.2a40d24-1.fc45.noarch.f4f5417d.rpm"
+     "kmod-zenergy-7.3.11-300.fc45.x86_64-1.0^20261115git.2a40d24-1.fc45.x86_64.rpm": "kmod-zenergy-7.3.11-300.fc45.x86_64-1.0-20261115git.2a40d24-1.fc45.x86_64.0a714d13.rpm",
+     "zenergy-1.0^20261115git.2a40d24-1.fc45.noarch.rpm": "zenergy-1.0-20261115git.2a40d24-1.fc45.noarch.24ae2551.rpm",
+     "zenergy-akmod-modules-1.0^20261115git.2a40d24-1.fc45.noarch.rpm": "zenergy-akmod-modules-1.0-20261115git.2a40d24-1.fc45.noarch.eb845df6.rpm"
     },
-    "fingerprint": "3cdae8724d4c14e066ecf4b3fe8207abdda62b6beb7c856e5b5430867a7e7fcf",
+    "fingerprint": "9af4f6a73139c5e5b5a6bf145d6c00417513b483a71424e568cd494ce3c1a769",
     "kernel": "7.3.11-300.fc45.x86_64",
-    "recipe": "c06cf28c870f36ecc47aec97b8c5ef9279e328cd370f08e0b3b8aa5155dd51b1",
+    "recipe": "0d155bc87df0cfd39c108f8ca7ffcd12151275f503b373e2dd9319e6de4911e5",
     "source": [
      "git:https://github.com/BoukeHaarsma23/zenergy.git 2a40d24d9253298b3b7a7098e07895e72fef291c"
     ]
    }
   ]
  },
- "retired": {},
+ "retired": {
+  "broadcom-wl-6.30.223.271-1.fc45.noarch.6991d17b.rpm": "2026-12-31T16:54:18+00:00",
+  "displaylink-6.4.0-2.fc45.x86_64.4ce1cfec.rpm": "2026-12-31T16:54:18+00:00",
+  "hid-fanatecff-0.3.2-1.fc45.noarch.b5d6bd56.rpm": "2026-12-31T16:54:18+00:00",
+  "hid-fanatecff-akmod-modules-0.3.2-1.fc45.noarch.acf164c6.rpm": "2026-12-31T16:54:18+00:00",
+  "hid-tmff2-0.83-20261222git.431d0b6-1.fc45.noarch.ace13425.rpm": "2026-12-31T16:54:18+00:00",
+  "hid-tmff2-akmod-modules-0.83-20261222git.431d0b6-1.fc45.noarch.b706e24d.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-evdi-7.3.11-300.fc45.x86_64-1.15.1-1.fc45.x86_64.d3528ccb.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-hid-fanatecff-7.3.11-300.fc45.x86_64-0.3.2-1.fc45.x86_64.03d0d127.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-hid-tmff2-7.3.11-300.fc45.x86_64-0.83-20261222git.431d0b6-1.fc45.x86_64.110720d0.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-kvmfr-7.3.11-300.fc45.x86_64-8.rc1-1.fc45.x86_64.b2945e5a.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-new-lg4ff-7.3.11-300.fc45.x86_64-0.5.0-20250528git.2092db1-1.fc45.x86_64.e07f389c.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-nvidia-7.3.11-300.fc45.x86_64-620.85.02-3.fc45.x86_64.5f4858c6.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-openrazer-7.3.11-300.fc45.x86_64-3.12.5-1.fc45.x86_64.91a82efe.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-sc0710-7.3.11-300.fc45.x86_64-0-20261223git.f41a279-1.fc45.x86_64.281e9354.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-v4l2loopback-7.3.11-300.fc45.x86_64-0.15.4-1.fc45.x86_64.315a56a5.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-wl-7.3.11-300.fc45.x86_64-6.30.223.271-1.fc45.x86_64.83468265.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-xone-7.3.11-300.fc45.x86_64-0.6.2-1.fc45.x86_64.74cb72ba.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-xpad-noone-7.3.11-300.fc45.x86_64-0-20261218gitcce7da6-1.fc45.x86_64.e2291e46.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-xpadneo-7.3.11-300.fc45.x86_64-0.10.6-1.fc45.x86_64.31e5e1a8.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-zenergy-7.3.11-300.fc45.x86_64-1.0-20261115git.2a40d24-1.fc45.x86_64.45489b78.rpm": "2026-12-31T16:54:18+00:00",
+  "kmod-zfs-7.3.11-300.fc45.x86_64-2.4.5-1.fc45.x86_64.ce92bf1b.rpm": "2026-12-31T16:54:18+00:00",
+  "kvmfr-kmod-common-8.rc1-1.fc45.x86_64.e2d13bf3.rpm": "2026-12-31T16:54:18+00:00",
+  "libevdi-1.15.1-3.fc45.x86_64.addc8dea.rpm": "2026-12-31T16:54:18+00:00",
+  "libnvpair3-2.4.5-1.fc45.x86_64.2252de3a.rpm": "2026-12-31T16:54:18+00:00",
+  "libuutil3-2.4.5-1.fc45.x86_64.c3e81971.rpm": "2026-12-31T16:54:18+00:00",
+  "libzfs7-2.4.5-1.fc45.x86_64.5d696c37.rpm": "2026-12-31T16:54:18+00:00",
+  "libzpool7-2.4.5-1.fc45.x86_64.f08ad384.rpm": "2026-12-31T16:54:18+00:00",
+  "looking-glass-client-8.rc1-1.fc45.x86_64.24ba3175.rpm": "2026-12-31T16:54:18+00:00",
+  "new-lg4ff-0.5.0-20250528git.2092db1-1.fc45.noarch.07ece685.rpm": "2026-12-31T16:54:18+00:00",
+  "new-lg4ff-akmod-modules-0.5.0-20250528git.2092db1-1.fc45.noarch.1fe5f5ec.rpm": "2026-12-31T16:54:18+00:00",
+  "nvidia-kmod-common-620.85.02-1.fc45.noarch.479b200b.rpm": "2026-12-31T16:54:18+00:00",
+  "openrazer-kmod-common-3.12.5-1.fc45.x86_64.4f569347.rpm": "2026-12-31T16:54:18+00:00",
+  "python3-pyzfs-2.4.5-1.fc45.noarch.f1cd7677.rpm": "2026-12-31T16:54:18+00:00",
+  "sc0710-0-20261223git.f41a279-1.fc45.noarch.1ce303cc.rpm": "2026-12-31T16:54:18+00:00",
+  "v4l2loopback-0.15.4-1.fc45.x86_64.c0fc1a1c.rpm": "2026-12-31T16:54:18+00:00",
+  "v4l2loopback-akmod-modules-0.15.4-1.fc45.noarch.ac38e078.rpm": "2026-12-31T16:54:18+00:00",
+  "xpad-kmod-common-1.0-3.fc45.noarch.88582daa.rpm": "2026-12-31T16:54:18+00:00",
+  "zenergy-1.0-20261115git.2a40d24-1.fc45.noarch.0b2478d8.rpm": "2026-12-31T16:54:18+00:00",
+  "zenergy-akmod-modules-1.0-20261115git.2a40d24-1.fc45.noarch.f4f5417d.rpm": "2026-12-31T16:54:18+00:00",
+  "zfs-2.4.5-1.fc45.x86_64.6c59f7c5.rpm": "2026-12-31T16:54:18+00:00",
+  "zfs-dracut-2.4.5-1.fc45.noarch.159d59f8.rpm": "2026-12-31T16:54:18+00:00",
+  "zfs-kmod-common-2.4.5-1.fc45.noarch.65b33662.rpm": "2026-12-31T16:54:18+00:00"
+ },
  "version": 1
 }
