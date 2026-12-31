@@ -2,18 +2,17 @@
  "packages": {
   "albino": {
    "assets": {
-    "albino-5.1.0-4.20261231git09afb19.mink.fc45.x86_64.rpm": "albino-5.1.0-4.20261231git09afb19.mink.fc45.x86_64.7c085276.rpm"
+    "albino-5.1.0-5.20261231git77dea3c.mink.fc45.x86_64.rpm": "albino-5.1.0-5.20261231git77dea3c.mink.fc45.x86_64.ec22b69a.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "de13e33b01e8f317c39b76e2ebfeabb56734ed1bb0744afc4deed19ae74c0b7d",
+   "fingerprint": "82d0660bc31896c0ec2f12f34cf181af902aa8ff041f4de7c0f4c917979fb172",
    "helpers": 1,
    "links": {
     "gtk4-devel": "4.24.2",
     "webkitgtk6.0-devel": "2.54.5"
    },
-   "n": 4,
+   "n": 5,
    "reasons": [
-    "recipe changed",
     "pin moved"
    ],
    "recipe": "9d9ffc75d05056e2dbf4d3349619f0046ca79591de09da190f7aa592124b7749",
@@ -23,11 +22,11 @@
      "albino",
      "5.1.0",
      "x86_64",
-     "20261231git09afb19"
+     "20261231git77dea3c"
     ]
    ],
    "source": [
-    "reynard:albino=c48b4f83226defa378303a6bb8a4f6ba9a090e2c"
+    "reynard:albino=1649802ddaa5d60e7b557b25b8a97aff5f2239f9"
    ]
   },
   "asdcontrol": {
@@ -85,19 +84,18 @@
   },
   "burrow": {
    "assets": {
-    "burrow-1.3.1-8.20261231git09afb19.mink.fc45.x86_64.rpm": "burrow-1.3.1-8.20261231git09afb19.mink.fc45.x86_64.14b8e774.rpm"
+    "burrow-1.3.1-9.20261231gitcddb14a.mink.fc45.x86_64.rpm": "burrow-1.3.1-9.20261231gitcddb14a.mink.fc45.x86_64.15bf7402.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "42730dc1764e2372ec086803933559b8a3e121358f183f6c4ae094f883c8eedf",
+   "fingerprint": "bffe721eb0001299c4725d4f111befa3c340f30cddfa007efce8a103d395dbfa",
    "helpers": 1,
    "links": {
     "fontconfig-devel": "2.18.4",
     "libxkbcommon-devel": "1.13.1",
     "wayland-devel": "1.26.0"
    },
-   "n": 8,
+   "n": 9,
    "reasons": [
-    "recipe changed",
     "pin moved"
    ],
    "recipe": "b8a49a64775f5fec53bc1d26077e34ef6f02b47af9e9325b6f6563e441c5d481",
@@ -107,11 +105,11 @@
      "burrow",
      "1.3.1",
      "x86_64",
-     "20261231git09afb19"
+     "20261231gitcddb14a"
     ]
    ],
    "source": [
-    "reynard:burrow=5058c2a8af300ad9e786baf5714358994f36f3d1,dook=0ed363df7e2a25c4af7cacf82796687e978e95f9"
+    "reynard:burrow=3821835a2f6319f10350c553299fae593eb3afe2,dook=0ed363df7e2a25c4af7cacf82796687e978e95f9"
    ]
   },
   "collar": {
@@ -152,18 +150,17 @@
   },
   "den": {
    "assets": {
-    "den-1.8.0-15.20261231git09afb19.mink.fc45.x86_64.rpm": "den-1.8.0-15.20261231git09afb19.mink.fc45.x86_64.41aed964.rpm"
+    "den-1.8.0-16.20261231git218e1c4.mink.fc45.x86_64.rpm": "den-1.8.0-16.20261231git218e1c4.mink.fc45.x86_64.26ac6d11.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "127bc46c959bacd783b48119a89d7e02ff7a7e81b59a96fff39cc6162b924fb7",
+   "fingerprint": "f81e6262bebee9690c54490e2e3064e108f4140e43ae05eb46fd7c69d51e4e85",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 15,
+   "n": 16,
    "reasons": [
-    "recipe changed",
     "pin moved"
    ],
    "recipe": "222a8d9bf4d5fccd04baba4ba851502004c8cdb55e4dad91c3cf11dbb3976190",
@@ -173,11 +170,11 @@
      "den",
      "1.8.0",
      "x86_64",
-     "20261231git09afb19"
+     "20261231git218e1c4"
     ]
    ],
    "source": [
-    "reynard:den=639c9a55b5d2bfb31c3abe7e8ecea4c0edebd22f"
+    "reynard:den=c580b6aa6134c2674721ae8bea311c316fa5e364"
    ]
   },
   "disktree": {
@@ -1014,17 +1011,15 @@
   },
   "nvim": {
    "assets": {
-    "reynard-nvim-2026.12.31-1.git09afb19.mink.fc45.x86_64.rpm": "reynard-nvim-2026.12.31-1.git09afb19.mink.fc45.x86_64.f26e26d1.rpm"
+    "reynard-nvim-2026.12.31-2.git120fb1c.mink.fc45.x86_64.rpm": "reynard-nvim-2026.12.31-2.git120fb1c.mink.fc45.x86_64.9a9d28bd.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "c5a9f7a9bf0dd34573af125fa2a782d3f2d38986c5c17e90c04fe053bad5f899",
+   "fingerprint": "c98e41dd73686077e9b77cf691d3e893764d9246b6bf75a2c345f1701db8ebfa",
    "helpers": 1,
    "links": {},
-   "n": 1,
+   "n": 2,
    "reasons": [
-    "new RPM: reynard-nvim",
-    "RPM dropped: anarchy-nvim",
-    "recipe changed"
+    "pin moved"
    ],
    "recipe": "68b9494a911cfeb98e38e3b84f47758d441faea3fbe1c52ec2375d86b1069195",
    "republish": {},
@@ -1033,11 +1028,11 @@
      "reynard-nvim",
      "2026.12.31",
      "x86_64",
-     "git09afb19"
+     "git120fb1c"
     ]
    ],
    "source": [
-    "reynard:nvim=e83022204b170e9195a899fc22cd47bde04acea7"
+    "reynard:nvim=af7590a4d59851639846b6984d11670f70f5e6e3"
    ]
   },
   "ollama": {
@@ -1392,10 +1387,10 @@
   },
   "rouse": {
    "assets": {
-    "rouse-0.1.2-13.20261231git09afb19.mink.fc45.x86_64.rpm": "rouse-0.1.2-13.20261231git09afb19.mink.fc45.x86_64.d436befe.rpm"
+    "rouse-0.1.2-14.20261231gitcddb14a.mink.fc45.x86_64.rpm": "rouse-0.1.2-14.20261231gitcddb14a.mink.fc45.x86_64.438a78fa.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "27d3d4f80cf74307f4d8308155fad27cc44c2bee0da39e1d641b46f599427278",
+   "fingerprint": "3794e7cbfae92df88a592a64d4dfd64659c4a03ac3277d4852feabf721b1bb66",
    "helpers": 1,
    "links": {
     "freetype-devel": "2.14.3",
@@ -1404,9 +1399,8 @@
     "libxkbcommon-devel": "1.13.1",
     "systemd-devel": "262.2"
    },
-   "n": 13,
+   "n": 14,
    "reasons": [
-    "recipe changed",
     "pin moved"
    ],
    "recipe": "0cc238ec1374053e84c5e1134faee53309bb8f137730d467024ca2ac87d10d99",
@@ -1416,19 +1410,19 @@
      "rouse",
      "0.1.2",
      "x86_64",
-     "20261231git09afb19"
+     "20261231gitcddb14a"
     ]
    ],
    "source": [
-    "reynard:rouse=7a2158ac1b46dc0e3278c7df3c5d09aae0dd58ea"
+    "reynard:rouse=83febc81c951dd27bf2d7cbd8263e5303baa4f3e"
    ]
   },
   "snare": {
    "assets": {
-    "snare-1.27.0-7.20261231git09afb19.mink.fc45.x86_64.rpm": "snare-1.27.0-7.20261231git09afb19.mink.fc45.x86_64.3a557381.rpm"
+    "snare-1.27.0-8.20261231gitd9d7b44.mink.fc45.x86_64.rpm": "snare-1.27.0-8.20261231gitd9d7b44.mink.fc45.x86_64.62746704.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "78f6835e920e646e8a212499956d1821ce5a8375fb58456fa50dd69e3306c694",
+   "fingerprint": "21216a71aa79e4995e307a91c2329918f8506d8c22557022c0a48155b07602c2",
    "helpers": 1,
    "links": {
     "layer-shell-qt-devel": "6.8.4",
@@ -1438,9 +1432,8 @@
     "wayland-devel": "1.26.0",
     "wayland-protocols-devel": "1.50"
    },
-   "n": 7,
+   "n": 8,
    "reasons": [
-    "recipe changed",
     "pin moved"
    ],
    "recipe": "7237c515cbd774504f183a6547678d1a07761db6cc3a0656ac62e71617d25d58",
@@ -1450,11 +1443,11 @@
      "snare",
      "1.27.0",
      "x86_64",
-     "20261231git09afb19"
+     "20261231gitd9d7b44"
     ]
    ],
    "source": [
-    "reynard:snare=6faa4f658c007911950c5184963ff4be687f7fd9"
+    "reynard:snare=eee8e10fcbcaa74f21ca8fe66686146475754337"
    ]
   },
   "ssh-tpm-agent": {
@@ -1522,18 +1515,17 @@
   },
   "trail": {
    "assets": {
-    "trail-0.1.0-5.20261231git09afb19.mink.fc45.x86_64.rpm": "trail-0.1.0-5.20261231git09afb19.mink.fc45.x86_64.60ac948d.rpm"
+    "trail-0.1.0-6.20261231gitc583996.mink.fc45.x86_64.rpm": "trail-0.1.0-6.20261231gitc583996.mink.fc45.x86_64.3b764321.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "c61d070d0d9dc666a54f9946d898ecb2ba74e27ecdde7e91f18b8721e93a625b",
+   "fingerprint": "55318856ea8091c99cdae6c540dc17de6b1a8dd9cac292dca8c1004778088b40",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 5,
+   "n": 6,
    "reasons": [
-    "recipe changed",
     "pin moved"
    ],
    "recipe": "3559c57866cf2fb74a988e2dd2427e69440e420724cc81c67d58f639be853b27",
@@ -1543,11 +1535,11 @@
      "trail",
      "0.1.0",
      "x86_64",
-     "20261231git09afb19"
+     "20261231gitc583996"
     ]
    ],
    "source": [
-    "reynard:trail=93aa344a002f285c0dda8934fec2a06b61f4253f"
+    "reynard:trail=081e01136d5abd596cf8c0beebe7db6b2df57a63"
    ]
   },
   "try": {
@@ -1670,10 +1662,10 @@
   },
   "warren": {
    "assets": {
-    "warren-0.5.2-4.20261231git09afb19.mink.fc45.x86_64.rpm": "warren-0.5.2-4.20261231git09afb19.mink.fc45.x86_64.75f11092.rpm"
+    "warren-0.5.2-5.20261231gitd5d0160.mink.fc45.x86_64.rpm": "warren-0.5.2-5.20261231gitd5d0160.mink.fc45.x86_64.e5ce2743.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "86c09b39339e924cc34d0ec4882e6267156d37916b91e0aecd7ce526dad5f13d",
+   "fingerprint": "9cfb45461999f260b45fc24beff55d9b694b712433739ec8bf5b1ce293a6316d",
    "helpers": 1,
    "links": {
     "dbus-devel": "1.16.6",
@@ -1686,9 +1678,8 @@
     "vulkan-loader-devel": "1.4.363.0",
     "wayland-devel": "1.26.0"
    },
-   "n": 4,
+   "n": 5,
    "reasons": [
-    "recipe changed",
     "pin moved"
    ],
    "recipe": "6466399ae4db4bff8460de1d04d3f897303e6c2b1f7936698dae4a0546291990",
@@ -1698,11 +1689,11 @@
      "warren",
      "0.5.2",
      "x86_64",
-     "20261231git09afb19"
+     "20261231gitd5d0160"
     ]
    ],
    "source": [
-    "reynard:warren=3ce38a53266a63bcc6ea8fe7e9252f14938cc5ad"
+    "reynard:warren=3bf9a21cb33589c9d46ce2e95de876cbd19e6e97"
    ]
   },
   "whisper-cpp": {
