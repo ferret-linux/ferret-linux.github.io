@@ -14,7 +14,7 @@ function syncRepoHeader(repo) {
   const wordmark = $('navbar-repo-name');
   const repoCmd = $('repo-cmd');
   if (wordmark) wordmark.textContent = info.wordmark;
-  if (repoCmd) repoCmd.textContent = `sudo curl -fsSLo /etc/yum.repos.d/${info.repoFile} https://ferret-linux.github.io/repo/${info.repoFile}`;
+  if (repoCmd) repoCmd.textContent = `sudo curl -fsSLo /etc/yum.repos.d/${info.repoFile} https://reynard-linux.github.io/repo/${info.repoFile}`;
 }
 
 function switchRepo(repo) {
@@ -66,7 +66,7 @@ async function loadRepo(repo) {
     const recovery = err.unsupported
       ? 'Open this page in a current version of Chrome or Firefox, or browse'
       : 'Check your connection and reload, or browse';
-    list.innerHTML = stateBox('Couldn\'t load the package list', `${esc(err.message)}. ${recovery} <a href="https://github.com/ferret-linux/packages">the packages repo on GitHub</a>.`);
+    list.innerHTML = stateBox('Couldn\'t load the package list', `${esc(err.message)}. ${recovery} <a href="https://github.com/reynard-linux/packages">the packages repo on GitHub</a>.`);
   }
 }
 

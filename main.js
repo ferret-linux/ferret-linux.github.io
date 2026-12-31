@@ -1,5 +1,5 @@
 // Ferret Linux: split-flap board, world shaders, image picker, copy buttons. No dependencies.
-const REG = "ghcr.io/ferret-linux/";
+const REG = "ghcr.io/reynard-linux/";
 const CHARS = " abcdefghijklmnopqrstuvwxyz0123456789-";
 const REDUCE = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const NARROW = matchMedia("(max-width: 600px)");

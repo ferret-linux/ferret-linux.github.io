@@ -28,7 +28,7 @@
       </div>
       <a href="tools/">Tools</a>
       <a href="repo/packages.html">Packages</a>
-      <a href="https://github.com/ferret-linux" aria-label="GitHub"><i class="i i-github" aria-hidden="true"></i></a>
+      <a href="https://github.com/reynard-linux" aria-label="GitHub"><i class="i i-github" aria-hidden="true"></i></a>
     </nav>
   </div>
 </header>
@@ -41,7 +41,7 @@
     <p class="lede">Four Fedora bootc distros with drivers, codecs and ZFS already in. Signed, and rebuilt five times a day.</p>
 
     <div class="board" data-hold>
-      <div class="board__bar"><span class="board__prefix" aria-hidden="true">ghcr.io/ferret-linux/</span><span class="board__tag" aria-hidden="true">:latest</span></div>
+      <div class="board__bar"><span class="board__prefix" aria-hidden="true">ghcr.io/reynard-linux/</span><span class="board__tag" aria-hidden="true">:latest</span></div>
       <div class="flap" data-flap></div>
       <p class="board__meta" data-home-caption>Koral-OS: KDE Plasma, general, standard GPU</p>
       <div class="board__nav" role="group" aria-label="Preview flavour on board">
@@ -55,7 +55,7 @@
     </div>
 
     <div class="cmd" data-hold>
-      <code id="home-cmd" data-cmd>sudo bootc switch ghcr.io/ferret-linux/koral-os:latest</code>
+      <code id="home-cmd" data-cmd>sudo bootc switch ghcr.io/reynard-linux/koral-os:latest</code>
       <button type="button" class="copy" data-copy="#home-cmd"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button>
     </div>
     <p class="small">Variants: <code>mx</code> minimal, <code>gx</code> gaming, <code>vx</code> dev + VMs, <code>dx</code> dev. Switch from any Fedora atomic/bootc system and reboot; <code>/home</code> stays intact and <code>bootc rollback</code> restores your prior deployment.</p>
@@ -113,7 +113,7 @@
       <div class="portal__media"><figure class="term" aria-label="Terminal output showing signed mink-os deployment via rpm-ostree status and healthy zpool status">
         <span class="term__bar" aria-hidden="true">mink@ferret: ~</span>
         <span><span class="p" aria-hidden="true">mink@ferret ~ $</span> rpm-ostree status</span>
-        <span>● ostree-image-signed:docker://ghcr.io/ferret-linux/mink-os:latest</span>
+        <span>● ostree-image-signed:docker://ghcr.io/reynard-linux/mink-os:latest</span>
         <span><span class="p" aria-hidden="true">mink@ferret ~ $</span> zpool status -x</span>
         <span class="ok">all pools are healthy</span>
         <span aria-hidden="true"><span class="p">mink@ferret</span> ~ $ <span class="cur"></span></span>
@@ -134,12 +134,12 @@
     <div class="repo">
       <div><h3>ferret-pkgs</h3><p>Otter, zfetch, zrun, Ghostty, Bazaar, MangoWC and the desktop extras.</p></div>
       <a class="link" href="repo/packages.html">Browse packages <i class="i i-arrow" aria-hidden="true"></i></a>
-      <div class="cmd"><code id="repo-pkgs">sudo curl -fsSLo /etc/yum.repos.d/ferret-pkgs.repo https://ferret-linux.github.io/repo/ferret-pkgs.repo</code><button type="button" class="copy" data-copy="#repo-pkgs"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
+      <div class="cmd"><code id="repo-pkgs">sudo curl -fsSLo /etc/yum.repos.d/ferret-pkgs.repo https://reynard-linux.github.io/repo/ferret-pkgs.repo</code><button type="button" class="copy" data-copy="#repo-pkgs"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
     </div>
     <div class="repo">
       <div><h3>ferret-kmods</h3><p>Prebuilt kernel modules for the images, v4l2loopback included.</p></div>
       <a class="link" href="repo/packages.html?repo=kmods">Browse kmods <i class="i i-arrow" aria-hidden="true"></i></a>
-      <div class="cmd"><code id="repo-kmods">sudo curl -fsSLo /etc/yum.repos.d/ferret-kmods.repo https://ferret-linux.github.io/repo/ferret-kmods.repo</code><button type="button" class="copy" data-copy="#repo-kmods"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
+      <div class="cmd"><code id="repo-kmods">sudo curl -fsSLo /etc/yum.repos.d/ferret-kmods.repo https://reynard-linux.github.io/repo/ferret-kmods.repo</code><button type="button" class="copy" data-copy="#repo-kmods"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
     </div>
   </div>
 </section>
@@ -153,7 +153,7 @@
     </div>
     <div><h2>Distros</h2><ul><li><a href="distros/koral-os/koral.html">Koral-OS</a></li><li><a href="distros/rubin-os/rubin.html">Rubin-OS</a></li><li><a href="distros/norix-os/norix.html">Norix-OS</a></li><li><a href="distros/mink-os/mink.html">Mink-OS</a></li></ul></div>
     <div><h2>Tools</h2><ul><li><a href="tools/otter/otter.html">Otter</a></li><li><a href="tools/zfetch/zfetch.html">zfetch</a></li><li><a href="tools/zrun/zrun.html">zrun</a></li></ul></div>
-    <div><h2>Source</h2><ul><li><a href="https://github.com/ferret-linux">GitHub</a></li><li><a href="repo/packages.html">Package browser</a></li><li><a href="repo/RPM-GPG-KEY-ferret">RPM GPG key</a></li></ul></div>
+    <div><h2>Source</h2><ul><li><a href="https://github.com/reynard-linux">GitHub</a></li><li><a href="repo/packages.html">Package browser</a></li><li><a href="repo/RPM-GPG-KEY-ferret">RPM GPG key</a></li></ul></div>
   </div>
 </footer>
 <script src="main.js" defer></script>
