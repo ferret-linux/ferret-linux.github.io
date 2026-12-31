@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Koral OS: stock KDE Plasma on the Ferret core</title>
+<title>Koral OS: stock KDE Plasma on the Reynard core</title>
 <meta name="description" content="Koral-OS is the Mink core with vanilla KDE Plasma on top: the full Plasma stack wired up, without the KDE app suite. Ghostty for the terminal, Discover for Flatpaks.">
 <link rel="icon" href="../../assets/koral-os.png">
 <link rel="preload" href="../../assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/ibm-plex-mono-500-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../ferret.css">
+<link rel="stylesheet" href="../../reynard.css">
 </head>
 <body data-world="koral">
 <a class="skip" href="#main">Skip to content</a>
@@ -27,7 +27,7 @@
       </div>
       <a href="../../tools/">Tools</a>
       <a href="../../repo/packages.html">Packages</a>
-      <a href="https://github.com/ferret-linux/koral-os" aria-label="koral-os on GitHub"><i class="i i-github" aria-hidden="true"></i></a>
+      <a href="https://github.com/reynard-linux/koral-os" aria-label="koral-os on GitHub"><i class="i i-github" aria-hidden="true"></i></a>
     </nav>
   </div>
 </header>
@@ -40,7 +40,7 @@
     <p class="tagline">Stock Plasma. Nothing added.</p>
 
     <form class="board" data-picker data-system="koral-os" aria-label="Choose your Koral image">
-      <div class="board__bar"><span class="board__prefix" aria-hidden="true">ghcr.io/ferret-linux/</span><span class="board__tag" aria-hidden="true">:latest</span></div>
+      <div class="board__bar"><span class="board__prefix" aria-hidden="true">ghcr.io/reynard-linux/</span><span class="board__tag" aria-hidden="true">:latest</span></div>
       <div class="flap" data-flap></div>
       <p class="vh" aria-live="polite" data-board-text></p>
       <div class="picker">
@@ -50,7 +50,7 @@
     </form>
 
     <div class="cmd">
-      <code id="cmd" data-cmd>sudo bootc switch ghcr.io/ferret-linux/koral-os:latest</code>
+      <code id="cmd" data-cmd>sudo bootc switch ghcr.io/reynard-linux/koral-os:latest</code>
       <button type="button" class="copy" data-copy="#cmd"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button>
     </div>
     <p class="small">Variants: <code>general</code> everyday desktop, <code>mx</code> minimal, <code>gx</code> gaming, <code>vx</code> dev + VMs, <code>dx</code> developer. Run on Fedora atomic/bootc, then reboot; <code>/home</code> stays intact.</p>
@@ -80,11 +80,11 @@
   <div class="split">
     <div class="sec__head" style="margin:0">
       <h2 id="verify-h" class="h2">Check the signature.</h2>
-      <p class="lede">Every image is signed with cosign and rebuilt five times a day from <code>fedora-bootc:latest</code>. Grab <code>cosign.pub</code> from the <a href="https://github.com/ferret-linux/koral-os">koral-os repository</a> first, then verify:</p>
+      <p class="lede">Every image is signed with cosign and rebuilt five times a day from <code>fedora-bootc:latest</code>. Grab <code>cosign.pub</code> from the <a href="https://github.com/reynard-linux/koral-os">koral-os repository</a> first, then verify:</p>
     </div>
     <div class="code">
       <div class="code__bar"><span>verify koral-os</span><button type="button" class="mini" data-copy="#verify-cmd"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
-      <pre><code id="verify-cmd">cosign verify --key cosign.pub ghcr.io/ferret-linux/koral-os:latest</code></pre>
+      <pre><code id="verify-cmd">cosign verify --key cosign.pub ghcr.io/reynard-linux/koral-os:latest</code></pre>
     </div>
   </div>
 </section>
@@ -102,12 +102,12 @@
 <footer class="foot">
   <div class="wrap foot__in">
     <div>
-      <a class="brand" href="../../"><img src="../../assets/ferret-icon.png" alt="" width="30" height="30" loading="lazy" decoding="async">Ferret Linux</a>
+      <a class="brand" href="../../"><img src="../../assets/reynard-icon.png" alt="" width="30" height="30" loading="lazy" decoding="async">Reynard Linux</a>
       <p>Signed Fedora bootc images, rebuilt five times a day.</p>
     </div>
     <div><h2>Distros</h2><ul><li><a href="../koral-os/koral.html">Koral-OS</a></li><li><a href="../rubin-os/rubin.html">Rubin-OS</a></li><li><a href="../norix-os/norix.html">Norix-OS</a></li><li><a href="../mink-os/mink.html">Mink-OS</a></li></ul></div>
     <div><h2>Tools</h2><ul><li><a href="../../tools/otter/otter.html">Otter</a></li><li><a href="../../tools/zfetch/zfetch.html">zfetch</a></li><li><a href="../../tools/zrun/zrun.html">zrun</a></li></ul></div>
-    <div><h2>Source</h2><ul><li><a href="https://github.com/ferret-linux/koral-os">koral-os on GitHub</a></li><li><a href="../../repo/packages.html">Package browser</a></li><li><a href="../../repo/RPM-GPG-KEY-ferret">RPM GPG key</a></li></ul></div>
+    <div><h2>Source</h2><ul><li><a href="https://github.com/reynard-linux/koral-os">koral-os on GitHub</a></li><li><a href="../../repo/packages.html">Package browser</a></li><li><a href="../../repo/RPM-GPG-KEY-reynard">RPM GPG key</a></li></ul></div>
   </div>
 </footer>
 <script src="../../main.js" defer></script>

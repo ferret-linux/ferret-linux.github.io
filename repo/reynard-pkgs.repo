@@ -1,0 +1,7 @@
+[reynard-pkgs]
+name=Reynard Linux Packages
+baseurl=https://reynard-linux.github.io/repo/pkgs/x86_64/
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://reynard-linux.github.io/repo/RPM-GPG-KEY-reynard

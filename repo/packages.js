@@ -1,6 +1,6 @@
 const REPOS = {
-  pkgs:  { label: 'ferret-pkgs',  wordmark: 'Packages repository', repoFile: 'ferret-pkgs.repo' },
-  kmods: { label: 'ferret-kmods', wordmark: 'Kernel module repository', repoFile: 'ferret-kmods.repo' },
+  pkgs:  { label: 'reynard-pkgs',  wordmark: 'Packages repository', repoFile: 'reynard-pkgs.repo' },
+  kmods: { label: 'reynard-kmods', wordmark: 'Kernel module repository', repoFile: 'reynard-kmods.repo' },
 };
 
 let activeRepo = 'pkgs';

@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Packages: Ferret Linux</title>
-<meta name="description" content="Browse the ferret-pkgs and ferret-kmods RPM repositories: live package listings from the Ferret repodata.">
-<link rel="icon" href="../assets/ferret-icon.png">
+<title>Packages: Reynard Linux</title>
+<meta name="description" content="Browse the reynard-pkgs and reynard-kmods RPM repositories: live package listings from the Reynard repodata.">
+<link rel="icon" href="../assets/reynard-icon.png">
 <link rel="preload" href="../assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/ibm-plex-mono-500-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../ferret.css">
+<link rel="stylesheet" href="../reynard.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,9 +35,9 @@
 <main id="main" class="wrap page-top">
   <div class="sec__head" style="margin-bottom:var(--s6)">
     <h1 class="h2" id="navbar-repo-name">Packages repository</h1>
-    <p class="lede">Live listings read straight from the Ferret repodata. Add the repo on Fedora or search and grab an individual <code>.rpm</code> below.</p>
+    <p class="lede">Live listings read straight from the Reynard repodata. Add the repo on Fedora or search and grab an individual <code>.rpm</code> below.</p>
     <div class="cmd cmd--full">
-      <code id="repo-cmd">sudo curl -fsSLo /etc/yum.repos.d/ferret-pkgs.repo https://reynard-linux.github.io/repo/ferret-pkgs.repo</code>
+      <code id="repo-cmd">sudo curl -fsSLo /etc/yum.repos.d/reynard-pkgs.repo https://reynard-linux.github.io/repo/reynard-pkgs.repo</code>
       <button type="button" class="copy" data-copy="#repo-cmd"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button>
     </div>
   </div>
@@ -45,12 +45,12 @@
   <div class="controls">
     <label class="field"><span class="label">Search</span><input type="search" id="search-input" placeholder="Name or summary" autocomplete="off"></label>
     <label class="field"><span class="label">Repository</span>
-      <select id="repo-select"><option value="pkgs">ferret-pkgs</option><option value="kmods">ferret-kmods</option></select></label>
+      <select id="repo-select"><option value="pkgs">reynard-pkgs</option><option value="kmods">reynard-kmods</option></select></label>
     <label class="field"><span class="label">Sort</span>
       <select id="sort-select"><option value="name">Name</option><option value="size">Size</option><option value="version">Version</option></select></label>
   </div>
 
-  <p class="stats" aria-live="polite"><span><b id="stat-repo">ferret-pkgs</b></span><span><b id="stat-total">0</b> packages</span><span>Newest build <b id="stat-updated">…</b></span></p>
+  <p class="stats" aria-live="polite"><span><b id="stat-repo">reynard-pkgs</b></span><span><b id="stat-total">0</b> packages</span><span>Newest build <b id="stat-updated">…</b></span></p>
 
   <div id="pkg-list"><p class="state-row"><b>Loading…</b>Fetching repodata</p></div>
 </main>
@@ -58,12 +58,12 @@
 <footer class="foot">
   <div class="wrap foot__in">
     <div>
-      <a class="brand" href="../"><img src="../assets/ferret-icon.png" alt="" width="30" height="30" loading="lazy" decoding="async">Ferret Linux</a>
+      <a class="brand" href="../"><img src="../assets/reynard-icon.png" alt="" width="30" height="30" loading="lazy" decoding="async">Reynard Linux</a>
       <p>Signed Fedora bootc images, rebuilt five times a day.</p>
     </div>
     <div><h2>Distros</h2><ul><li><a href="../distros/koral-os/koral.html">Koral-OS</a></li><li><a href="../distros/rubin-os/rubin.html">Rubin-OS</a></li><li><a href="../distros/norix-os/norix.html">Norix-OS</a></li><li><a href="../distros/mink-os/mink.html">Mink-OS</a></li></ul></div>
     <div><h2>Tools</h2><ul><li><a href="../tools/otter/otter.html">Otter</a></li><li><a href="../tools/zfetch/zfetch.html">zfetch</a></li><li><a href="../tools/zrun/zrun.html">zrun</a></li></ul></div>
-    <div><h2>Source</h2><ul><li><a href="https://github.com/reynard-linux/packages">Packages on GitHub</a></li><li><a href="ferret-pkgs.repo">ferret-pkgs.repo</a></li><li><a href="ferret-kmods.repo">ferret-kmods.repo</a></li><li><a href="RPM-GPG-KEY-ferret">RPM GPG key</a></li></ul></div>
+    <div><h2>Source</h2><ul><li><a href="https://github.com/reynard-linux/packages">Packages on GitHub</a></li><li><a href="reynard-pkgs.repo">reynard-pkgs.repo</a></li><li><a href="reynard-kmods.repo">reynard-kmods.repo</a></li><li><a href="RPM-GPG-KEY-reynard">RPM GPG key</a></li></ul></div>
   </div>
 </footer>
 <script src="../main.js" defer></script>

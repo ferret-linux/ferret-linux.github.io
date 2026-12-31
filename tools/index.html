@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Tools: Ferret Linux</title>
-<meta name="description" content="Otter, zfetch and zrun: small tools built alongside the Ferret flavours for containers, system info and scripts. All three ship from the ferret-pkgs repo.">
-<link rel="icon" href="../assets/ferret-icon.png">
+<title>Tools: Reynard Linux</title>
+<meta name="description" content="Otter, zfetch and zrun: small tools built alongside the Reynard flavours for containers, system info and scripts. All three ship from the reynard-pkgs repo.">
+<link rel="icon" href="../assets/reynard-icon.png">
 <link rel="preload" href="../assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/ibm-plex-mono-500-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../ferret.css">
+<link rel="stylesheet" href="../reynard.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,12 +35,12 @@
 <main id="main" class="wrap page-top">
   <div class="sec__head tool-intro">
     <h1 class="display">Tools.</h1>
-    <p class="lede">Small utilities built alongside the Ferret distros: one for containers, one for system info, one for your scripts. All three ship from the ferret-pkgs repo.</p>
+    <p class="lede">Small utilities built alongside the Reynard distros: one for containers, one for system info, one for your scripts. All three ship from the reynard-pkgs repo.</p>
     <div class="cmd"><code id="all">rpm-ostree install otter zfetch zrun</code><button type="button" class="copy" data-copy="#all"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
-    <p class="small">Requires the ferret-pkgs repo below. On non-atomic Fedora, use <code>sudo dnf install otter zfetch zrun</code>.</p>
+    <p class="small">Requires the reynard-pkgs repo below. On non-atomic Fedora, use <code>sudo dnf install otter zfetch zrun</code>.</p>
     <details class="repo-inline">
-      <summary>Add the ferret-pkgs repo first</summary>
-      <div class="cmd cmd--full"><code id="tools-repo">sudo curl -fsSLo /etc/yum.repos.d/ferret-pkgs.repo https://reynard-linux.github.io/repo/ferret-pkgs.repo</code><button type="button" class="copy" data-copy="#tools-repo"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
+      <summary>Add the reynard-pkgs repo first</summary>
+      <div class="cmd cmd--full"><code id="tools-repo">sudo curl -fsSLo /etc/yum.repos.d/reynard-pkgs.repo https://reynard-linux.github.io/repo/reynard-pkgs.repo</code><button type="button" class="copy" data-copy="#tools-repo"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
     </details>
   </div>
 
@@ -118,12 +118,12 @@ rsync -avz --exclude='.cache' ~/ /mnt/backup/home/</code></pre>
 <footer class="foot">
   <div class="wrap foot__in">
     <div>
-      <a class="brand" href="../"><img src="../assets/ferret-icon.png" alt="" width="30" height="30" loading="lazy" decoding="async">Ferret Linux</a>
+      <a class="brand" href="../"><img src="../assets/reynard-icon.png" alt="" width="30" height="30" loading="lazy" decoding="async">Reynard Linux</a>
       <p>Signed Fedora bootc images, rebuilt five times a day.</p>
     </div>
     <div><h2>Distros</h2><ul><li><a href="../distros/koral-os/koral.html">Koral-OS</a></li><li><a href="../distros/rubin-os/rubin.html">Rubin-OS</a></li><li><a href="../distros/norix-os/norix.html">Norix-OS</a></li><li><a href="../distros/mink-os/mink.html">Mink-OS</a></li></ul></div>
     <div><h2>Tools</h2><ul><li><a href="otter/otter.html">Otter</a></li><li><a href="zfetch/zfetch.html">zfetch</a></li><li><a href="zrun/zrun.html">zrun</a></li></ul></div>
-    <div><h2>Source</h2><ul><li><a href="https://github.com/reynard-linux">GitHub</a></li><li><a href="../repo/packages.html">Package browser</a></li><li><a href="../repo/RPM-GPG-KEY-ferret">RPM GPG key</a></li></ul></div>
+    <div><h2>Source</h2><ul><li><a href="https://github.com/reynard-linux">GitHub</a></li><li><a href="../repo/packages.html">Package browser</a></li><li><a href="../repo/RPM-GPG-KEY-reynard">RPM GPG key</a></li></ul></div>
   </div>
 </footer>
 <script src="../main.js" defer></script>

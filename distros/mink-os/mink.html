@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Mink OS: the headless Ferret core</title>
-<meta name="description" content="Mink-OS is the headless base every Ferret flavour is built on: no display server, no desktop, with drivers, codecs, ZFS and kernel modules already fitted. Run it on servers and CI, or build your own image on top.">
+<title>Mink OS: the headless Reynard core</title>
+<meta name="description" content="Mink-OS is the headless base every Reynard flavour is built on: no display server, no desktop, with drivers, codecs, ZFS and kernel modules already fitted. Run it on servers and CI, or build your own image on top.">
 <link rel="icon" href="../../assets/mink-os.png">
 <link rel="preload" href="../../assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/ibm-plex-mono-500-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../ferret.css">
+<link rel="stylesheet" href="../../reynard.css">
 </head>
 <body data-world="mink">
 <a class="skip" href="#main">Skip to content</a>
@@ -27,7 +27,7 @@
       </div>
       <a href="../../tools/">Tools</a>
       <a href="../../repo/packages.html">Packages</a>
-      <a href="https://github.com/ferret-linux/mink-os" aria-label="mink-os on GitHub"><i class="i i-github" aria-hidden="true"></i></a>
+      <a href="https://github.com/reynard-linux/mink-os" aria-label="mink-os on GitHub"><i class="i i-github" aria-hidden="true"></i></a>
     </nav>
   </div>
 </header>
@@ -40,7 +40,7 @@
     <p class="tagline">The core. Nothing on top.</p>
 
     <form class="board" data-picker data-system="mink-os" aria-label="Choose your Mink image">
-      <div class="board__bar"><span class="board__prefix" aria-hidden="true">ghcr.io/ferret-linux/</span><span class="board__tag" aria-hidden="true">:latest</span></div>
+      <div class="board__bar"><span class="board__prefix" aria-hidden="true">ghcr.io/reynard-linux/</span><span class="board__tag" aria-hidden="true">:latest</span></div>
       <div class="flap" data-flap></div>
       <p class="vh" aria-live="polite" data-board-text></p>
       <div class="picker">
@@ -50,7 +50,7 @@
     </form>
 
     <div class="cmd">
-      <code id="cmd" data-cmd>sudo bootc switch ghcr.io/ferret-linux/mink-os:latest</code>
+      <code id="cmd" data-cmd>sudo bootc switch ghcr.io/reynard-linux/mink-os:latest</code>
       <button type="button" class="copy" data-copy="#cmd"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button>
     </div>
     <p class="small">Shared variant tags (<code>general</code>, <code>mx</code>, <code>gx</code>, <code>vx</code>, <code>dx</code>) mirror the desktop builds so custom layers inherit cleanly. Run on Fedora atomic/bootc, then reboot.</p>
@@ -66,7 +66,7 @@
         <li><b>Multimedia &amp; Mesa</b><span>Codecs, PipeWire, non-free plugins and Mesa ready for desktop or custom layers</span></li>
         <li><b>ZFS</b><span>OpenZFS support built in</span></li>
         <li><b>Controllers</b><span>xpadneo and xone for Xbox pads</span></li>
-        <li><b>DisplayLink &amp; kmods</b><span>USB displays, docks and Ferret kmods (including <code>v4l2loopback</code>)</span></li>
+        <li><b>DisplayLink &amp; kmods</b><span>USB displays, docks and Reynard kmods (including <code>v4l2loopback</code>)</span></li>
         <li><b>Use cases</b><span>Headless servers, CI runners, and custom bootc base images</span></li>
         <li><b>NVIDIA option</b><span>NVIDIA drivers and CUDA included on <code>-nvidia</code> tags</span></li>
         <li class="out"><b>Desktop / WM</b><span>None: TTY only, no display server</span></li>
@@ -75,12 +75,12 @@
       <p class="core"><a href="../koral-os/koral.html">Koral-OS</a>, <a href="../rubin-os/rubin.html">Rubin-OS</a> and <a href="../norix-os/norix.html">Norix-OS</a> all build directly from this core.</p>
     </div>
     <div class="portal__media"><figure class="term" aria-label="Terminal output showing signed mink-os deployment via rpm-ostree status and healthy zpool status">
-        <span class="term__bar" aria-hidden="true">mink@ferret: ~</span>
-        <span><span class="p" aria-hidden="true">mink@ferret ~ $</span> rpm-ostree status</span>
-        <span>● ostree-image-signed:docker://ghcr.io/ferret-linux/mink-os:latest</span>
-        <span><span class="p" aria-hidden="true">mink@ferret ~ $</span> zpool status -x</span>
+        <span class="term__bar" aria-hidden="true">mink@reynard: ~</span>
+        <span><span class="p" aria-hidden="true">mink@reynard ~ $</span> rpm-ostree status</span>
+        <span>● ostree-image-signed:docker://ghcr.io/reynard-linux/mink-os:latest</span>
+        <span><span class="p" aria-hidden="true">mink@reynard ~ $</span> zpool status -x</span>
         <span class="ok">all pools are healthy</span>
-        <span aria-hidden="true"><span class="p">mink@ferret</span> ~ $ <span class="cur"></span></span>
+        <span aria-hidden="true"><span class="p">mink@reynard</span> ~ $ <span class="cur"></span></span>
       </figure></div>
   </div>
 </section>
@@ -89,11 +89,11 @@
   <div class="split">
     <div class="sec__head" style="margin:0">
       <h2 id="verify-h" class="h2">Check the signature.</h2>
-      <p class="lede">Every image is signed with cosign and rebuilt five times a day from <code>fedora-bootc:latest</code>. Grab <code>cosign.pub</code> from the <a href="https://github.com/ferret-linux/mink-os">mink-os repository</a> first, then verify:</p>
+      <p class="lede">Every image is signed with cosign and rebuilt five times a day from <code>fedora-bootc:latest</code>. Grab <code>cosign.pub</code> from the <a href="https://github.com/reynard-linux/mink-os">mink-os repository</a> first, then verify:</p>
     </div>
     <div class="code">
       <div class="code__bar"><span>verify mink-os</span><button type="button" class="mini" data-copy="#verify-cmd"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
-      <pre><code id="verify-cmd">cosign verify --key cosign.pub ghcr.io/ferret-linux/mink-os:latest</code></pre>
+      <pre><code id="verify-cmd">cosign verify --key cosign.pub ghcr.io/reynard-linux/mink-os:latest</code></pre>
     </div>
   </div>
 </section>
@@ -111,12 +111,12 @@
 <footer class="foot">
   <div class="wrap foot__in">
     <div>
-      <a class="brand" href="../../"><img src="../../assets/ferret-icon.png" alt="" width="30" height="30" loading="lazy" decoding="async">Ferret Linux</a>
+      <a class="brand" href="../../"><img src="../../assets/reynard-icon.png" alt="" width="30" height="30" loading="lazy" decoding="async">Reynard Linux</a>
       <p>Signed Fedora bootc images, rebuilt five times a day.</p>
     </div>
     <div><h2>Distros</h2><ul><li><a href="../koral-os/koral.html">Koral-OS</a></li><li><a href="../rubin-os/rubin.html">Rubin-OS</a></li><li><a href="../norix-os/norix.html">Norix-OS</a></li><li><a href="../mink-os/mink.html">Mink-OS</a></li></ul></div>
     <div><h2>Tools</h2><ul><li><a href="../../tools/otter/otter.html">Otter</a></li><li><a href="../../tools/zfetch/zfetch.html">zfetch</a></li><li><a href="../../tools/zrun/zrun.html">zrun</a></li></ul></div>
-    <div><h2>Source</h2><ul><li><a href="https://github.com/ferret-linux/mink-os">mink-os on GitHub</a></li><li><a href="../../repo/packages.html">Package browser</a></li><li><a href="../../repo/RPM-GPG-KEY-ferret">RPM GPG key</a></li></ul></div>
+    <div><h2>Source</h2><ul><li><a href="https://github.com/reynard-linux/mink-os">mink-os on GitHub</a></li><li><a href="../../repo/packages.html">Package browser</a></li><li><a href="../../repo/RPM-GPG-KEY-reynard">RPM GPG key</a></li></ul></div>
   </div>
 </footer>
 <script src="../../main.js" defer></script>

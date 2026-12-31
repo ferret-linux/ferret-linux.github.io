@@ -4,20 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Ferret Linux: four Fedora bootc flavours, batteries included</title>
-<meta name="description" content="Ferret Linux: four Fedora bootc flavours (Koral, Rubin, Norix, Mink) in five variants with optional NVIDIA builds. Drivers, codecs and ZFS already in. Switch with one command.">
+<title>Reynard Linux: four Fedora bootc flavours, batteries included</title>
+<meta name="description" content="Reynard Linux: four Fedora bootc flavours (Koral, Rubin, Norix, Mink) in five variants with optional NVIDIA builds. Drivers, codecs and ZFS already in. Switch with one command.">
 <meta name="theme-color" content="#0a0b0e">
-<link rel="icon" href="assets/ferret-icon.png">
+<link rel="icon" href="assets/reynard-icon.png">
 <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/ibm-plex-mono-500-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="ferret.css">
+<link rel="stylesheet" href="reynard.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav">
   <div class="wrap nav__in">
-    <a class="home-btn" href="./" aria-current="page"><img src="assets/ferret-icon.png" alt="" width="20" height="20">Ferret Linux</a>
+    <a class="home-btn" href="./" aria-current="page"><img src="assets/reynard-icon.png" alt="" width="20" height="20">Reynard Linux</a>
     <nav class="nav__links" aria-label="Main">
       <button type="button" class="nav__menu" popovertarget="flavours-menu">Distros<i class="i i-chev" aria-hidden="true"></i></button>
       <div id="flavours-menu" class="flavours" popover>
@@ -106,17 +106,17 @@
     <article class="portal" data-world="mink">
       <div>
         <div class="portal__title"><img src="assets/marks/mink-os.png" alt="" width="768" height="200"><h3><a class="portal__link" href="distros/mink-os/mink.html">Mink-OS</a></h3></div>
-        <p>No desktop, no display server. The headless core underneath every Ferret distro, built for servers or custom images.</p>
+        <p>No desktop, no display server. The headless core underneath every Reynard distro, built for servers or custom images.</p>
         <ul class="facts"><li>Headless</li><li>TTY</li><li>Base image</li></ul>
         <span class="enter" aria-hidden="true">Enter Mink <i class="i i-arrow"></i></span>
       </div>
       <div class="portal__media"><figure class="term" aria-label="Terminal output showing signed mink-os deployment via rpm-ostree status and healthy zpool status">
-        <span class="term__bar" aria-hidden="true">mink@ferret: ~</span>
-        <span><span class="p" aria-hidden="true">mink@ferret ~ $</span> rpm-ostree status</span>
+        <span class="term__bar" aria-hidden="true">mink@reynard: ~</span>
+        <span><span class="p" aria-hidden="true">mink@reynard ~ $</span> rpm-ostree status</span>
         <span>● ostree-image-signed:docker://ghcr.io/reynard-linux/mink-os:latest</span>
-        <span><span class="p" aria-hidden="true">mink@ferret ~ $</span> zpool status -x</span>
+        <span><span class="p" aria-hidden="true">mink@reynard ~ $</span> zpool status -x</span>
         <span class="ok">all pools are healthy</span>
-        <span aria-hidden="true"><span class="p">mink@ferret</span> ~ $ <span class="cur"></span></span>
+        <span aria-hidden="true"><span class="p">mink@reynard</span> ~ $ <span class="cur"></span></span>
       </figure></div>
     </article>
   </div>
@@ -132,14 +132,14 @@
   </div>
   <div class="repos">
     <div class="repo">
-      <div><h3>ferret-pkgs</h3><p>Otter, zfetch, zrun, Ghostty, Bazaar, MangoWC and the desktop extras.</p></div>
+      <div><h3>reynard-pkgs</h3><p>Otter, zfetch, zrun, Ghostty, Bazaar, MangoWC and the desktop extras.</p></div>
       <a class="link" href="repo/packages.html">Browse packages <i class="i i-arrow" aria-hidden="true"></i></a>
-      <div class="cmd"><code id="repo-pkgs">sudo curl -fsSLo /etc/yum.repos.d/ferret-pkgs.repo https://reynard-linux.github.io/repo/ferret-pkgs.repo</code><button type="button" class="copy" data-copy="#repo-pkgs"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
+      <div class="cmd"><code id="repo-pkgs">sudo curl -fsSLo /etc/yum.repos.d/reynard-pkgs.repo https://reynard-linux.github.io/repo/reynard-pkgs.repo</code><button type="button" class="copy" data-copy="#repo-pkgs"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
     </div>
     <div class="repo">
-      <div><h3>ferret-kmods</h3><p>Prebuilt kernel modules for the images, v4l2loopback included.</p></div>
+      <div><h3>reynard-kmods</h3><p>Prebuilt kernel modules for the images, v4l2loopback included.</p></div>
       <a class="link" href="repo/packages.html?repo=kmods">Browse kmods <i class="i i-arrow" aria-hidden="true"></i></a>
-      <div class="cmd"><code id="repo-kmods">sudo curl -fsSLo /etc/yum.repos.d/ferret-kmods.repo https://reynard-linux.github.io/repo/ferret-kmods.repo</code><button type="button" class="copy" data-copy="#repo-kmods"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
+      <div class="cmd"><code id="repo-kmods">sudo curl -fsSLo /etc/yum.repos.d/reynard-kmods.repo https://reynard-linux.github.io/repo/reynard-kmods.repo</code><button type="button" class="copy" data-copy="#repo-kmods"><i class="i i-copy" aria-hidden="true"></i><span data-label>Copy</span></button></div>
     </div>
   </div>
 </section>
@@ -148,12 +148,12 @@
 <footer class="foot">
   <div class="wrap foot__in">
     <div>
-      <a class="brand" href="./"><img src="assets/ferret-icon.png" alt="" width="30" height="30" loading="lazy" decoding="async">Ferret Linux</a>
+      <a class="brand" href="./"><img src="assets/reynard-icon.png" alt="" width="30" height="30" loading="lazy" decoding="async">Reynard Linux</a>
       <p>Signed Fedora bootc images, rebuilt five times a day.</p>
     </div>
     <div><h2>Distros</h2><ul><li><a href="distros/koral-os/koral.html">Koral-OS</a></li><li><a href="distros/rubin-os/rubin.html">Rubin-OS</a></li><li><a href="distros/norix-os/norix.html">Norix-OS</a></li><li><a href="distros/mink-os/mink.html">Mink-OS</a></li></ul></div>
     <div><h2>Tools</h2><ul><li><a href="tools/otter/otter.html">Otter</a></li><li><a href="tools/zfetch/zfetch.html">zfetch</a></li><li><a href="tools/zrun/zrun.html">zrun</a></li></ul></div>
-    <div><h2>Source</h2><ul><li><a href="https://github.com/reynard-linux">GitHub</a></li><li><a href="repo/packages.html">Package browser</a></li><li><a href="repo/RPM-GPG-KEY-ferret">RPM GPG key</a></li></ul></div>
+    <div><h2>Source</h2><ul><li><a href="https://github.com/reynard-linux">GitHub</a></li><li><a href="repo/packages.html">Package browser</a></li><li><a href="repo/RPM-GPG-KEY-reynard">RPM GPG key</a></li></ul></div>
   </div>
 </footer>
 <script src="main.js" defer></script>
