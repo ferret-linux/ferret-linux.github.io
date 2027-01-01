@@ -2,31 +2,32 @@
  "packages": {
   "albino": {
    "assets": {
-    "albino-5.1.0-5.20261231git77dea3c.mink.fc45.x86_64.rpm": "albino-5.1.0-5.20261231git77dea3c.mink.fc45.x86_64.ec22b69a.rpm"
+    "albino-5.1.0-6.20261231git4ec3607.mink.fc45.x86_64.rpm": "albino-5.1.0-6.20261231git4ec3607.mink.fc45.x86_64.a82606a7.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "82d0660bc31896c0ec2f12f34cf181af902aa8ff041f4de7c0f4c917979fb172",
+   "fingerprint": "941f93eb24fe8fdcfa43084473d1754b24a872cd90410498b5970860ba793507",
    "helpers": 1,
    "links": {
     "gtk4-devel": "4.24.2",
     "webkitgtk6.0-devel": "2.54.5"
    },
-   "n": 5,
+   "n": 6,
    "reasons": [
+    "recipe changed",
     "pin moved"
    ],
-   "recipe": "9d9ffc75d05056e2dbf4d3349619f0046ca79591de09da190f7aa592124b7749",
+   "recipe": "119ac3ee445d6a8f2a7c92ceae50b996025d5b917f3386d5e133659ab7de4572",
    "republish": {},
    "rpms": [
     [
      "albino",
      "5.1.0",
      "x86_64",
-     "20261231git77dea3c"
+     "20261231git4ec3607"
     ]
    ],
    "source": [
-    "reynard:albino=1649802ddaa5d60e7b557b25b8a97aff5f2239f9"
+    "reynard:albino=b6fcca2f93178ccf0acd7f8d8ae36e4bc8ef7dcd"
    ]
   },
   "asdcontrol": {
@@ -150,16 +151,16 @@
   },
   "den": {
    "assets": {
-    "den-1.8.0-16.20261231git218e1c4.mink.fc45.x86_64.rpm": "den-1.8.0-16.20261231git218e1c4.mink.fc45.x86_64.26ac6d11.rpm"
+    "den-1.8.0-17.20261231gitc4dc93e.mink.fc45.x86_64.rpm": "den-1.8.0-17.20261231gitc4dc93e.mink.fc45.x86_64.42b538ad.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "f81e6262bebee9690c54490e2e3064e108f4140e43ae05eb46fd7c69d51e4e85",
+   "fingerprint": "ede9ce2e4bd452bcc1efb8b48326d166e4e9f96432723f50c556c91a0b84a00a",
    "helpers": 1,
    "links": {
     "qt6-qtbase-devel": "6.12.1",
     "qt6-qtdeclarative-devel": "6.12.1"
    },
-   "n": 16,
+   "n": 17,
    "reasons": [
     "pin moved"
    ],
@@ -170,11 +171,11 @@
      "den",
      "1.8.0",
      "x86_64",
-     "20261231git218e1c4"
+     "20261231gitc4dc93e"
     ]
    ],
    "source": [
-    "reynard:den=c580b6aa6134c2674721ae8bea311c316fa5e364"
+    "reynard:den=c9af5a3b4e94aa486a0cd18d31c3503486642653"
    ]
   },
   "disktree": {
@@ -358,34 +359,34 @@
   },
   "gui-cli": {
    "assets": {
-    "bazaar-0.10.0-6.fc45.x86_64.rpm": "bazaar-0.10.0-6.fc45.x86_64.8ef81add.rpm",
-    "brave-keyring-1.19-1.noarch.rpm": "brave-keyring-1.19-1.noarch.c4654a25.rpm",
-    "brave-origin-1.101.68-1.x86_64.rpm": "brave-origin-1.101.68-1.x86_64.486995c2.rpm",
-    "cardwire-0-0.12.5-1.fc45.x86_64.rpm": "cardwire-0-0.12.5-1.fc45.x86_64.5b95474f.rpm",
-    "code-1.151.1-1797643298.el8.x86_64.rpm": "code-1.151.1-1797643298.el8.x86_64.42219843.rpm",
-    "ghostty-1.4.0-2.fc45.x86_64.rpm": "ghostty-1.4.0-2.fc45.x86_64.c28a3e24.rpm",
-    "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.326cc5b3.rpm",
-    "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.rpm": "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.8c03eba4.rpm",
-    "luciole-0-1.3.0-1.fc45.x86_64.rpm": "luciole-0-1.3.0-1.fc45.x86_64.34e03f6c.rpm",
-    "morewaita-icon-theme-49-1.fc44.x86_64.rpm": "morewaita-icon-theme-49-1.fc44.x86_64.3b524d87.rpm",
-    "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.af3e5de9.rpm",
-    "protonplus-0-0.6.10-1.fc45.x86_64.rpm": "protonplus-0-0.6.10-1.fc45.x86_64.c6e75d85.rpm",
-    "scx-scheds-0-1.1.5-1.fc45.x86_64.rpm": "scx-scheds-0-1.1.5-1.fc45.x86_64.4577c07d.rpm",
-    "scx-tools-0-1.2.0-1.fc45.x86_64.rpm": "scx-tools-0-1.2.0-1.fc45.x86_64.b9af5a0e.rpm",
-    "starship-0-1.28.1-2.fc45.x86_64.rpm": "starship-0-1.28.1-2.fc45.x86_64.58029d3d.rpm",
-    "topgrade-18.0.0-latest.fc45.x86_64.rpm": "topgrade-18.0.0-latest.fc45.x86_64.00902694.rpm",
-    "yazi-0-26.9.1-1.fc45.x86_64.rpm": "yazi-0-26.9.1-1.fc45.x86_64.6415e3f5.rpm",
-    "zen-browser-0-1.28-2.fc45.x86_64.rpm": "zen-browser-0-1.28-2.fc45.x86_64.c1604c60.rpm"
+    "bazaar-0.10.0-6.fc45.x86_64.rpm": "bazaar-0.10.0-6.fc45.x86_64.9700dd2e.rpm",
+    "brave-keyring-1.19-1.noarch.rpm": "brave-keyring-1.19-1.noarch.008a336d.rpm",
+    "brave-origin-1.101.68-1.x86_64.rpm": "brave-origin-1.101.68-1.x86_64.477064e1.rpm",
+    "cardwire-0-0.12.5-1.fc45.x86_64.rpm": "cardwire-0-0.12.5-1.fc45.x86_64.29a82cd9.rpm",
+    "code-1.151.1-1797643298.el8.x86_64.rpm": "code-1.151.1-1797643298.el8.x86_64.a8d5857f.rpm",
+    "ghostty-1.4.0-2.fc45.x86_64.rpm": "ghostty-1.4.0-2.fc45.x86_64.46b2ae25.rpm",
+    "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "hack-nerd-fonts-0-3.5.1-4.fc45.noarch.544e1327.rpm",
+    "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.rpm": "heroic-games-launcher-0-2.22.4-1.fc45.x86_64.766ba3c5.rpm",
+    "luciole-0-1.3.0-1.fc45.x86_64.rpm": "luciole-0-1.3.0-1.fc45.x86_64.904bfea1.rpm",
+    "morewaita-icon-theme-49-1.fc44.x86_64.rpm": "morewaita-icon-theme-49-1.fc44.x86_64.400cc606.rpm",
+    "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "nerdfontssymbolsonly-nerd-fonts-0-3.5.1-4.fc45.noarch.d59c397d.rpm",
+    "protonplus-0-0.6.10-1.fc45.x86_64.rpm": "protonplus-0-0.6.10-1.fc45.x86_64.3f85a6b0.rpm",
+    "scx-scheds-0-1.1.5-1.fc45.x86_64.rpm": "scx-scheds-0-1.1.5-1.fc45.x86_64.26c3ad16.rpm",
+    "scx-tools-0-1.2.0-1.fc45.x86_64.rpm": "scx-tools-0-1.2.0-1.fc45.x86_64.631b90a5.rpm",
+    "starship-0-1.28.1-2.fc45.x86_64.rpm": "starship-0-1.28.1-2.fc45.x86_64.803ac277.rpm",
+    "topgrade-18.0.0-latest.fc45.x86_64.rpm": "topgrade-18.0.0-latest.fc45.x86_64.d608ef6f.rpm",
+    "yazi-0-26.9.1-1.fc45.x86_64.rpm": "yazi-0-26.9.1-1.fc45.x86_64.62d87f93.rpm",
+    "zen-browser-0-1.28-2.fc45.x86_64.rpm": "zen-browser-0-1.28-2.fc45.x86_64.992b5fa7.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "5880114c5bdcd0fd76ee465192bd527a0249e3f87b1291be0079034d9e00ec01",
+   "fingerprint": "6f74998016f3705c096aa6ecbe3f4a01d3ace089f78dfadab8e24a8108ed36a7",
    "helpers": 1,
    "links": {},
    "n": 0,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "a7610f53dd9c5456f7c71891affe3ef61f736218f33afe055b58543462424e63",
+   "recipe": "ec3157d239cbce7b26056fb8a58cee576699100ba1ef1ac07907fa27c1dc3743",
    "republish": {
     "bazaar-0.10.0-6.fc45.x86_64.rpm": "b9e2494ce70b2a9e577918cf59b200770940c0b26ddf78c6970a4381dd7d4f65",
     "brave-keyring-1.19-1.noarch.rpm": "f416dcf7f3c0c6c26c2c3c915e733ba2a93ae0cf21686b1bfc18fcae8907256b",
@@ -817,15 +818,14 @@
   },
   "mask": {
    "assets": {
-    "mask-0.1.0-2.20261231git09afb19.mink.fc45.x86_64.rpm": "mask-0.1.0-2.20261231git09afb19.mink.fc45.x86_64.5448c372.rpm"
+    "mask-0.1.0-3.20261231git4522cc7.mink.fc45.x86_64.rpm": "mask-0.1.0-3.20261231git4522cc7.mink.fc45.x86_64.ea19795a.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "83ba609b830708a36fb37d135642e6ed68426589bdc0854695e75c7a7ee8120e",
+   "fingerprint": "5d9db4db60b8ea4c73525b223b269d29efd7191e8be8d5b143fbc567dc0d9bbc",
    "helpers": 1,
    "links": {},
-   "n": 2,
+   "n": 3,
    "reasons": [
-    "recipe changed",
     "pin moved"
    ],
    "recipe": "c4624e4309491401d91de5b0a8145130a073a2486999244b12b6f607424acc2a",
@@ -835,11 +835,11 @@
      "mask",
      "0.1.0",
      "x86_64",
-     "20261231git09afb19"
+     "20261231git4522cc7"
     ]
    ],
    "source": [
-    "reynard:mask=dc174363801ac68a682ac8691d3adc9a7ae3aab9"
+    "reynard:mask=4121f85de198546a7a4474505d6cfe7623d411fd"
    ]
   },
   "mise": {
@@ -1298,17 +1298,17 @@
   },
   "prime-run": {
    "assets": {
-    "prime-run-0-1.0.0-2.fc45.noarch.rpm": "prime-run-0-1.0.0-2.fc45.noarch.d456dcb5.rpm"
+    "prime-run-0-1.0.0-2.fc45.noarch.rpm": "prime-run-0-1.0.0-2.fc45.noarch.e6b0600a.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "54ad2cadffa157db192704087df62e483212a044cafc1e541f5fdb0c4943d1e2",
+   "fingerprint": "872ba5c30d2c585ee517cc610aa75ee1fe29a16fe93e504bd98bc80f5c779e7a",
    "helpers": 1,
    "links": {},
    "n": 0,
    "reasons": [
     "recipe changed"
    ],
-   "recipe": "546f05a89ce7efab2f2184d5010efe305d3d7f19834382e7293543dd201e631a",
+   "recipe": "f2525e2cbe8ce53108b1df86b62df64db4ee0d25c2b2493e64a1875f2529645f",
    "republish": {
     "prime-run-0-1.0.0-2.fc45.noarch.rpm": "72a31374725387d76f38e14e71384d7d47589950902a30592fc75cdd2b4d3f46"
    },
@@ -1743,36 +1743,36 @@
   },
   "wm-hyprland": {
    "assets": {
-    "aquamarine-0.16.0-1.fc45.x86_64.rpm": "aquamarine-0.16.0-1.fc45.x86_64.e8147270.rpm",
-    "gpu-screen-recorder-6.2.5-1.fc45.x86_64.rpm": "gpu-screen-recorder-6.2.5-1.fc45.x86_64.66d6af27.rpm",
-    "hyprcursor-0.1.14-1.fc45.x86_64.rpm": "hyprcursor-0.1.14-1.fc45.x86_64.4ade281d.rpm",
-    "hyprgraphics-0.9.0-1.fc45.x86_64.rpm": "hyprgraphics-0.9.0-1.fc45.x86_64.8468ad18.rpm",
-    "hyprland-0.57.2-5.fc45.x86_64.rpm": "hyprland-0.57.2-5.fc45.x86_64.d9c158bf.rpm",
-    "hyprland-guiutils-0.2.2-5.fc45.x86_64.rpm": "hyprland-guiutils-0.2.2-5.fc45.x86_64.a3666ee5.rpm",
-    "hyprlang-0.6.8-4.fc45.x86_64.rpm": "hyprlang-0.6.8-4.fc45.x86_64.c3859804.rpm",
-    "hyprpicker-0.4.8-1.fc45.x86_64.rpm": "hyprpicker-0.4.8-1.fc45.x86_64.bc818a4a.rpm",
-    "hyprsunset-0.4.0-2.fc45.x86_64.rpm": "hyprsunset-0.4.0-2.fc45.x86_64.2151e8b6.rpm",
-    "hyprtoolkit-0.9.0-1.fc45.x86_64.rpm": "hyprtoolkit-0.9.0-1.fc45.x86_64.11e3929d.rpm",
-    "hyprutils-0.14.5-1.fc45.x86_64.rpm": "hyprutils-0.14.5-1.fc45.x86_64.e2febb78.rpm",
-    "hyprwire-0.3.1-3.fc45.x86_64.rpm": "hyprwire-0.3.1-3.fc45.x86_64.c9be1623.rpm",
-    "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.1bad88ff.rpm",
-    "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.rpm": "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.dd70c28c.rpm",
-    "uwsm-0-0.28.0-1.fc45.noarch.rpm": "uwsm-0-0.28.0-1.fc45.noarch.8b2dc15b.rpm",
-    "xdg-desktop-portal-hyprland-1.5.0-4.fc45.x86_64.rpm": "xdg-desktop-portal-hyprland-1.5.0-4.fc45.x86_64.06694055.rpm"
+    "aquamarine-0.16.0-1.fc45.x86_64.rpm": "aquamarine-0.16.0-1.fc45.x86_64.b216d052.rpm",
+    "gpu-screen-recorder-0-6.2.6-1.fc45.x86_64.rpm": "gpu-screen-recorder-0-6.2.6-1.fc45.x86_64.2eef06df.rpm",
+    "hyprcursor-0.1.14-1.fc45.x86_64.rpm": "hyprcursor-0.1.14-1.fc45.x86_64.50b808e7.rpm",
+    "hyprgraphics-0.9.0-1.fc45.x86_64.rpm": "hyprgraphics-0.9.0-1.fc45.x86_64.5a4997bc.rpm",
+    "hyprland-0.57.2-5.fc45.x86_64.rpm": "hyprland-0.57.2-5.fc45.x86_64.300d14a6.rpm",
+    "hyprland-guiutils-0.2.2-5.fc45.x86_64.rpm": "hyprland-guiutils-0.2.2-5.fc45.x86_64.f50fc64d.rpm",
+    "hyprlang-0.6.8-4.fc45.x86_64.rpm": "hyprlang-0.6.8-4.fc45.x86_64.4eece629.rpm",
+    "hyprpicker-0.4.8-1.fc45.x86_64.rpm": "hyprpicker-0.4.8-1.fc45.x86_64.43a99f6d.rpm",
+    "hyprsunset-0.4.0-2.fc45.x86_64.rpm": "hyprsunset-0.4.0-2.fc45.x86_64.829dc22b.rpm",
+    "hyprtoolkit-0.9.0-1.fc45.x86_64.rpm": "hyprtoolkit-0.9.0-1.fc45.x86_64.0f5e1f0b.rpm",
+    "hyprutils-0.14.5-1.fc45.x86_64.rpm": "hyprutils-0.14.5-1.fc45.x86_64.61a07af8.rpm",
+    "hyprwire-0.3.1-3.fc45.x86_64.rpm": "hyprwire-0.3.1-3.fc45.x86_64.9280d5c3.rpm",
+    "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.rpm": "jetbrainsmono-nerd-fonts-0-3.5.1-4.fc45.noarch.6b3a6bc3.rpm",
+    "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.rpm": "quickshell-0.3.2-7.git.20261022.9b0f339.fc45.x86_64.9fc169f1.rpm",
+    "uwsm-0-0.28.0-1.fc45.noarch.rpm": "uwsm-0-0.28.0-1.fc45.noarch.767b1a0f.rpm",
+    "xdg-desktop-portal-hyprland-1.5.0-4.fc45.x86_64.rpm": "xdg-desktop-portal-hyprland-1.5.0-4.fc45.x86_64.65dbfa45.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "b92871a4b67e018f9786209e31f8f3674d78bda4f4a54115339de7c9aadc9d5b",
+   "fingerprint": "853312ca68b8954e3266572f8da5a68eb99e38cddff9abfe4c68c6a846876ec2",
    "helpers": 1,
    "links": {},
    "n": 0,
    "reasons": [
-    "new upstream version: gpu-screen-recorder-6.2.5-1.fc45.x86_64.rpm",
+    "new upstream version: gpu-screen-recorder-0-6.2.6-1.fc45.x86_64.rpm",
     "recipe changed"
    ],
-   "recipe": "7b2c51d66b7d11d0db7966e0326ada0a0bb4da5a3af3337b0c87618b35043324",
+   "recipe": "6805de0654ea1870d631da43b5f7cb207fea3db5e98b9b9b352cbb346a70645d",
    "republish": {
     "aquamarine-0.16.0-1.fc45.x86_64.rpm": "ec35b2368d7579a2f471f8a89d4a0db672bb2ad22c8602044f63f4fb219eeacb",
-    "gpu-screen-recorder-6.2.5-1.fc45.x86_64.rpm": "7753b83a5bd35337d8e2df07fb0ca01a29095b338717e3696196cb35a56c25b4",
+    "gpu-screen-recorder-0-6.2.6-1.fc45.x86_64.rpm": "37557f257d46b3cd2242d548645a5b0b72924ce6d813530d99e7e148093f7759",
     "hyprcursor-0.1.14-1.fc45.x86_64.rpm": "320503b5177f80aa22e407d385ef91799891771c36b1700fa2eb1f50b4320464",
     "hyprgraphics-0.9.0-1.fc45.x86_64.rpm": "9f2c5677781a17a8e627c9c81083b9b84712727fbd5be7bf900c5b0d16ae679c",
     "hyprland-0.57.2-5.fc45.x86_64.rpm": "bfea62b737517168c9aac0509c0a89a80f2c2c41e9135831ddb761885557fb93",
@@ -1793,22 +1793,21 @@
   },
   "wm-noctalia": {
    "assets": {
-    "mangowm-0-0.19.24-1.fc45.x86_64.rpm": "mangowm-0-0.19.24-1.fc45.x86_64.010c74b3.rpm",
-    "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "noctalia-greeter-0-1.7.3-1.fc45.x86_64.da83cca9.rpm",
-    "nwg-look-0-1.2.1-1.fc45.x86_64.rpm": "nwg-look-0-1.2.1-1.fc45.x86_64.ac71798e.rpm",
-    "satty-0-0.23.1-1.fc45.x86_64.rpm": "satty-0-0.23.1-1.fc45.x86_64.5c68d449.rpm",
-    "xcur2png-0.7.1-2.fc45.x86_64.rpm": "xcur2png-0.7.1-2.fc45.x86_64.9cd8ebba.rpm"
+    "mangowm-0-0.19.24-1.fc45.x86_64.rpm": "mangowm-0-0.19.24-1.fc45.x86_64.29835bb4.rpm",
+    "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "noctalia-greeter-0-1.7.3-1.fc45.x86_64.ccc6a04b.rpm",
+    "nwg-look-0-1.2.1-1.fc45.x86_64.rpm": "nwg-look-0-1.2.1-1.fc45.x86_64.b81f64a5.rpm",
+    "satty-0-0.23.1-1.fc45.x86_64.rpm": "satty-0-0.23.1-1.fc45.x86_64.3a07fbd3.rpm",
+    "xcur2png-0.7.1-2.fc45.x86_64.rpm": "xcur2png-0.7.1-2.fc45.x86_64.2405e49f.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "5ec1ea910a3883fa5474227d6b1ab771015e2cab399459039a81286b871633d3",
+   "fingerprint": "3d426867da82455a3ab1a0fd606a878bfa13b09b5a8c30a7ae912ad3140d17d6",
    "helpers": 1,
    "links": {},
    "n": 0,
    "reasons": [
-    "new upstream version: mangowm-0-0.19.24-1.fc45.x86_64.rpm",
     "recipe changed"
    ],
-   "recipe": "c97fd3f28cff29e5efd9e4441167769c33c38480c73920fe60bc374397e2c7df",
+   "recipe": "00e85a63e73481b492c5b417f7283cce6cfb25c6ac72dc9216556e54acd71b14",
    "republish": {
     "mangowm-0-0.19.24-1.fc45.x86_64.rpm": "d801b0e4b46a1bdcd7c7dec010cf1670a06a0e76d017065bd79eefaf9500aac5",
     "noctalia-greeter-0-1.7.3-1.fc45.x86_64.rpm": "879c01415be634b4299c91c3798f6e8a4f438350468ef963d7ef1dd0185813d8",
