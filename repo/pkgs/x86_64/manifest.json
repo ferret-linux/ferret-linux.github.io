@@ -1478,10 +1478,10 @@
   },
   "stash": {
    "assets": {
-    "stash-0.8.7-14.20270102gitf4dce8e.mink.fc45.x86_64.rpm": "stash-0.8.7-14.20270102gitf4dce8e.mink.fc45.x86_64.2ea48969.rpm"
+    "stash-0.8.7-15.20270102git498084b.mink.fc45.x86_64.rpm": "stash-0.8.7-15.20270102git498084b.mink.fc45.x86_64.d75692b4.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "fab6f9f5e9f95e0b884d22ceaf108306796919d2fe9e2f0f7a923e7395d933a4",
+   "fingerprint": "8a9a2c5c7a082d94363374735d24ea477065b562a0805775fd48c6de33326b2a",
    "helpers": 1,
    "links": {
     "fontconfig-devel": "2.18.4",
@@ -1493,10 +1493,8 @@
     "wayland-devel": "1.26.0",
     "zlib-ng-compat-devel": "2.3.3"
    },
-   "n": 14,
+   "n": 15,
    "reasons": [
-    "library moved: libvterm-devel none \u2192 0.3.3",
-    "recipe changed",
     "pin moved"
    ],
    "recipe": "50f4cc56a00c00bf3f43cc0e3d629397f2d909709577308c0d63d709a3106b33",
@@ -1506,11 +1504,11 @@
      "stash",
      "0.8.7",
      "x86_64",
-     "20270102gitf4dce8e"
+     "20270102git498084b"
     ]
    ],
    "source": [
-    "reynard:stash=d62c7e9f59f8d61cb035d90aba902435c93ab7a1"
+    "reynard:stash=28baa9ad5a1e953dc80e009cc3e1a54908d94407"
    ]
   },
   "trail": {
